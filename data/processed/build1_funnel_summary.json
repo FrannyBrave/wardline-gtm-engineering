@@ -1,0 +1,27 @@
+{
+  "apollo_maya": 120,
+  "apollo_owen": 120,
+  "apollo_sofia": 120,
+  "inbound_signups": 160,
+  "total_raw_rows": 520,
+  "after_email_hygiene": 452,
+  "after_customer_suppression": 421,
+  "after_email_verification": 410,
+  "outbound_ready_buyers": 216,
+  "unique_canonical_accounts": 96,
+  "bdr_collisions": 0,
+  "reason_counts": {
+    "OUTBOUND_READY": 216,
+    "ICP_TITLE": 137,
+    "PERSONAL_EMAIL": 65,
+    "NON_BUYER_PERSONA": 57,
+    "EXISTING_CUSTOMER": 31,
+    "LIKELY_BOUNCE": 11,
+    "DUPLICATE_CONTACT": 3
+  },
+  "bdr_owner_counts": {
+    "Owen Blake": 79,
+    "Maya Chen": 69,
+    "Sofia Patel": 68
+  }
+}

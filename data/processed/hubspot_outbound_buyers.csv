@@ -1,0 +1,217 @@
+Email,First Name,Last Name,Company Name,Company Domain Name,Job Title,Industry,Number of Employees,Cloud Provider,Tech Team Size,Lead Status,BDR Owner,ICP Score,Email Verification
+drew.brooks@aeroledger.com,Drew,Brooks,Aeroledger Financial,aeroledger.com,Head of Cloud Infrastructure,Payments,951,AWS,73,Verified Buyer,Owen Blake,100,VERIFIED
+mateo.silva@aeroledger.com,Mateo,Silva,Aeroledger Financial,aeroledger.com,CISO,Payments,951,AWS,73,Verified Buyer,Owen Blake,100,VERIFIED
+taylor.nguyen@aeroledger.com,Taylor,Nguyen,Aeroledger Financial,aeroledger.com,Head of Cloud Infrastructure,Payments,951,AWS,73,Verified Buyer,Owen Blake,100,VERIFIED
+alex.costa@afterglow.dev,Alex,Costa,Afterglow Financial,afterglow.dev,VP of Security,Payments,238,AWS,16,Verified Buyer,Maya Chen,100,VERIFIED
+avery.kim@afterglow.dev,Avery,Kim,Afterglow Financial,afterglow.dev,VP of Security,Payments,238,AWS,16,Verified Buyer,Maya Chen,100,VERIFIED
+diego.berg@afterglow.dev,Diego,Berg,Afterglow Financial,afterglow.dev,VP of Security,Payments,238,AWS,16,Verified Buyer,Maya Chen,100,VERIFIED
+alex.brooks@apploy.co,Alex,Brooks,Apploy Labs,apploy.co,VP of Security,Fintech,747,GCP,21,Verified Buyer,Maya Chen,100,VERIFIED
+jamie.ibrahim@apploy.co,Jamie,Ibrahim,Apploy Labs,apploy.co,VP of Security,Fintech,747,AWS,21,Verified Buyer,Maya Chen,100,VERIFIED
+avery.brooks@arcadia.net,Avery,Brooks,Arcadia Financial,arcadia.net,VP of Security,Fintech,411,AWS,15,Verified Buyer,Owen Blake,100,VERIFIED
+aisha.costa@bankwell.co,Aisha,Costa,Bankwell HQ,bankwell.co,VP of Security,Fintech,1706,AWS,9,Verified Buyer,Owen Blake,100,VERIFIED
+aisha.singh@bankwell.co,Aisha,Singh,Bankwell HQ,bankwell.co,CISO,Fintech,1706,AWS,9,Verified Buyer,Owen Blake,100,VERIFIED
+skyler.patel@bellwether.net,Skyler,Patel,Bellwether Labs,bellwether.net,VP of Security,HR Tech,707,GCP,11,Verified Buyer,Sofia Patel,100,VERIFIED
+alex.walsh@bricklane.io,Alex,Walsh,Bricklane Pay,bricklane.io,VP of Security,Payments,1280,AWS,83,Verified Buyer,Sofia Patel,100,VERIFIED
+drew.kim@bricklane.io,Drew,Kim,Bricklane Pay,bricklane.io,Head of Cloud Infrastructure,Payments,1280,Azure,83,Verified Buyer,Sofia Patel,100,VERIFIED
+sam.andersen@bricklane.io,Sam,Andersen,Bricklane Pay,bricklane.io,CISO,Payments,1280,GCP,83,Verified Buyer,Sofia Patel,100,VERIFIED
+taylor.berg@buildora.io,Taylor,Berg,Buildora Pay,buildora.io,CISO,SaaS,986,AWS,43,Verified Buyer,Sofia Patel,100,VERIFIED
+alex.silva@cardinalpay.net,Alex,Silva,Cardinalpay Financial,cardinalpay.net,Head of Cloud Infrastructure,Insurance Tech,736,Azure,21,Verified Buyer,Sofia Patel,100,VERIFIED
+drew.andersen@cardinalpay.net,Drew,Andersen,Cardinalpay Financial,cardinalpay.net,Head of Cloud Infrastructure,Insurance Tech,736,Azure,21,Verified Buyer,Sofia Patel,100,VERIFIED
+sam.silva@cardinalpay.net,Sam,Silva,Cardinalpay Financial,cardinalpay.net,Head of Cloud Infrastructure,Insurance Tech,736,Azure,21,Verified Buyer,Sofia Patel,100,VERIFIED
+aisha.walsh@cloudmere.co,Aisha,Walsh,Cloudmere Labs,cloudmere.co,Head of Cloud Infrastructure,Fintech,297,GCP,16,Verified Buyer,Maya Chen,100,VERIFIED
+morgan.nguyen@cloudmere.co,Morgan,Nguyen,Cloudmere Labs,cloudmere.co,Head of Cloud Infrastructure,Fintech,297,GCP,8,Verified Buyer,Maya Chen,100,VERIFIED
+leah.berg@crosswind.dev,Leah,Berg,Crosswind Financial,crosswind.dev,VP of Security,Payments,525,Azure,84,Verified Buyer,Maya Chen,100,VERIFIED
+skyler.khan@crosswind.dev,Skyler,Khan,Crosswind Financial,crosswind.dev,CISO,Payments,525,Azure,84,Verified Buyer,Maya Chen,100,VERIFIED
+hayden.patel@dawnstar.co,Hayden,Patel,Dawnstar HQ,dawnstar.co,CISO,Insurance Tech,1590,GCP,49,Verified Buyer,Maya Chen,100,VERIFIED
+priya.kim@dawnstar.co,Priya,Kim,Dawnstar HQ,dawnstar.co,CISO,Insurance Tech,1590,GCP,49,Verified Buyer,Maya Chen,100,VERIFIED
+avery.garcia@deepwell.net,Avery,Garcia,Deepwell Systems,deepwell.net,VP of Security,Insurance Tech,1913,AWS,20,Verified Buyer,Sofia Patel,100,VERIFIED
+diego.walsh@deepwell.net,Diego,Walsh,Deepwell Systems,deepwell.net,CISO,Insurance Tech,1913,AWS,20,Verified Buyer,Sofia Patel,100,VERIFIED
+priya.ibrahim@deepwell.net,Priya,Ibrahim,Deepwell Systems,deepwell.net,CISO,Insurance Tech,1913,AWS,20,Verified Buyer,Sofia Patel,100,VERIFIED
+skyler.ibrahim@deepwell.net,Skyler,Ibrahim,Deepwell Systems,deepwell.net,VP of Security,Insurance Tech,1913,AWS,20,Verified Buyer,Sofia Patel,100,VERIFIED
+quinn.costa@deployly.io,Quinn,Costa,Deployly HQ,deployly.io,VP of Security,Developer Tools,1254,AWS,69,Verified Buyer,Sofia Patel,100,VERIFIED
+skyler.novak@deployly.io,Skyler,Novak,Deployly HQ,deployly.io,Head of Cloud Infrastructure,Developer Tools,1254,AWS,69,Verified Buyer,Sofia Patel,100,VERIFIED
+jamie.walsh@dollarhive.io,Jamie,Walsh,Dollarhive Financial,dollarhive.io,Head of Cloud Infrastructure,Payments,609,GCP,68,Verified Buyer,Owen Blake,100,VERIFIED
+skyler.nguyen@dollarhive.io,Skyler,Nguyen,Dollarhive Financial,dollarhive.io,CISO,Payments,609,GCP,68,Verified Buyer,Owen Blake,100,VERIFIED
+casey.novak@eastbrook.net,Casey,Novak,Eastbrook,eastbrook.net,VP of Security,Payments,796,GCP,24,Verified Buyer,Sofia Patel,100,VERIFIED
+diego.walsh@eastwind.co,Diego,Walsh,Eastwind,eastwind.co,Head of Cloud Infrastructure,SaaS,1342,GCP,18,Verified Buyer,Owen Blake,100,VERIFIED
+hayden.rossi@eastwind.co,Hayden,Rossi,Eastwind,eastwind.co,CISO,SaaS,1342,GCP,18,Verified Buyer,Owen Blake,100,VERIFIED
+leah.singh@eastwind.co,Leah,Singh,Eastwind,eastwind.co,Head of Cloud Infrastructure,SaaS,1342,GCP,18,Verified Buyer,Owen Blake,100,VERIFIED
+casey.andersen@edgekit.co,Casey,Andersen,Edgekit Financial,edgekit.co,CISO,Insurance Tech,1005,AWS,17,Verified Buyer,Owen Blake,100,VERIFIED
+mateo.khan@edgekit.co,Mateo,Khan,Edgekit Financial,edgekit.co,Head of Cloud Infrastructure,Insurance Tech,1005,AWS,17,Verified Buyer,Owen Blake,100,VERIFIED
+taylor.garcia@equitylane.com,Taylor,Garcia,Equitylane Health,equitylane.com,CISO,Insurance Tech,379,AWS,62,Verified Buyer,Owen Blake,100,VERIFIED
+mateo.berg@foxfire.co,Mateo,Berg,Foxfire Systems,foxfire.co,Head of Cloud Infrastructure,Healthcare SaaS,1434,Azure,90,Verified Buyer,Owen Blake,100,VERIFIED
+riley.brooks@foxhollow.net,Riley,Brooks,Foxhollow,foxhollow.net,VP of Security,Healthcare SaaS,1053,AWS,79,Verified Buyer,Owen Blake,100,VERIFIED
+avery.brooks@fundora.co,Avery,Brooks,Fundora HQ,fundora.co,Head of Cloud Infrastructure,HR Tech,1310,AWS,76,Verified Buyer,Maya Chen,100,VERIFIED
+mateo.patel@fundora.co,Mateo,Patel,Fundora HQ,fundora.co,VP of Security,HR Tech,1310,AWS,76,Verified Buyer,Maya Chen,100,VERIFIED
+aisha.berg@glasswing.net,Aisha,Berg,Glasswing Labs,glasswing.net,VP of Security,Healthcare SaaS,1314,AWS,73,Verified Buyer,Sofia Patel,100,VERIFIED
+jamie.patel@glasswing.net,Jamie,Patel,Glasswing Labs,glasswing.net,Head of Cloud Infrastructure,Healthcare SaaS,1314,AWS,73,Verified Buyer,Sofia Patel,100,VERIFIED
+morgan.kim@greyhaven.com,Morgan,Kim,Greyhaven HQ,greyhaven.com,Head of Cloud Infrastructure,Payments,916,Azure,24,Verified Buyer,Sofia Patel,100,VERIFIED
+reese.garcia@greyhaven.com,Reese,Garcia,Greyhaven HQ,greyhaven.com,Head of Cloud Infrastructure,Payments,916,Azure,24,Verified Buyer,Sofia Patel,100,VERIFIED
+avery.khan@gridmint.io,Avery,Khan,Gridmint Cloud,gridmint.io,VP of Security,HR Tech,556,Azure,87,Verified Buyer,Maya Chen,100,VERIFIED
+cameron.andersen@gridmint.io,Cameron,Andersen,Gridmint Cloud,gridmint.io,Head of Cloud Infrastructure,HR Tech,556,Azure,87,Verified Buyer,Maya Chen,100,VERIFIED
+cameron.walsh@gridmint.io,Cameron,Walsh,Gridmint Cloud,gridmint.io,CISO,HR Tech,556,Azure,87,Verified Buyer,Maya Chen,100,VERIFIED
+riley.nguyen@gridmint.io,Riley,Nguyen,Gridmint Cloud,gridmint.io,CISO,HR Tech,556,Azure,87,Verified Buyer,Maya Chen,100,VERIFIED
+cameron.murphy@hartwell.io,Cameron,Murphy,Hartwell Systems,hartwell.io,VP of Security,Payments,834,Azure,16,Verified Buyer,Sofia Patel,100,VERIFIED
+jonah.brooks@hartwell.io,Jonah,Brooks,Hartwell Systems,hartwell.io,VP of Security,Payments,834,Azure,16,Verified Buyer,Sofia Patel,100,VERIFIED
+mateo.novak@hartwell.io,Mateo,Novak,Hartwell Systems,hartwell.io,Head of Cloud Infrastructure,Payments,834,Azure,16,Verified Buyer,Sofia Patel,100,VERIFIED
+aisha.kim@helixpay.com,Aisha,Kim,Helixpay Pay,helixpay.com,CISO,Fintech,1818,AWS,36,Verified Buyer,Sofia Patel,100,VERIFIED
+drew.khan@honeywellx.dev,Drew,Khan,Honeywellx,honeywellx.dev,VP of Security,Developer Tools,1501,Azure,11,Verified Buyer,Sofia Patel,100,VERIFIED
+mateo.andersen@inkblot.co,Mateo,Andersen,Inkblot HQ,inkblot.co,Head of Cloud Infrastructure,HR Tech,1814,AWS,17,Verified Buyer,Maya Chen,100,VERIFIED
+diego.singh@invoicely.co,Diego,Singh,Invoicely,invoicely.co,VP of Security,Payments,1157,Azure,53,Verified Buyer,Sofia Patel,100,VERIFIED
+aisha.walsh@ironclad.co,Aisha,Walsh,Ironclad Systems,ironclad.co,Head of Cloud Infrastructure,Developer Tools,391,AWS,73,Verified Buyer,Sofia Patel,100,VERIFIED
+mateo.brooks@jadeite.net,Mateo,Brooks,Jadeite Systems,jadeite.net,Head of Cloud Infrastructure,Healthcare SaaS,832,AWS,45,Verified Buyer,Sofia Patel,100,VERIFIED
+priya.garcia@jadeite.net,Priya,Garcia,Jadeite Systems,jadeite.net,VP of Security,Healthcare SaaS,832,AWS,20,Verified Buyer,Sofia Patel,100,VERIFIED
+skyler.brooks@jadeite.net,Skyler,Brooks,Jadeite Systems,jadeite.net,Head of Cloud Infrastructure,Healthcare SaaS,832,AWS,41,Verified Buyer,Sofia Patel,100,VERIFIED
+cameron.walsh@jensen.dev,Cameron,Walsh,Jensen,jensen.dev,Head of Cloud Infrastructure,HR Tech,464,GCP,45,Verified Buyer,Sofia Patel,100,VERIFIED
+hayden.silva@jollyroger.io,Hayden,Silva,Jollyroger HQ,jollyroger.io,Head of Cloud Infrastructure,HR Tech,412,Azure,86,Verified Buyer,Owen Blake,100,VERIFIED
+jordan.singh@jollyroger.io,Jordan,Singh,Jollyroger HQ,jollyroger.io,VP of Security,HR Tech,412,Azure,86,Verified Buyer,Owen Blake,100,VERIFIED
+skyler.patel@jollyroger.io,Skyler,Patel,Jollyroger HQ,jollyroger.io,Head of Cloud Infrastructure,HR Tech,412,Azure,86,Verified Buyer,Owen Blake,100,VERIFIED
+avery.khan@kindling.co,Avery,Khan,Kindling Pay,kindling.co,Head of Cloud Infrastructure,Developer Tools,663,GCP,44,Verified Buyer,Sofia Patel,100,VERIFIED
+priya.andersen@kindling.co,Priya,Andersen,Kindling Pay,kindling.co,VP of Security,Developer Tools,663,AWS,44,Verified Buyer,Sofia Patel,100,VERIFIED
+avery.khan@kingfisher.io,Avery,Khan,Kingfisher HQ,kingfisher.io,Head of Cloud Infrastructure,SaaS,893,GCP,75,Verified Buyer,Owen Blake,100,VERIFIED
+mateo.berg@kitebank.net,Mateo,Berg,Kitebank Financial,kitebank.net,VP of Security,Insurance Tech,351,GCP,79,Verified Buyer,Maya Chen,100,VERIFIED
+reese.walsh@kitebank.net,Reese,Walsh,Kitebank Financial,kitebank.net,VP of Security,Insurance Tech,351,GCP,79,Verified Buyer,Maya Chen,100,VERIFIED
+omar.silva@kowalski.net,Omar,Silva,Kowalski Pay,kowalski.net,CISO,Payments,347,Azure,51,Verified Buyer,Maya Chen,100,VERIFIED
+reese.silva@kowalski.net,Reese,Silva,Kowalski Pay,kowalski.net,Head of Cloud Infrastructure,Payments,347,Azure,51,Verified Buyer,Maya Chen,100,VERIFIED
+casey.ibrahim@lendora.com,Casey,Ibrahim,Lendora HQ,lendora.com,CISO,Insurance Tech,905,GCP,72,Verified Buyer,Owen Blake,100,VERIFIED
+morgan.garcia@lendora.com,Morgan,Garcia,Lendora HQ,lendora.com,VP of Security,Healthcare SaaS,905,GCP,72,Verified Buyer,Owen Blake,100,VERIFIED
+casey.nguyen@lennox.dev,Casey,Nguyen,Lennox,lennox.dev,CISO,SaaS,1965,GCP,15,Verified Buyer,Maya Chen,100,VERIFIED
+jamie.murphy@lennox.dev,Jamie,Murphy,Lennox,lennox.dev,VP of Security,SaaS,1965,GCP,15,Verified Buyer,Maya Chen,100,VERIFIED
+sam.brooks@lennox.dev,Sam,Brooks,Lennox,lennox.dev,Head of Cloud Infrastructure,SaaS,1965,GCP,15,Verified Buyer,Maya Chen,100,VERIFIED
+avery.khan@longbow.dev,Avery,Khan,Longbow Health,longbow.dev,VP of Security,HR Tech,573,GCP,86,Verified Buyer,Owen Blake,100,VERIFIED
+morgan.andersen@longbow.dev,Morgan,Andersen,Longbow Health,longbow.dev,CISO,HR Tech,573,GCP,86,Verified Buyer,Owen Blake,100,VERIFIED
+leah.berg@lowell.com,Leah,Berg,Lowell Health,lowell.com,VP of Security,Healthcare SaaS,1778,GCP,70,Verified Buyer,Sofia Patel,100,VERIFIED
+skyler.ibrahim@lowell.com,Skyler,Ibrahim,Lowell Health,lowell.com,VP of Security,Healthcare SaaS,1778,AWS,70,Verified Buyer,Sofia Patel,100,VERIFIED
+diego.khan@maddox.net,Diego,Khan,Maddox Systems,maddox.net,Head of Cloud Infrastructure,Insurance Tech,1055,Azure,87,Verified Buyer,Maya Chen,100,VERIFIED
+leah.novak@maddox.net,Leah,Novak,Maddox Systems,maddox.net,VP of Security,Insurance Tech,1055,Azure,87,Verified Buyer,Maya Chen,100,VERIFIED
+morgan.costa@maddox.net,Morgan,Costa,Maddox Systems,maddox.net,VP of Security,Insurance Tech,1055,Azure,87,Verified Buyer,Maya Chen,100,VERIFIED
+leah.murphy@mintclear.com,Leah,Murphy,Mintclear,mintclear.com,VP of Security,Insurance Tech,553,Azure,54,Verified Buyer,Sofia Patel,100,VERIFIED
+taylor.singh@mintclear.com,Taylor,Singh,Mintclear,mintclear.com,VP of Security,Insurance Tech,553,Azure,54,Verified Buyer,Sofia Patel,100,VERIFIED
+leah.berg@mintpath.io,Leah,Berg,Mintpath Health,mintpath.io,CISO,Insurance Tech,1902,Azure,13,Verified Buyer,Maya Chen,100,VERIFIED
+nina.kim@mintpath.io,Nina,Kim,Mintpath Health,mintpath.io,Head of Cloud Infrastructure,Insurance Tech,1902,Azure,13,Verified Buyer,Maya Chen,100,VERIFIED
+aisha.walsh@mistvale.dev,Aisha,Walsh,Mistvale Labs,mistvale.dev,Head of Cloud Infrastructure,SaaS,289,GCP,31,Verified Buyer,Owen Blake,100,VERIFIED
+cameron.novak@mistvale.dev,Cameron,Novak,Mistvale Labs,mistvale.dev,Head of Cloud Infrastructure,SaaS,289,GCP,31,Verified Buyer,Owen Blake,100,VERIFIED
+diego.rossi@mistvale.dev,Diego,Rossi,Mistvale Labs,mistvale.dev,VP of Security,SaaS,289,GCP,31,Verified Buyer,Owen Blake,100,VERIFIED
+morgan.ibrahim@mistvale.dev,Morgan,Ibrahim,Mistvale Labs,mistvale.dev,VP of Security,SaaS,289,GCP,31,Verified Buyer,Owen Blake,100,VERIFIED
+nina.rossi@moonridge.co,Nina,Rossi,Moonridge,moonridge.co,CISO,Developer Tools,1423,Azure,22,Verified Buyer,Owen Blake,100,VERIFIED
+omar.brooks@moonridge.co,Omar,Brooks,Moonridge,moonridge.co,VP of Security,Developer Tools,1423,Azure,22,Verified Buyer,Owen Blake,100,VERIFIED
+quinn.patel@moonridge.co,Quinn,Patel,Moonridge,moonridge.co,VP of Security,Developer Tools,1423,Azure,22,Verified Buyer,Owen Blake,100,VERIFIED
+nina.silva@navarro.dev,Nina,Silva,Navarro Labs,navarro.dev,CISO,SaaS,1841,GCP,27,Verified Buyer,Sofia Patel,100,VERIFIED
+nina.berg@nightwatch.co,Nina,Berg,Nightwatch,nightwatch.co,CISO,Healthcare SaaS,1869,Azure,56,Verified Buyer,Sofia Patel,100,VERIFIED
+reese.khan@nightwatch.co,Reese,Khan,Nightwatch,nightwatch.co,CISO,Healthcare SaaS,1869,Azure,56,Verified Buyer,Sofia Patel,100,VERIFIED
+sam.novak@nightwatch.co,Sam,Novak,Nightwatch,nightwatch.co,Head of Cloud Infrastructure,Healthcare SaaS,1869,Azure,56,Verified Buyer,Sofia Patel,100,VERIFIED
+leah.nguyen@northstarx.io,Leah,Nguyen,Northstarx Health,northstarx.io,Head of Cloud Infrastructure,Healthcare SaaS,1856,Azure,85,Verified Buyer,Sofia Patel,100,VERIFIED
+skyler.costa@northstarx.io,Skyler,Costa,Northstarx Health,northstarx.io,CISO,SaaS,1856,Azure,85,Verified Buyer,Sofia Patel,100,VERIFIED
+taylor.patel@northstarx.io,Taylor,Patel,Northstarx Health,northstarx.io,VP of Security,Fintech,1856,Azure,85,Verified Buyer,Sofia Patel,100,VERIFIED
+jonah.silva@novapay.co,Jonah,Silva,Novapay Health,novapay.co,Head of Cloud Infrastructure,Fintech,1652,AWS,47,Verified Buyer,Owen Blake,100,VERIFIED
+nina.rossi@novapay.co,Nina,Rossi,Novapay Health,novapay.co,VP of Security,Fintech,1652,AWS,47,Verified Buyer,Owen Blake,100,VERIFIED
+casey.singh@oakenshield.com,Casey,Singh,Oakenshield Financial,oakenshield.com,VP of Security,Insurance Tech,1109,GCP,30,Verified Buyer,Maya Chen,100,VERIFIED
+riley.costa@oakenshield.com,Riley,Costa,Oakenshield Financial,oakenshield.com,CISO,Fintech,1109,GCP,17,Verified Buyer,Maya Chen,100,VERIFIED
+quinn.kim@oakline.com,Quinn,Kim,Oakline,oakline.com,Head of Cloud Infrastructure,Payments,998,AWS,19,Verified Buyer,Owen Blake,100,VERIFIED
+quinn.murphy@oakline.com,Quinn,Murphy,Oakline,oakline.com,VP of Security,Payments,998,AWS,19,Verified Buyer,Owen Blake,100,VERIFIED
+riley.walsh@oakline.com,Riley,Walsh,Oakline,oakline.com,VP of Security,Payments,998,AWS,19,Verified Buyer,Owen Blake,100,VERIFIED
+casey.silva@openlane.co,Casey,Silva,Openlane Financial,openlane.co,Head of Cloud Infrastructure,SaaS,785,Azure,30,Verified Buyer,Sofia Patel,100,VERIFIED
+jamie.nguyen@openlane.co,Jamie,Nguyen,Openlane Financial,openlane.co,Head of Cloud Infrastructure,SaaS,785,Azure,30,Verified Buyer,Sofia Patel,100,VERIFIED
+priya.nguyen@openlane.co,Priya,Nguyen,Openlane Financial,openlane.co,VP of Security,SaaS,785,Azure,30,Verified Buyer,Sofia Patel,100,VERIFIED
+riley.khan@openlane.co,Riley,Khan,Openlane Financial,openlane.co,VP of Security,SaaS,785,Azure,30,Verified Buyer,Sofia Patel,100,VERIFIED
+skyler.andersen@openledger.net,Skyler,Andersen,Openledger HQ,openledger.net,Head of Cloud Infrastructure,Healthcare SaaS,602,AWS,38,Verified Buyer,Sofia Patel,100,VERIFIED
+aisha.singh@ortega.co,Aisha,Singh,Ortega Financial,ortega.co,CISO,SaaS,698,GCP,19,Verified Buyer,Owen Blake,100,VERIFIED
+alex.walsh@ortega.co,Alex,Walsh,Ortega Financial,ortega.co,Head of Cloud Infrastructure,SaaS,698,GCP,19,Verified Buyer,Owen Blake,100,VERIFIED
+drew.garcia@ortega.co,Drew,Garcia,Ortega Financial,ortega.co,Head of Cloud Infrastructure,SaaS,698,GCP,19,Verified Buyer,Owen Blake,100,VERIFIED
+mateo.nguyen@ortega.co,Mateo,Nguyen,Ortega Financial,ortega.co,VP of Security,SaaS,698,GCP,19,Verified Buyer,Owen Blake,100,VERIFIED
+avery.brooks@paperkite.co,Avery,Brooks,Paperkite,paperkite.co,Head of Cloud Infrastructure,Healthcare SaaS,1094,GCP,36,Verified Buyer,Sofia Patel,100,VERIFIED
+hayden.garcia@paperkite.co,Hayden,Garcia,Paperkite,paperkite.co,Head of Cloud Infrastructure,Healthcare SaaS,1094,AWS,44,Verified Buyer,Sofia Patel,100,VERIFIED
+omar.ibrahim@paredes.net,Omar,Ibrahim,Paredes Systems,paredes.net,VP of Security,SaaS,1727,GCP,45,Verified Buyer,Owen Blake,100,VERIFIED
+reese.silva@paredes.net,Reese,Silva,Paredes Systems,paredes.net,VP of Security,SaaS,1727,GCP,45,Verified Buyer,Owen Blake,100,VERIFIED
+alex.walsh@paynest.io,Alex,Walsh,Paynest Cloud,paynest.io,VP of Security,HR Tech,1292,GCP,22,Verified Buyer,Maya Chen,100,VERIFIED
+omar.ibrahim@paynest.io,Omar,Ibrahim,Paynest Cloud,paynest.io,VP of Security,HR Tech,1292,GCP,35,Verified Buyer,Maya Chen,100,VERIFIED
+alex.kim@peregrine.dev,Alex,Kim,Peregrine Cloud,peregrine.dev,VP of Security,Fintech,833,Azure,36,Verified Buyer,Maya Chen,100,VERIFIED
+jordan.brooks@peregrine.dev,Jordan,Brooks,Peregrine Cloud,peregrine.dev,CISO,Fintech,833,Azure,36,Verified Buyer,Maya Chen,100,VERIFIED
+leah.novak@peregrine.dev,Leah,Novak,Peregrine Cloud,peregrine.dev,Head of Cloud Infrastructure,Fintech,833,Azure,36,Verified Buyer,Maya Chen,100,VERIFIED
+mateo.andersen@peregrine.dev,Mateo,Andersen,Peregrine Cloud,peregrine.dev,Head of Cloud Infrastructure,Fintech,833,Azure,36,Verified Buyer,Maya Chen,100,VERIFIED
+casey.rossi@quickbeam.dev,Casey,Rossi,Quickbeam Financial,quickbeam.dev,CISO,Healthcare SaaS,1617,AWS,69,Verified Buyer,Maya Chen,100,VERIFIED
+cameron.singh@quickclear.net,Cameron,Singh,Quickclear Health,quickclear.net,Head of Cloud Infrastructure,Payments,1549,Azure,27,Verified Buyer,Owen Blake,100,VERIFIED
+casey.rossi@quickclear.net,Casey,Rossi,Quickclear Health,quickclear.net,VP of Security,Payments,1549,Azure,27,Verified Buyer,Owen Blake,100,VERIFIED
+parker.khan@quickclear.net,Parker,Khan,Quickclear Health,quickclear.net,VP of Security,Payments,1549,AWS,27,Verified Buyer,Owen Blake,100,VERIFIED
+priya.walsh@quickclear.net,Priya,Walsh,Quickclear Health,quickclear.net,CISO,Payments,1549,GCP,27,Verified Buyer,Owen Blake,100,VERIFIED
+casey.khan@quietwater.co,Casey,Khan,Quietwater Pay,quietwater.co,Head of Cloud Infrastructure,HR Tech,1145,Azure,8,Verified Buyer,Sofia Patel,100,VERIFIED
+jamie.rossi@quietwater.co,Jamie,Rossi,Quietwater Pay,quietwater.co,CISO,HR Tech,1145,Azure,23,Verified Buyer,Sofia Patel,100,VERIFIED
+casey.silva@quintero.co,Casey,Silva,Quintero Pay,quintero.co,Head of Cloud Infrastructure,Developer Tools,1245,AWS,15,Verified Buyer,Owen Blake,100,VERIFIED
+priya.singh@quintero.co,Priya,Singh,Quintero Pay,quintero.co,CISO,Developer Tools,1245,AWS,15,Verified Buyer,Owen Blake,100,VERIFIED
+sam.rossi@quintero.co,Sam,Rossi,Quintero Pay,quintero.co,Head of Cloud Infrastructure,Developer Tools,1245,AWS,15,Verified Buyer,Owen Blake,100,VERIFIED
+skyler.costa@quintero.co,Skyler,Costa,Quintero Pay,quintero.co,VP of Security,Developer Tools,1245,AWS,15,Verified Buyer,Owen Blake,100,VERIFIED
+morgan.walsh@rainier.net,Morgan,Walsh,Rainier HQ,rainier.net,VP of Security,Healthcare SaaS,361,AWS,16,Verified Buyer,Owen Blake,100,VERIFIED
+taylor.rossi@rainier.net,Taylor,Rossi,Rainier HQ,rainier.net,Head of Cloud Infrastructure,Healthcare SaaS,361,AWS,32,Verified Buyer,Owen Blake,100,VERIFIED
+diego.rossi@ramos.net,Diego,Rossi,Ramos Labs,ramos.net,VP of Security,Payments,919,AWS,50,Verified Buyer,Sofia Patel,100,VERIFIED
+jordan.novak@ramos.net,Jordan,Novak,Ramos Labs,ramos.net,Head of Cloud Infrastructure,Payments,919,AWS,50,Verified Buyer,Sofia Patel,100,VERIFIED
+omar.costa@ramos.net,Omar,Costa,Ramos Labs,ramos.net,Head of Cloud Infrastructure,Payments,919,AWS,50,Verified Buyer,Sofia Patel,100,VERIFIED
+alex.kim@riskora.net,Alex,Kim,Riskora HQ,riskora.net,Head of Cloud Infrastructure,SaaS,293,AWS,17,Verified Buyer,Owen Blake,100,VERIFIED
+drew.berg@riskora.net,Drew,Berg,Riskora HQ,riskora.net,VP of Security,SaaS,293,AWS,23,Verified Buyer,Owen Blake,100,VERIFIED
+jonah.rossi@riverbank.com,Jonah,Rossi,Riverbank,riverbank.com,CISO,Fintech,1079,Azure,77,Verified Buyer,Owen Blake,100,VERIFIED
+sam.costa@riverbank.com,Sam,Costa,Riverbank,riverbank.com,VP of Security,Fintech,1079,Azure,77,Verified Buyer,Owen Blake,100,VERIFIED
+jamie.murphy@rookery.net,Jamie,Murphy,Rookery Systems,rookery.net,Head of Cloud Infrastructure,Payments,1872,GCP,26,Verified Buyer,Owen Blake,100,VERIFIED
+parker.brooks@rookery.net,Parker,Brooks,Rookery Systems,rookery.net,VP of Security,Payments,1872,GCP,26,Verified Buyer,Owen Blake,100,VERIFIED
+riley.novak@rookery.net,Riley,Novak,Rookery Systems,rookery.net,CISO,Payments,1872,GCP,26,Verified Buyer,Owen Blake,100,VERIFIED
+jonah.novak@salazar.io,Jonah,Novak,Salazar Health,salazar.io,VP of Security,SaaS,604,AWS,21,Verified Buyer,Sofia Patel,100,VERIFIED
+jordan.garcia@salazar.io,Jordan,Garcia,Salazar Health,salazar.io,Head of Cloud Infrastructure,SaaS,604,AWS,19,Verified Buyer,Sofia Patel,100,VERIFIED
+jordan.singh@salazar.io,Jordan,Singh,Salazar Health,salazar.io,VP of Security,SaaS,604,AWS,39,Verified Buyer,Sofia Patel,100,VERIFIED
+diego.nguyen@snowline.net,Diego,Nguyen,Snowline Health,snowline.net,Head of Cloud Infrastructure,Healthcare SaaS,363,GCP,19,Verified Buyer,Owen Blake,100,VERIFIED
+priya.walsh@snowline.net,Priya,Walsh,Snowline Health,snowline.net,CISO,Healthcare SaaS,363,GCP,19,Verified Buyer,Owen Blake,100,VERIFIED
+casey.patel@spendwise.io,Casey,Patel,Spendwise Cloud,spendwise.io,Head of Cloud Infrastructure,Developer Tools,1465,Azure,59,Verified Buyer,Owen Blake,100,VERIFIED
+hayden.murphy@spendwise.io,Hayden,Murphy,Spendwise Cloud,spendwise.io,CISO,Developer Tools,1465,Azure,59,Verified Buyer,Owen Blake,100,VERIFIED
+leah.costa@spendwise.io,Leah,Costa,Spendwise Cloud,spendwise.io,Head of Cloud Infrastructure,Developer Tools,1465,Azure,59,Verified Buyer,Owen Blake,100,VERIFIED
+leah.khan@stackwell.dev,Leah,Khan,Stackwell,stackwell.dev,VP of Security,Developer Tools,1402,Azure,54,Verified Buyer,Sofia Patel,100,VERIFIED
+leah.walsh@stackwell.dev,Leah,Walsh,Stackwell,stackwell.dev,VP of Security,Developer Tools,1402,Azure,54,Verified Buyer,Sofia Patel,100,VERIFIED
+skyler.costa@stackwell.dev,Skyler,Costa,Stackwell,stackwell.dev,VP of Security,Developer Tools,1402,Azure,54,Verified Buyer,Sofia Patel,100,VERIFIED
+avery.walsh@starling.co,Avery,Walsh,Starling Health,starling.co,VP of Security,SaaS,1990,Azure,67,Verified Buyer,Maya Chen,100,VERIFIED
+diego.costa@starling.co,Diego,Costa,Starling Health,starling.co,VP of Security,SaaS,1990,Azure,67,Verified Buyer,Maya Chen,100,VERIFIED
+omar.patel@starling.co,Omar,Patel,Starling Health,starling.co,CISO,SaaS,1990,Azure,67,Verified Buyer,Maya Chen,100,VERIFIED
+reese.brooks@starling.co,Reese,Brooks,Starling Health,starling.co,VP of Security,SaaS,1990,Azure,67,Verified Buyer,Maya Chen,100,VERIFIED
+riley.novak@starling.co,Riley,Novak,Starling Health,starling.co,CISO,SaaS,1990,Azure,67,Verified Buyer,Maya Chen,100,VERIFIED
+taylor.novak@starling.co,Taylor,Novak,Starling Health,starling.co,CISO,SaaS,1990,Azure,67,Verified Buyer,Maya Chen,100,VERIFIED
+jonah.novak@thunderbay.co,Jonah,Novak,Thunderbay Cloud,thunderbay.co,VP of Security,Insurance Tech,541,Azure,60,Verified Buyer,Maya Chen,100,VERIFIED
+quinn.khan@torres.com,Quinn,Khan,Torres Health,torres.com,Head of Cloud Infrastructure,Fintech,1150,Azure,25,Verified Buyer,Owen Blake,100,VERIFIED
+diego.rossi@trustlyx.dev,Diego,Rossi,Trustlyx,trustlyx.dev,CISO,HR Tech,1514,Azure,43,Verified Buyer,Maya Chen,100,VERIFIED
+drew.nguyen@trustlyx.dev,Drew,Nguyen,Trustlyx,trustlyx.dev,Head of Cloud Infrastructure,HR Tech,1514,Azure,43,Verified Buyer,Maya Chen,100,VERIFIED
+morgan.andersen@twinleaf.net,Morgan,Andersen,Twinleaf Labs,twinleaf.net,VP of Security,Developer Tools,371,AWS,42,Verified Buyer,Sofia Patel,100,VERIFIED
+jamie.berg@ueda.net,Jamie,Berg,Ueda Financial,ueda.net,VP of Security,HR Tech,861,Azure,29,Verified Buyer,Maya Chen,100,VERIFIED
+skyler.berg@ueda.net,Skyler,Berg,Ueda Financial,ueda.net,VP of Security,HR Tech,861,Azure,37,Verified Buyer,Maya Chen,100,VERIFIED
+hayden.patel@ultraviolet.co,Hayden,Patel,Ultraviolet Financial,ultraviolet.co,Head of Cloud Infrastructure,Insurance Tech,1459,AWS,51,Verified Buyer,Sofia Patel,100,VERIFIED
+omar.kim@ultraviolet.co,Omar,Kim,Ultraviolet Financial,ultraviolet.co,VP of Security,Insurance Tech,1459,AWS,51,Verified Buyer,Sofia Patel,100,VERIFIED
+casey.berg@umbrella.dev,Casey,Berg,Umbrella Cloud,umbrella.dev,Head of Cloud Infrastructure,Payments,387,AWS,61,Verified Buyer,Owen Blake,100,VERIFIED
+jonah.singh@umbrella.dev,Jonah,Singh,Umbrella Cloud,umbrella.dev,CISO,Payments,387,AWS,61,Verified Buyer,Owen Blake,100,VERIFIED
+jordan.patel@umbrella.dev,Jordan,Patel,Umbrella Cloud,umbrella.dev,Head of Cloud Infrastructure,Payments,387,AWS,61,Verified Buyer,Owen Blake,100,VERIFIED
+omar.khan@umbrella.dev,Omar,Khan,Umbrella Cloud,umbrella.dev,CISO,Payments,387,AWS,61,Verified Buyer,Owen Blake,100,VERIFIED
+cameron.ibrahim@upliftpay.io,Cameron,Ibrahim,Upliftpay Financial,upliftpay.io,VP of Security,Developer Tools,809,AWS,39,Verified Buyer,Owen Blake,100,VERIFIED
+skyler.murphy@upliftpay.io,Skyler,Murphy,Upliftpay Financial,upliftpay.io,Head of Cloud Infrastructure,Developer Tools,809,Azure,35,Verified Buyer,Owen Blake,100,VERIFIED
+riley.ibrahim@vanguard.co,Riley,Ibrahim,Vanguard Financial,vanguard.co,Head of Cloud Infrastructure,SaaS,1011,GCP,12,Verified Buyer,Owen Blake,100,VERIFIED
+cameron.singh@vaultly.com,Cameron,Singh,Vaultly Labs,vaultly.com,Head of Cloud Infrastructure,Fintech,1191,GCP,59,Verified Buyer,Maya Chen,100,VERIFIED
+drew.patel@vaultly.com,Drew,Patel,Vaultly Labs,vaultly.com,VP of Security,Fintech,1191,GCP,59,Verified Buyer,Maya Chen,100,VERIFIED
+parker.novak@vaultly.com,Parker,Novak,Vaultly Labs,vaultly.com,CISO,Fintech,1191,GCP,59,Verified Buyer,Maya Chen,100,VERIFIED
+riley.ibrahim@vaultly.com,Riley,Ibrahim,Vaultly Labs,vaultly.com,CISO,Fintech,1191,GCP,59,Verified Buyer,Maya Chen,100,VERIFIED
+skyler.novak@voltara.com,Skyler,Novak,Voltara Cloud,voltara.com,Head of Cloud Infrastructure,Payments,1031,Azure,87,Verified Buyer,Maya Chen,100,VERIFIED
+taylor.patel@voltara.com,Taylor,Patel,Voltara Cloud,voltara.com,CISO,SaaS,1031,Azure,87,Verified Buyer,Maya Chen,100,VERIFIED
+jonah.kim@walsh.co,Jonah,Kim,Walsh Cloud,walsh.co,Head of Cloud Infrastructure,Payments,1239,AWS,51,Verified Buyer,Maya Chen,100,VERIFIED
+skyler.berg@walsh.co,Skyler,Berg,Walsh Cloud,walsh.co,Head of Cloud Infrastructure,Payments,1239,AWS,51,Verified Buyer,Maya Chen,100,VERIFIED
+taylor.brooks@walsh.co,Taylor,Brooks,Walsh Cloud,walsh.co,CISO,Payments,1239,AWS,51,Verified Buyer,Maya Chen,100,VERIFIED
+alex.singh@whitecliff.com,Alex,Singh,Whitecliff Health,whitecliff.com,VP of Security,Healthcare SaaS,271,Azure,62,Verified Buyer,Owen Blake,100,VERIFIED
+mateo.brooks@whitecliff.com,Mateo,Brooks,Whitecliff Health,whitecliff.com,CISO,Fintech,271,Azure,62,Verified Buyer,Owen Blake,100,VERIFIED
+nina.murphy@windermere.io,Nina,Murphy,Windermere HQ,windermere.io,Head of Cloud Infrastructure,Insurance Tech,659,AWS,53,Verified Buyer,Owen Blake,100,VERIFIED
+leah.patel@wiremint.co,Leah,Patel,Wiremint Pay,wiremint.co,VP of Security,Payments,1964,AWS,46,Verified Buyer,Maya Chen,100,VERIFIED
+priya.singh@wiremint.co,Priya,Singh,Wiremint Pay,wiremint.co,CISO,Payments,1964,AWS,46,Verified Buyer,Maya Chen,100,VERIFIED
+hayden.kim@xu.dev,Hayden,Kim,Xu Cloud,xu.dev,CISO,Insurance Tech,955,AWS,13,Verified Buyer,Owen Blake,100,VERIFIED
+jamie.costa@xu.dev,Jamie,Costa,Xu Cloud,xu.dev,Head of Cloud Infrastructure,Insurance Tech,955,AWS,13,Verified Buyer,Owen Blake,100,VERIFIED
+aisha.brooks@yellowstone.com,Aisha,Brooks,Yellowstone HQ,yellowstone.com,VP of Security,Developer Tools,886,Azure,89,Verified Buyer,Owen Blake,100,VERIFIED
+alex.andersen@yellowstone.com,Alex,Andersen,Yellowstone HQ,yellowstone.com,Head of Cloud Infrastructure,Developer Tools,886,Azure,89,Verified Buyer,Owen Blake,100,VERIFIED
+jonah.andersen@yieldly.co,Jonah,Andersen,Yieldly HQ,yieldly.co,Head of Cloud Infrastructure,Insurance Tech,1254,AWS,53,Verified Buyer,Sofia Patel,100,VERIFIED
+leah.walsh@yieldly.co,Leah,Walsh,Yieldly HQ,yieldly.co,Head of Cloud Infrastructure,Insurance Tech,1254,AWS,53,Verified Buyer,Sofia Patel,100,VERIFIED
+skyler.nguyen@yieldly.co,Skyler,Nguyen,Yieldly HQ,yieldly.co,VP of Security,Insurance Tech,1254,AWS,53,Verified Buyer,Sofia Patel,100,VERIFIED
+avery.kim@yonder.io,Avery,Kim,Yonder Labs,yonder.io,CISO,Developer Tools,941,Azure,52,Verified Buyer,Maya Chen,100,VERIFIED
+jamie.silva@yonder.io,Jamie,Silva,Yonder Labs,yonder.io,VP of Security,Developer Tools,941,Azure,52,Verified Buyer,Maya Chen,100,VERIFIED
+jonah.walsh@yonder.io,Jonah,Walsh,Yonder Labs,yonder.io,Head of Cloud Infrastructure,Developer Tools,941,Azure,52,Verified Buyer,Maya Chen,100,VERIFIED
+alex.kim@youngblood.com,Alex,Kim,Youngblood Labs,youngblood.com,CISO,Payments,987,Azure,70,Verified Buyer,Maya Chen,100,VERIFIED
+riley.ibrahim@youngblood.com,Riley,Ibrahim,Youngblood Labs,youngblood.com,VP of Security,Payments,987,Azure,70,Verified Buyer,Maya Chen,100,VERIFIED
+taylor.murphy@youngblood.com,Taylor,Murphy,Youngblood Labs,youngblood.com,VP of Security,Payments,987,Azure,70,Verified Buyer,Maya Chen,100,VERIFIED
+jonah.nguyen@zimmerman.dev,Jonah,Nguyen,Zimmerman,zimmerman.dev,VP of Security,Developer Tools,585,Azure,89,Verified Buyer,Maya Chen,100,VERIFIED
+jonah.patel@zimmerman.dev,Jonah,Patel,Zimmerman,zimmerman.dev,Head of Cloud Infrastructure,Developer Tools,585,Azure,89,Verified Buyer,Maya Chen,100,VERIFIED
+skyler.brooks@zincworks.net,Skyler,Brooks,Zincworks,zincworks.net,VP of Security,Fintech,959,Azure,63,Verified Buyer,Sofia Patel,100,VERIFIED

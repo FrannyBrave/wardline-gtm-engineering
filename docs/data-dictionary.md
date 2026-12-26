@@ -35,3 +35,15 @@ All files below are synthetic and intentionally dirty. `_canonical_companies.csv
 - Zendesk includes at-risk accounts with 20+ open setup tickets.
 - Marcus's tracker has 14 tabs, inconsistent headers, blank rows, messy dates (`waiting on IT`, `TBD`, `10/4`), and hand-typed Red/Yellow/Green notes.
 - The partner risk file is a weekly email CSV with no clean account-id schema.
+
+## Build 1 outputs
+
+| File | What it contains |
+| --- | --- |
+| `data/processed/verified_security_buyers.csv` | Full verified ICP buyer records with enrichment provenance |
+| `data/processed/instantly_outbound_buyers.csv` | Instantly-ready outbound list |
+| `data/processed/hubspot_outbound_buyers.csv` | HubSpot-ready outbound list |
+| `data/processed/build1_rejection_suppression_log.csv` | Every dropped or suppressed row and its reason code |
+| `data/processed/build1_row_decisions.csv` | Disposition for every ingested source row |
+| `data/processed/build1_funnel_summary.json` | Before-and-after counts |
+| `data/reference/domain_aliases.csv` | Salesforce-derived alias to canonical domain map |

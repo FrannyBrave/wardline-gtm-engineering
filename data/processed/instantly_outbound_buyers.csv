@@ -1,0 +1,217 @@
+email,first_name,last_name,company_name,website,title,bdr_owner,icp_score,cloud_provider,industry,employee_count,canonical_domain
+drew.brooks@aeroledger.com,Drew,Brooks,Aeroledger Financial,aeroledger.com,Head of Cloud Infrastructure,Owen Blake,100,AWS,Payments,951,aeroledger.com
+mateo.silva@aeroledger.com,Mateo,Silva,Aeroledger Financial,aeroledger.com,CISO,Owen Blake,100,AWS,Payments,951,aeroledger.com
+taylor.nguyen@aeroledger.com,Taylor,Nguyen,Aeroledger Financial,aeroledger.com,Head of Cloud Infrastructure,Owen Blake,100,AWS,Payments,951,aeroledger.com
+alex.costa@afterglow.dev,Alex,Costa,Afterglow Financial,afterglow.dev,VP of Security,Maya Chen,100,AWS,Payments,238,afterglow.dev
+avery.kim@afterglow.dev,Avery,Kim,Afterglow Financial,afterglow.dev,VP of Security,Maya Chen,100,AWS,Payments,238,afterglow.dev
+diego.berg@afterglow.dev,Diego,Berg,Afterglow Financial,afterglow.dev,VP of Security,Maya Chen,100,AWS,Payments,238,afterglow.dev
+alex.brooks@apploy.co,Alex,Brooks,Apploy Labs,apploy.co,VP of Security,Maya Chen,100,GCP,Fintech,747,apploy.co
+jamie.ibrahim@apploy.co,Jamie,Ibrahim,Apploy Labs,apploy.co,VP of Security,Maya Chen,100,AWS,Fintech,747,apploy.co
+avery.brooks@arcadia.net,Avery,Brooks,Arcadia Financial,arcadia.net,VP of Security,Owen Blake,100,AWS,Fintech,411,arcadia.net
+aisha.costa@bankwell.co,Aisha,Costa,Bankwell HQ,bankwell.co,VP of Security,Owen Blake,100,AWS,Fintech,1706,bankwell.co
+aisha.singh@bankwell.co,Aisha,Singh,Bankwell HQ,bankwell.co,CISO,Owen Blake,100,AWS,Fintech,1706,bankwell.co
+skyler.patel@bellwether.net,Skyler,Patel,Bellwether Labs,bellwether.net,VP of Security,Sofia Patel,100,GCP,HR Tech,707,bellwether.net
+alex.walsh@bricklane.io,Alex,Walsh,Bricklane Pay,bricklane.io,VP of Security,Sofia Patel,100,AWS,Payments,1280,bricklane.io
+drew.kim@bricklane.io,Drew,Kim,Bricklane Pay,bricklane.io,Head of Cloud Infrastructure,Sofia Patel,100,Azure,Payments,1280,bricklane.io
+sam.andersen@bricklane.io,Sam,Andersen,Bricklane Pay,bricklane.io,CISO,Sofia Patel,100,GCP,Payments,1280,bricklane.io
+taylor.berg@buildora.io,Taylor,Berg,Buildora Pay,buildora.io,CISO,Sofia Patel,100,AWS,SaaS,986,buildora.io
+alex.silva@cardinalpay.net,Alex,Silva,Cardinalpay Financial,cardinalpay.net,Head of Cloud Infrastructure,Sofia Patel,100,Azure,Insurance Tech,736,cardinalpay.net
+drew.andersen@cardinalpay.net,Drew,Andersen,Cardinalpay Financial,cardinalpay.net,Head of Cloud Infrastructure,Sofia Patel,100,Azure,Insurance Tech,736,cardinalpay.net
+sam.silva@cardinalpay.net,Sam,Silva,Cardinalpay Financial,cardinalpay.net,Head of Cloud Infrastructure,Sofia Patel,100,Azure,Insurance Tech,736,cardinalpay.net
+aisha.walsh@cloudmere.co,Aisha,Walsh,Cloudmere Labs,cloudmere.co,Head of Cloud Infrastructure,Maya Chen,100,GCP,Fintech,297,cloudmere.co
+morgan.nguyen@cloudmere.co,Morgan,Nguyen,Cloudmere Labs,cloudmere.co,Head of Cloud Infrastructure,Maya Chen,100,GCP,Fintech,297,cloudmere.co
+leah.berg@crosswind.dev,Leah,Berg,Crosswind Financial,crosswind.dev,VP of Security,Maya Chen,100,Azure,Payments,525,crosswind.dev
+skyler.khan@crosswind.dev,Skyler,Khan,Crosswind Financial,crosswind.dev,CISO,Maya Chen,100,Azure,Payments,525,crosswind.dev
+hayden.patel@dawnstar.co,Hayden,Patel,Dawnstar HQ,dawnstar.co,CISO,Maya Chen,100,GCP,Insurance Tech,1590,dawnstar.co
+priya.kim@dawnstar.co,Priya,Kim,Dawnstar HQ,dawnstar.co,CISO,Maya Chen,100,GCP,Insurance Tech,1590,dawnstar.co
+avery.garcia@deepwell.net,Avery,Garcia,Deepwell Systems,deepwell.net,VP of Security,Sofia Patel,100,AWS,Insurance Tech,1913,deepwell.net
+diego.walsh@deepwell.net,Diego,Walsh,Deepwell Systems,deepwell.net,CISO,Sofia Patel,100,AWS,Insurance Tech,1913,deepwell.net
+priya.ibrahim@deepwell.net,Priya,Ibrahim,Deepwell Systems,deepwell.net,CISO,Sofia Patel,100,AWS,Insurance Tech,1913,deepwell.net
+skyler.ibrahim@deepwell.net,Skyler,Ibrahim,Deepwell Systems,deepwell.net,VP of Security,Sofia Patel,100,AWS,Insurance Tech,1913,deepwell.net
+quinn.costa@deployly.io,Quinn,Costa,Deployly HQ,deployly.io,VP of Security,Sofia Patel,100,AWS,Developer Tools,1254,deployly.io
+skyler.novak@deployly.io,Skyler,Novak,Deployly HQ,deployly.io,Head of Cloud Infrastructure,Sofia Patel,100,AWS,Developer Tools,1254,deployly.io
+jamie.walsh@dollarhive.io,Jamie,Walsh,Dollarhive Financial,dollarhive.io,Head of Cloud Infrastructure,Owen Blake,100,GCP,Payments,609,dollarhive.io
+skyler.nguyen@dollarhive.io,Skyler,Nguyen,Dollarhive Financial,dollarhive.io,CISO,Owen Blake,100,GCP,Payments,609,dollarhive.io
+casey.novak@eastbrook.net,Casey,Novak,Eastbrook,eastbrook.net,VP of Security,Sofia Patel,100,GCP,Payments,796,eastbrook.net
+diego.walsh@eastwind.co,Diego,Walsh,Eastwind,eastwind.co,Head of Cloud Infrastructure,Owen Blake,100,GCP,SaaS,1342,eastwind.co
+hayden.rossi@eastwind.co,Hayden,Rossi,Eastwind,eastwind.co,CISO,Owen Blake,100,GCP,SaaS,1342,eastwind.co
+leah.singh@eastwind.co,Leah,Singh,Eastwind,eastwind.co,Head of Cloud Infrastructure,Owen Blake,100,GCP,SaaS,1342,eastwind.co
+casey.andersen@edgekit.co,Casey,Andersen,Edgekit Financial,edgekit.co,CISO,Owen Blake,100,AWS,Insurance Tech,1005,edgekit.co
+mateo.khan@edgekit.co,Mateo,Khan,Edgekit Financial,edgekit.co,Head of Cloud Infrastructure,Owen Blake,100,AWS,Insurance Tech,1005,edgekit.co
+taylor.garcia@equitylane.com,Taylor,Garcia,Equitylane Health,equitylane.com,CISO,Owen Blake,100,AWS,Insurance Tech,379,equitylane.com
+mateo.berg@foxfire.co,Mateo,Berg,Foxfire Systems,foxfire.co,Head of Cloud Infrastructure,Owen Blake,100,Azure,Healthcare SaaS,1434,foxfire.co
+riley.brooks@foxhollow.net,Riley,Brooks,Foxhollow,foxhollow.net,VP of Security,Owen Blake,100,AWS,Healthcare SaaS,1053,foxhollow.net
+avery.brooks@fundora.co,Avery,Brooks,Fundora HQ,fundora.co,Head of Cloud Infrastructure,Maya Chen,100,AWS,HR Tech,1310,fundora.co
+mateo.patel@fundora.co,Mateo,Patel,Fundora HQ,fundora.co,VP of Security,Maya Chen,100,AWS,HR Tech,1310,fundora.co
+aisha.berg@glasswing.net,Aisha,Berg,Glasswing Labs,glasswing.net,VP of Security,Sofia Patel,100,AWS,Healthcare SaaS,1314,glasswing.net
+jamie.patel@glasswing.net,Jamie,Patel,Glasswing Labs,glasswing.net,Head of Cloud Infrastructure,Sofia Patel,100,AWS,Healthcare SaaS,1314,glasswing.net
+morgan.kim@greyhaven.com,Morgan,Kim,Greyhaven HQ,greyhaven.com,Head of Cloud Infrastructure,Sofia Patel,100,Azure,Payments,916,greyhaven.com
+reese.garcia@greyhaven.com,Reese,Garcia,Greyhaven HQ,greyhaven.com,Head of Cloud Infrastructure,Sofia Patel,100,Azure,Payments,916,greyhaven.com
+avery.khan@gridmint.io,Avery,Khan,Gridmint Cloud,gridmint.io,VP of Security,Maya Chen,100,Azure,HR Tech,556,gridmint.io
+cameron.andersen@gridmint.io,Cameron,Andersen,Gridmint Cloud,gridmint.io,Head of Cloud Infrastructure,Maya Chen,100,Azure,HR Tech,556,gridmint.io
+cameron.walsh@gridmint.io,Cameron,Walsh,Gridmint Cloud,gridmint.io,CISO,Maya Chen,100,Azure,HR Tech,556,gridmint.io
+riley.nguyen@gridmint.io,Riley,Nguyen,Gridmint Cloud,gridmint.io,CISO,Maya Chen,100,Azure,HR Tech,556,gridmint.io
+cameron.murphy@hartwell.io,Cameron,Murphy,Hartwell Systems,hartwell.io,VP of Security,Sofia Patel,100,Azure,Payments,834,hartwell.io
+jonah.brooks@hartwell.io,Jonah,Brooks,Hartwell Systems,hartwell.io,VP of Security,Sofia Patel,100,Azure,Payments,834,hartwell.io
+mateo.novak@hartwell.io,Mateo,Novak,Hartwell Systems,hartwell.io,Head of Cloud Infrastructure,Sofia Patel,100,Azure,Payments,834,hartwell.io
+aisha.kim@helixpay.com,Aisha,Kim,Helixpay Pay,helixpay.com,CISO,Sofia Patel,100,AWS,Fintech,1818,helixpay.com
+drew.khan@honeywellx.dev,Drew,Khan,Honeywellx,honeywellx.dev,VP of Security,Sofia Patel,100,Azure,Developer Tools,1501,honeywellx.dev
+mateo.andersen@inkblot.co,Mateo,Andersen,Inkblot HQ,inkblot.co,Head of Cloud Infrastructure,Maya Chen,100,AWS,HR Tech,1814,inkblot.co
+diego.singh@invoicely.co,Diego,Singh,Invoicely,invoicely.co,VP of Security,Sofia Patel,100,Azure,Payments,1157,invoicely.co
+aisha.walsh@ironclad.co,Aisha,Walsh,Ironclad Systems,ironclad.co,Head of Cloud Infrastructure,Sofia Patel,100,AWS,Developer Tools,391,ironclad.co
+mateo.brooks@jadeite.net,Mateo,Brooks,Jadeite Systems,jadeite.net,Head of Cloud Infrastructure,Sofia Patel,100,AWS,Healthcare SaaS,832,jadeite.net
+priya.garcia@jadeite.net,Priya,Garcia,Jadeite Systems,jadeite.net,VP of Security,Sofia Patel,100,AWS,Healthcare SaaS,832,jadeite.net
+skyler.brooks@jadeite.net,Skyler,Brooks,Jadeite Systems,jadeite.net,Head of Cloud Infrastructure,Sofia Patel,100,AWS,Healthcare SaaS,832,jadeite.net
+cameron.walsh@jensen.dev,Cameron,Walsh,Jensen,jensen.dev,Head of Cloud Infrastructure,Sofia Patel,100,GCP,HR Tech,464,jensen.dev
+hayden.silva@jollyroger.io,Hayden,Silva,Jollyroger HQ,jollyroger.io,Head of Cloud Infrastructure,Owen Blake,100,Azure,HR Tech,412,jollyroger.io
+jordan.singh@jollyroger.io,Jordan,Singh,Jollyroger HQ,jollyroger.io,VP of Security,Owen Blake,100,Azure,HR Tech,412,jollyroger.io
+skyler.patel@jollyroger.io,Skyler,Patel,Jollyroger HQ,jollyroger.io,Head of Cloud Infrastructure,Owen Blake,100,Azure,HR Tech,412,jollyroger.io
+avery.khan@kindling.co,Avery,Khan,Kindling Pay,kindling.co,Head of Cloud Infrastructure,Sofia Patel,100,GCP,Developer Tools,663,kindling.co
+priya.andersen@kindling.co,Priya,Andersen,Kindling Pay,kindling.co,VP of Security,Sofia Patel,100,AWS,Developer Tools,663,kindling.co
+avery.khan@kingfisher.io,Avery,Khan,Kingfisher HQ,kingfisher.io,Head of Cloud Infrastructure,Owen Blake,100,GCP,SaaS,893,kingfisher.io
+mateo.berg@kitebank.net,Mateo,Berg,Kitebank Financial,kitebank.net,VP of Security,Maya Chen,100,GCP,Insurance Tech,351,kitebank.net
+reese.walsh@kitebank.net,Reese,Walsh,Kitebank Financial,kitebank.net,VP of Security,Maya Chen,100,GCP,Insurance Tech,351,kitebank.net
+omar.silva@kowalski.net,Omar,Silva,Kowalski Pay,kowalski.net,CISO,Maya Chen,100,Azure,Payments,347,kowalski.net
+reese.silva@kowalski.net,Reese,Silva,Kowalski Pay,kowalski.net,Head of Cloud Infrastructure,Maya Chen,100,Azure,Payments,347,kowalski.net
+casey.ibrahim@lendora.com,Casey,Ibrahim,Lendora HQ,lendora.com,CISO,Owen Blake,100,GCP,Insurance Tech,905,lendora.com
+morgan.garcia@lendora.com,Morgan,Garcia,Lendora HQ,lendora.com,VP of Security,Owen Blake,100,GCP,Healthcare SaaS,905,lendora.com
+casey.nguyen@lennox.dev,Casey,Nguyen,Lennox,lennox.dev,CISO,Maya Chen,100,GCP,SaaS,1965,lennox.dev
+jamie.murphy@lennox.dev,Jamie,Murphy,Lennox,lennox.dev,VP of Security,Maya Chen,100,GCP,SaaS,1965,lennox.dev
+sam.brooks@lennox.dev,Sam,Brooks,Lennox,lennox.dev,Head of Cloud Infrastructure,Maya Chen,100,GCP,SaaS,1965,lennox.dev
+avery.khan@longbow.dev,Avery,Khan,Longbow Health,longbow.dev,VP of Security,Owen Blake,100,GCP,HR Tech,573,longbow.dev
+morgan.andersen@longbow.dev,Morgan,Andersen,Longbow Health,longbow.dev,CISO,Owen Blake,100,GCP,HR Tech,573,longbow.dev
+leah.berg@lowell.com,Leah,Berg,Lowell Health,lowell.com,VP of Security,Sofia Patel,100,GCP,Healthcare SaaS,1778,lowell.com
+skyler.ibrahim@lowell.com,Skyler,Ibrahim,Lowell Health,lowell.com,VP of Security,Sofia Patel,100,AWS,Healthcare SaaS,1778,lowell.com
+diego.khan@maddox.net,Diego,Khan,Maddox Systems,maddox.net,Head of Cloud Infrastructure,Maya Chen,100,Azure,Insurance Tech,1055,maddox.net
+leah.novak@maddox.net,Leah,Novak,Maddox Systems,maddox.net,VP of Security,Maya Chen,100,Azure,Insurance Tech,1055,maddox.net
+morgan.costa@maddox.net,Morgan,Costa,Maddox Systems,maddox.net,VP of Security,Maya Chen,100,Azure,Insurance Tech,1055,maddox.net
+leah.murphy@mintclear.com,Leah,Murphy,Mintclear,mintclear.com,VP of Security,Sofia Patel,100,Azure,Insurance Tech,553,mintclear.com
+taylor.singh@mintclear.com,Taylor,Singh,Mintclear,mintclear.com,VP of Security,Sofia Patel,100,Azure,Insurance Tech,553,mintclear.com
+leah.berg@mintpath.io,Leah,Berg,Mintpath Health,mintpath.io,CISO,Maya Chen,100,Azure,Insurance Tech,1902,mintpath.io
+nina.kim@mintpath.io,Nina,Kim,Mintpath Health,mintpath.io,Head of Cloud Infrastructure,Maya Chen,100,Azure,Insurance Tech,1902,mintpath.io
+aisha.walsh@mistvale.dev,Aisha,Walsh,Mistvale Labs,mistvale.dev,Head of Cloud Infrastructure,Owen Blake,100,GCP,SaaS,289,mistvale.dev
+cameron.novak@mistvale.dev,Cameron,Novak,Mistvale Labs,mistvale.dev,Head of Cloud Infrastructure,Owen Blake,100,GCP,SaaS,289,mistvale.dev
+diego.rossi@mistvale.dev,Diego,Rossi,Mistvale Labs,mistvale.dev,VP of Security,Owen Blake,100,GCP,SaaS,289,mistvale.dev
+morgan.ibrahim@mistvale.dev,Morgan,Ibrahim,Mistvale Labs,mistvale.dev,VP of Security,Owen Blake,100,GCP,SaaS,289,mistvale.dev
+nina.rossi@moonridge.co,Nina,Rossi,Moonridge,moonridge.co,CISO,Owen Blake,100,Azure,Developer Tools,1423,moonridge.co
+omar.brooks@moonridge.co,Omar,Brooks,Moonridge,moonridge.co,VP of Security,Owen Blake,100,Azure,Developer Tools,1423,moonridge.co
+quinn.patel@moonridge.co,Quinn,Patel,Moonridge,moonridge.co,VP of Security,Owen Blake,100,Azure,Developer Tools,1423,moonridge.co
+nina.silva@navarro.dev,Nina,Silva,Navarro Labs,navarro.dev,CISO,Sofia Patel,100,GCP,SaaS,1841,navarro.dev
+nina.berg@nightwatch.co,Nina,Berg,Nightwatch,nightwatch.co,CISO,Sofia Patel,100,Azure,Healthcare SaaS,1869,nightwatch.co
+reese.khan@nightwatch.co,Reese,Khan,Nightwatch,nightwatch.co,CISO,Sofia Patel,100,Azure,Healthcare SaaS,1869,nightwatch.co
+sam.novak@nightwatch.co,Sam,Novak,Nightwatch,nightwatch.co,Head of Cloud Infrastructure,Sofia Patel,100,Azure,Healthcare SaaS,1869,nightwatch.co
+leah.nguyen@northstarx.io,Leah,Nguyen,Northstarx Health,northstarx.io,Head of Cloud Infrastructure,Sofia Patel,100,Azure,Healthcare SaaS,1856,northstarx.io
+skyler.costa@northstarx.io,Skyler,Costa,Northstarx Health,northstarx.io,CISO,Sofia Patel,100,Azure,SaaS,1856,northstarx.io
+taylor.patel@northstarx.io,Taylor,Patel,Northstarx Health,northstarx.io,VP of Security,Sofia Patel,100,Azure,Fintech,1856,northstarx.io
+jonah.silva@novapay.co,Jonah,Silva,Novapay Health,novapay.co,Head of Cloud Infrastructure,Owen Blake,100,AWS,Fintech,1652,novapay.co
+nina.rossi@novapay.co,Nina,Rossi,Novapay Health,novapay.co,VP of Security,Owen Blake,100,AWS,Fintech,1652,novapay.co
+casey.singh@oakenshield.com,Casey,Singh,Oakenshield Financial,oakenshield.com,VP of Security,Maya Chen,100,GCP,Insurance Tech,1109,oakenshield.com
+riley.costa@oakenshield.com,Riley,Costa,Oakenshield Financial,oakenshield.com,CISO,Maya Chen,100,GCP,Fintech,1109,oakenshield.com
+quinn.kim@oakline.com,Quinn,Kim,Oakline,oakline.com,Head of Cloud Infrastructure,Owen Blake,100,AWS,Payments,998,oakline.com
+quinn.murphy@oakline.com,Quinn,Murphy,Oakline,oakline.com,VP of Security,Owen Blake,100,AWS,Payments,998,oakline.com
+riley.walsh@oakline.com,Riley,Walsh,Oakline,oakline.com,VP of Security,Owen Blake,100,AWS,Payments,998,oakline.com
+casey.silva@openlane.co,Casey,Silva,Openlane Financial,openlane.co,Head of Cloud Infrastructure,Sofia Patel,100,Azure,SaaS,785,openlane.co
+jamie.nguyen@openlane.co,Jamie,Nguyen,Openlane Financial,openlane.co,Head of Cloud Infrastructure,Sofia Patel,100,Azure,SaaS,785,openlane.co
+priya.nguyen@openlane.co,Priya,Nguyen,Openlane Financial,openlane.co,VP of Security,Sofia Patel,100,Azure,SaaS,785,openlane.co
+riley.khan@openlane.co,Riley,Khan,Openlane Financial,openlane.co,VP of Security,Sofia Patel,100,Azure,SaaS,785,openlane.co
+skyler.andersen@openledger.net,Skyler,Andersen,Openledger HQ,openledger.net,Head of Cloud Infrastructure,Sofia Patel,100,AWS,Healthcare SaaS,602,openledger.net
+aisha.singh@ortega.co,Aisha,Singh,Ortega Financial,ortega.co,CISO,Owen Blake,100,GCP,SaaS,698,ortega.co
+alex.walsh@ortega.co,Alex,Walsh,Ortega Financial,ortega.co,Head of Cloud Infrastructure,Owen Blake,100,GCP,SaaS,698,ortega.co
+drew.garcia@ortega.co,Drew,Garcia,Ortega Financial,ortega.co,Head of Cloud Infrastructure,Owen Blake,100,GCP,SaaS,698,ortega.co
+mateo.nguyen@ortega.co,Mateo,Nguyen,Ortega Financial,ortega.co,VP of Security,Owen Blake,100,GCP,SaaS,698,ortega.co
+avery.brooks@paperkite.co,Avery,Brooks,Paperkite,paperkite.co,Head of Cloud Infrastructure,Sofia Patel,100,GCP,Healthcare SaaS,1094,paperkite.co
+hayden.garcia@paperkite.co,Hayden,Garcia,Paperkite,paperkite.co,Head of Cloud Infrastructure,Sofia Patel,100,AWS,Healthcare SaaS,1094,paperkite.co
+omar.ibrahim@paredes.net,Omar,Ibrahim,Paredes Systems,paredes.net,VP of Security,Owen Blake,100,GCP,SaaS,1727,paredes.net
+reese.silva@paredes.net,Reese,Silva,Paredes Systems,paredes.net,VP of Security,Owen Blake,100,GCP,SaaS,1727,paredes.net
+alex.walsh@paynest.io,Alex,Walsh,Paynest Cloud,paynest.io,VP of Security,Maya Chen,100,GCP,HR Tech,1292,paynest.io
+omar.ibrahim@paynest.io,Omar,Ibrahim,Paynest Cloud,paynest.io,VP of Security,Maya Chen,100,GCP,HR Tech,1292,paynest.io
+alex.kim@peregrine.dev,Alex,Kim,Peregrine Cloud,peregrine.dev,VP of Security,Maya Chen,100,Azure,Fintech,833,peregrine.dev
+jordan.brooks@peregrine.dev,Jordan,Brooks,Peregrine Cloud,peregrine.dev,CISO,Maya Chen,100,Azure,Fintech,833,peregrine.dev
+leah.novak@peregrine.dev,Leah,Novak,Peregrine Cloud,peregrine.dev,Head of Cloud Infrastructure,Maya Chen,100,Azure,Fintech,833,peregrine.dev
+mateo.andersen@peregrine.dev,Mateo,Andersen,Peregrine Cloud,peregrine.dev,Head of Cloud Infrastructure,Maya Chen,100,Azure,Fintech,833,peregrine.dev
+casey.rossi@quickbeam.dev,Casey,Rossi,Quickbeam Financial,quickbeam.dev,CISO,Maya Chen,100,AWS,Healthcare SaaS,1617,quickbeam.dev
+cameron.singh@quickclear.net,Cameron,Singh,Quickclear Health,quickclear.net,Head of Cloud Infrastructure,Owen Blake,100,Azure,Payments,1549,quickclear.net
+casey.rossi@quickclear.net,Casey,Rossi,Quickclear Health,quickclear.net,VP of Security,Owen Blake,100,Azure,Payments,1549,quickclear.net
+parker.khan@quickclear.net,Parker,Khan,Quickclear Health,quickclear.net,VP of Security,Owen Blake,100,AWS,Payments,1549,quickclear.net
+priya.walsh@quickclear.net,Priya,Walsh,Quickclear Health,quickclear.net,CISO,Owen Blake,100,GCP,Payments,1549,quickclear.net
+casey.khan@quietwater.co,Casey,Khan,Quietwater Pay,quietwater.co,Head of Cloud Infrastructure,Sofia Patel,100,Azure,HR Tech,1145,quietwater.co
+jamie.rossi@quietwater.co,Jamie,Rossi,Quietwater Pay,quietwater.co,CISO,Sofia Patel,100,Azure,HR Tech,1145,quietwater.co
+casey.silva@quintero.co,Casey,Silva,Quintero Pay,quintero.co,Head of Cloud Infrastructure,Owen Blake,100,AWS,Developer Tools,1245,quintero.co
+priya.singh@quintero.co,Priya,Singh,Quintero Pay,quintero.co,CISO,Owen Blake,100,AWS,Developer Tools,1245,quintero.co
+sam.rossi@quintero.co,Sam,Rossi,Quintero Pay,quintero.co,Head of Cloud Infrastructure,Owen Blake,100,AWS,Developer Tools,1245,quintero.co
+skyler.costa@quintero.co,Skyler,Costa,Quintero Pay,quintero.co,VP of Security,Owen Blake,100,AWS,Developer Tools,1245,quintero.co
+morgan.walsh@rainier.net,Morgan,Walsh,Rainier HQ,rainier.net,VP of Security,Owen Blake,100,AWS,Healthcare SaaS,361,rainier.net
+taylor.rossi@rainier.net,Taylor,Rossi,Rainier HQ,rainier.net,Head of Cloud Infrastructure,Owen Blake,100,AWS,Healthcare SaaS,361,rainier.net
+diego.rossi@ramos.net,Diego,Rossi,Ramos Labs,ramos.net,VP of Security,Sofia Patel,100,AWS,Payments,919,ramos.net
+jordan.novak@ramos.net,Jordan,Novak,Ramos Labs,ramos.net,Head of Cloud Infrastructure,Sofia Patel,100,AWS,Payments,919,ramos.net
+omar.costa@ramos.net,Omar,Costa,Ramos Labs,ramos.net,Head of Cloud Infrastructure,Sofia Patel,100,AWS,Payments,919,ramos.net
+alex.kim@riskora.net,Alex,Kim,Riskora HQ,riskora.net,Head of Cloud Infrastructure,Owen Blake,100,AWS,SaaS,293,riskora.net
+drew.berg@riskora.net,Drew,Berg,Riskora HQ,riskora.net,VP of Security,Owen Blake,100,AWS,SaaS,293,riskora.net
+jonah.rossi@riverbank.com,Jonah,Rossi,Riverbank,riverbank.com,CISO,Owen Blake,100,Azure,Fintech,1079,riverbank.com
+sam.costa@riverbank.com,Sam,Costa,Riverbank,riverbank.com,VP of Security,Owen Blake,100,Azure,Fintech,1079,riverbank.com
+jamie.murphy@rookery.net,Jamie,Murphy,Rookery Systems,rookery.net,Head of Cloud Infrastructure,Owen Blake,100,GCP,Payments,1872,rookery.net
+parker.brooks@rookery.net,Parker,Brooks,Rookery Systems,rookery.net,VP of Security,Owen Blake,100,GCP,Payments,1872,rookery.net
+riley.novak@rookery.net,Riley,Novak,Rookery Systems,rookery.net,CISO,Owen Blake,100,GCP,Payments,1872,rookery.net
+jonah.novak@salazar.io,Jonah,Novak,Salazar Health,salazar.io,VP of Security,Sofia Patel,100,AWS,SaaS,604,salazar.io
+jordan.garcia@salazar.io,Jordan,Garcia,Salazar Health,salazar.io,Head of Cloud Infrastructure,Sofia Patel,100,AWS,SaaS,604,salazar.io
+jordan.singh@salazar.io,Jordan,Singh,Salazar Health,salazar.io,VP of Security,Sofia Patel,100,AWS,SaaS,604,salazar.io
+diego.nguyen@snowline.net,Diego,Nguyen,Snowline Health,snowline.net,Head of Cloud Infrastructure,Owen Blake,100,GCP,Healthcare SaaS,363,snowline.net
+priya.walsh@snowline.net,Priya,Walsh,Snowline Health,snowline.net,CISO,Owen Blake,100,GCP,Healthcare SaaS,363,snowline.net
+casey.patel@spendwise.io,Casey,Patel,Spendwise Cloud,spendwise.io,Head of Cloud Infrastructure,Owen Blake,100,Azure,Developer Tools,1465,spendwise.io
+hayden.murphy@spendwise.io,Hayden,Murphy,Spendwise Cloud,spendwise.io,CISO,Owen Blake,100,Azure,Developer Tools,1465,spendwise.io
+leah.costa@spendwise.io,Leah,Costa,Spendwise Cloud,spendwise.io,Head of Cloud Infrastructure,Owen Blake,100,Azure,Developer Tools,1465,spendwise.io
+leah.khan@stackwell.dev,Leah,Khan,Stackwell,stackwell.dev,VP of Security,Sofia Patel,100,Azure,Developer Tools,1402,stackwell.dev
+leah.walsh@stackwell.dev,Leah,Walsh,Stackwell,stackwell.dev,VP of Security,Sofia Patel,100,Azure,Developer Tools,1402,stackwell.dev
+skyler.costa@stackwell.dev,Skyler,Costa,Stackwell,stackwell.dev,VP of Security,Sofia Patel,100,Azure,Developer Tools,1402,stackwell.dev
+avery.walsh@starling.co,Avery,Walsh,Starling Health,starling.co,VP of Security,Maya Chen,100,Azure,SaaS,1990,starling.co
+diego.costa@starling.co,Diego,Costa,Starling Health,starling.co,VP of Security,Maya Chen,100,Azure,SaaS,1990,starling.co
+omar.patel@starling.co,Omar,Patel,Starling Health,starling.co,CISO,Maya Chen,100,Azure,SaaS,1990,starling.co
+reese.brooks@starling.co,Reese,Brooks,Starling Health,starling.co,VP of Security,Maya Chen,100,Azure,SaaS,1990,starling.co
+riley.novak@starling.co,Riley,Novak,Starling Health,starling.co,CISO,Maya Chen,100,Azure,SaaS,1990,starling.co
+taylor.novak@starling.co,Taylor,Novak,Starling Health,starling.co,CISO,Maya Chen,100,Azure,SaaS,1990,starling.co
+jonah.novak@thunderbay.co,Jonah,Novak,Thunderbay Cloud,thunderbay.co,VP of Security,Maya Chen,100,Azure,Insurance Tech,541,thunderbay.co
+quinn.khan@torres.com,Quinn,Khan,Torres Health,torres.com,Head of Cloud Infrastructure,Owen Blake,100,Azure,Fintech,1150,torres.com
+diego.rossi@trustlyx.dev,Diego,Rossi,Trustlyx,trustlyx.dev,CISO,Maya Chen,100,Azure,HR Tech,1514,trustlyx.dev
+drew.nguyen@trustlyx.dev,Drew,Nguyen,Trustlyx,trustlyx.dev,Head of Cloud Infrastructure,Maya Chen,100,Azure,HR Tech,1514,trustlyx.dev
+morgan.andersen@twinleaf.net,Morgan,Andersen,Twinleaf Labs,twinleaf.net,VP of Security,Sofia Patel,100,AWS,Developer Tools,371,twinleaf.net
+jamie.berg@ueda.net,Jamie,Berg,Ueda Financial,ueda.net,VP of Security,Maya Chen,100,Azure,HR Tech,861,ueda.net
+skyler.berg@ueda.net,Skyler,Berg,Ueda Financial,ueda.net,VP of Security,Maya Chen,100,Azure,HR Tech,861,ueda.net
+hayden.patel@ultraviolet.co,Hayden,Patel,Ultraviolet Financial,ultraviolet.co,Head of Cloud Infrastructure,Sofia Patel,100,AWS,Insurance Tech,1459,ultraviolet.co
+omar.kim@ultraviolet.co,Omar,Kim,Ultraviolet Financial,ultraviolet.co,VP of Security,Sofia Patel,100,AWS,Insurance Tech,1459,ultraviolet.co
+casey.berg@umbrella.dev,Casey,Berg,Umbrella Cloud,umbrella.dev,Head of Cloud Infrastructure,Owen Blake,100,AWS,Payments,387,umbrella.dev
+jonah.singh@umbrella.dev,Jonah,Singh,Umbrella Cloud,umbrella.dev,CISO,Owen Blake,100,AWS,Payments,387,umbrella.dev
+jordan.patel@umbrella.dev,Jordan,Patel,Umbrella Cloud,umbrella.dev,Head of Cloud Infrastructure,Owen Blake,100,AWS,Payments,387,umbrella.dev
+omar.khan@umbrella.dev,Omar,Khan,Umbrella Cloud,umbrella.dev,CISO,Owen Blake,100,AWS,Payments,387,umbrella.dev
+cameron.ibrahim@upliftpay.io,Cameron,Ibrahim,Upliftpay Financial,upliftpay.io,VP of Security,Owen Blake,100,AWS,Developer Tools,809,upliftpay.io
+skyler.murphy@upliftpay.io,Skyler,Murphy,Upliftpay Financial,upliftpay.io,Head of Cloud Infrastructure,Owen Blake,100,Azure,Developer Tools,809,upliftpay.io
+riley.ibrahim@vanguard.co,Riley,Ibrahim,Vanguard Financial,vanguard.co,Head of Cloud Infrastructure,Owen Blake,100,GCP,SaaS,1011,vanguard.co
+cameron.singh@vaultly.com,Cameron,Singh,Vaultly Labs,vaultly.com,Head of Cloud Infrastructure,Maya Chen,100,GCP,Fintech,1191,vaultly.com
+drew.patel@vaultly.com,Drew,Patel,Vaultly Labs,vaultly.com,VP of Security,Maya Chen,100,GCP,Fintech,1191,vaultly.com
+parker.novak@vaultly.com,Parker,Novak,Vaultly Labs,vaultly.com,CISO,Maya Chen,100,GCP,Fintech,1191,vaultly.com
+riley.ibrahim@vaultly.com,Riley,Ibrahim,Vaultly Labs,vaultly.com,CISO,Maya Chen,100,GCP,Fintech,1191,vaultly.com
+skyler.novak@voltara.com,Skyler,Novak,Voltara Cloud,voltara.com,Head of Cloud Infrastructure,Maya Chen,100,Azure,Payments,1031,voltara.com
+taylor.patel@voltara.com,Taylor,Patel,Voltara Cloud,voltara.com,CISO,Maya Chen,100,Azure,SaaS,1031,voltara.com
+jonah.kim@walsh.co,Jonah,Kim,Walsh Cloud,walsh.co,Head of Cloud Infrastructure,Maya Chen,100,AWS,Payments,1239,walsh.co
+skyler.berg@walsh.co,Skyler,Berg,Walsh Cloud,walsh.co,Head of Cloud Infrastructure,Maya Chen,100,AWS,Payments,1239,walsh.co
+taylor.brooks@walsh.co,Taylor,Brooks,Walsh Cloud,walsh.co,CISO,Maya Chen,100,AWS,Payments,1239,walsh.co
+alex.singh@whitecliff.com,Alex,Singh,Whitecliff Health,whitecliff.com,VP of Security,Owen Blake,100,Azure,Healthcare SaaS,271,whitecliff.com
+mateo.brooks@whitecliff.com,Mateo,Brooks,Whitecliff Health,whitecliff.com,CISO,Owen Blake,100,Azure,Fintech,271,whitecliff.com
+nina.murphy@windermere.io,Nina,Murphy,Windermere HQ,windermere.io,Head of Cloud Infrastructure,Owen Blake,100,AWS,Insurance Tech,659,windermere.io
+leah.patel@wiremint.co,Leah,Patel,Wiremint Pay,wiremint.co,VP of Security,Maya Chen,100,AWS,Payments,1964,wiremint.co
+priya.singh@wiremint.co,Priya,Singh,Wiremint Pay,wiremint.co,CISO,Maya Chen,100,AWS,Payments,1964,wiremint.co
+hayden.kim@xu.dev,Hayden,Kim,Xu Cloud,xu.dev,CISO,Owen Blake,100,AWS,Insurance Tech,955,xu.dev
+jamie.costa@xu.dev,Jamie,Costa,Xu Cloud,xu.dev,Head of Cloud Infrastructure,Owen Blake,100,AWS,Insurance Tech,955,xu.dev
+aisha.brooks@yellowstone.com,Aisha,Brooks,Yellowstone HQ,yellowstone.com,VP of Security,Owen Blake,100,Azure,Developer Tools,886,yellowstone.com
+alex.andersen@yellowstone.com,Alex,Andersen,Yellowstone HQ,yellowstone.com,Head of Cloud Infrastructure,Owen Blake,100,Azure,Developer Tools,886,yellowstone.com
+jonah.andersen@yieldly.co,Jonah,Andersen,Yieldly HQ,yieldly.co,Head of Cloud Infrastructure,Sofia Patel,100,AWS,Insurance Tech,1254,yieldly.co
+leah.walsh@yieldly.co,Leah,Walsh,Yieldly HQ,yieldly.co,Head of Cloud Infrastructure,Sofia Patel,100,AWS,Insurance Tech,1254,yieldly.co
+skyler.nguyen@yieldly.co,Skyler,Nguyen,Yieldly HQ,yieldly.co,VP of Security,Sofia Patel,100,AWS,Insurance Tech,1254,yieldly.co
+avery.kim@yonder.io,Avery,Kim,Yonder Labs,yonder.io,CISO,Maya Chen,100,Azure,Developer Tools,941,yonder.io
+jamie.silva@yonder.io,Jamie,Silva,Yonder Labs,yonder.io,VP of Security,Maya Chen,100,Azure,Developer Tools,941,yonder.io
+jonah.walsh@yonder.io,Jonah,Walsh,Yonder Labs,yonder.io,Head of Cloud Infrastructure,Maya Chen,100,Azure,Developer Tools,941,yonder.io
+alex.kim@youngblood.com,Alex,Kim,Youngblood Labs,youngblood.com,CISO,Maya Chen,100,Azure,Payments,987,youngblood.com
+riley.ibrahim@youngblood.com,Riley,Ibrahim,Youngblood Labs,youngblood.com,VP of Security,Maya Chen,100,Azure,Payments,987,youngblood.com
+taylor.murphy@youngblood.com,Taylor,Murphy,Youngblood Labs,youngblood.com,VP of Security,Maya Chen,100,Azure,Payments,987,youngblood.com
+jonah.nguyen@zimmerman.dev,Jonah,Nguyen,Zimmerman,zimmerman.dev,VP of Security,Maya Chen,100,Azure,Developer Tools,585,zimmerman.dev
+jonah.patel@zimmerman.dev,Jonah,Patel,Zimmerman,zimmerman.dev,Head of Cloud Infrastructure,Maya Chen,100,Azure,Developer Tools,585,zimmerman.dev
+skyler.brooks@zincworks.net,Skyler,Brooks,Zincworks,zincworks.net,VP of Security,Sofia Patel,100,Azure,Fintech,959,zincworks.net

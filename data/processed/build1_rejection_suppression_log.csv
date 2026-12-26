@@ -1,0 +1,305 @@
+source_system,source_file,source_row_id,email,raw_domain,canonical_domain,company_name,title,disposition,reason_code,reason_detail
+apollo,apollo_export_maya.csv,apollo_export_maya:2,morgan32@aol.com,invoicely.co,invoicely.co,Invoicely,IT Helpdesk Technician,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_maya.csv,apollo_export_maya:4,cameron27@yahoo.com,inkblot.co,inkblot.co,Inkblot HQ,IT Support Associate,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_maya.csv,apollo_export_maya:6,avery49@proton.me,quickclear.net,quickclear.net,Quickclear Health,IT Support Associate,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_maya.csv,apollo_export_maya:8,avery28@hotmail.com,northstarx.io,northstarx.io,Northstarx Health,IT Support Associate,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_maya.csv,apollo_export_maya:10,quinn10@gmail.com,helixpay.com,helixpay.com,Helixpay Pay,Desktop Support Specialist,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_maya.csv,apollo_export_maya:12,priya67@gmail.com,arcadia.net,arcadia.net,Arcadia Financial,CISO,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_maya.csv,apollo_export_maya:14,cameron13@outlook.com,vaultly.com,vaultly.com,Vaultly Labs,Help Desk Analyst,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_maya.csv,apollo_export_maya:16,quinn40@gmail.com,bricklane.io,bricklane.io,Bricklane Pay,CISO,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_maya.csv,apollo_export_maya:18,riley36@yahoo.com,nightwatch.co,nightwatch.co,Nightwatch,Help Desk Analyst,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_maya.csv,apollo_export_maya:20,casey57@yahoo.com,quickclear.net,quickclear.net,Quickclear Health,Office Manager,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_maya.csv,apollo_export_maya:22,omar85@yahoo.com,cloudnest.io,cloudnest.io,Cloudnest Systems,Facilities Coordinator,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_maya.csv,apollo_export_maya:24,nina67@yahoo.com,ortega.co,ortega.co,Ortega Financial,Head of Cloud Infrastructure,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_maya.csv,apollo_export_maya:26,cameron59@icloud.com,apploy.co,apploy.co,Apploy Labs,Desktop Support Specialist,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_maya.csv,apollo_export_maya:28,taylor78@hotmail.com,dawnstar.co,dawnstar.co,Dawnstar HQ,Desktop Support Specialist,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_maya.csv,apollo_export_maya:30,jordan98@yahoo.com,equitylane.com,equitylane.com,Equitylane Health,CISO,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_owen.csv,apollo_export_owen:2,alex80@gmail.com,jollyroger.io,jollyroger.io,Jollyroger HQ,VP of Infrastructure,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_owen.csv,apollo_export_owen:4,casey80@outlook.com,vaultly.com,vaultly.com,Vaultly Labs,Help Desk Analyst,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_owen.csv,apollo_export_owen:6,mateo50@outlook.com,openledger.net,openledger.net,Openledger HQ,Office Manager,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_owen.csv,apollo_export_owen:8,aisha56@yahoo.com,paynest.io,paynest.io,Paynest Cloud,Help Desk Analyst,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_owen.csv,apollo_export_owen:10,morgan90@gmail.com,deployly.io,deployly.io,Deployly HQ,IT Support Associate,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_owen.csv,apollo_export_owen:12,omar29@hotmail.com,umbrella.dev,umbrella.dev,Umbrella Cloud,Desktop Support Specialist,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_owen.csv,apollo_export_owen:14,avery75@yahoo.com,vaultly.com,vaultly.com,Vaultly Labs,Office Manager,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_owen.csv,apollo_export_owen:16,drew95@yahoo.com,crosswind.dev,crosswind.dev,Crosswind Financial,Facilities Coordinator,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_owen.csv,apollo_export_owen:18,diego79@icloud.com,foxfire.co,foxfire.co,Foxfire Systems,Head of Cloud Infrastructure,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_owen.csv,apollo_export_owen:20,skyler10@icloud.com,helixpay.com,helixpay.com,Helixpay Pay,Head of Cloud Infrastructure,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_owen.csv,apollo_export_owen:22,avery24@outlook.com,oakline.com,oakline.com,Oakline,Help Desk Analyst,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_owen.csv,apollo_export_owen:24,jordan31@hotmail.com,kindling.co,kindling.co,Kindling Pay,Head of Cloud Infrastructure,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_owen.csv,apollo_export_owen:26,casey86@yahoo.com,glasswing.net,glasswing.net,Glasswing Labs,Technical Recruiter,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_owen.csv,apollo_export_owen:28,taylor76@aol.com,buildora.io,buildora.io,Buildora Pay,Facilities Coordinator,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_owen.csv,apollo_export_owen:30,mateo96@proton.me,deepwell.net,deepwell.net,Deepwell Systems,Desktop Support Specialist,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_sofia.csv,apollo_export_sofia:2,avery60@yahoo.com,helixpay.com,helixpay.com,Helixpay Pay,Head of Cloud Infrastructure,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_sofia.csv,apollo_export_sofia:4,skyler60@proton.me,lennox.dev,lennox.dev,Lennox,Technical Recruiter,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_sofia.csv,apollo_export_sofia:6,taylor56@hotmail.com,quietwater.co,quietwater.co,Quietwater Pay,Director of Information Security,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_sofia.csv,apollo_export_sofia:8,jordan97@hotmail.com,snowline.net,snowline.net,Snowline Health,Head of Cloud Infrastructure,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_sofia.csv,apollo_export_sofia:10,skyler36@proton.me,riskora.net,riskora.net,Riskora HQ,Facilities Coordinator,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_sofia.csv,apollo_export_sofia:12,nina31@gmail.com,arcadia.net,arcadia.net,Arcadia Financial,VP of Infrastructure,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_sofia.csv,apollo_export_sofia:14,drew47@aol.com,yieldly.co,yieldly.co,Yieldly HQ,Help Desk Analyst,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_sofia.csv,apollo_export_sofia:16,omar41@icloud.com,paredes.net,paredes.net,Paredes Systems,VP of Infrastructure,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_sofia.csv,apollo_export_sofia:18,quinn42@outlook.com,longbow.dev,longbow.dev,Longbow Health,CISO,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_sofia.csv,apollo_export_sofia:20,jonah40@icloud.com,ueda.net,ueda.net,Ueda Financial,Head of Cloud Infrastructure,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_sofia.csv,apollo_export_sofia:22,morgan77@yahoo.com,jadeite.net,jadeite.net,Jadeite Systems,Desktop Support Specialist,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_sofia.csv,apollo_export_sofia:24,morgan50@outlook.com,twinleaf.net,twinleaf.net,Twinleaf Labs,Desktop Support Specialist,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_sofia.csv,apollo_export_sofia:26,mateo82@icloud.com,riverbank.com,riverbank.com,Riverbank,Director of Information Security,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_sofia.csv,apollo_export_sofia:28,casey70@yahoo.com,lennox.dev,lennox.dev,Lennox,Head of Cloud Infrastructure,drop,PERSONAL_EMAIL,Consumer mailbox domain
+apollo,apollo_export_sofia.csv,apollo_export_sofia:30,casey72@proton.me,eastbrook.net,eastbrook.net,Eastbrook,IT Helpdesk Technician,drop,PERSONAL_EMAIL,Consumer mailbox domain
+inbound,inbound_signups.csv,INB-0001,jonah.nguyen@aol.com,riverbank.com,riverbank.com,Riverbank,VP of Security,drop,PERSONAL_EMAIL,Consumer mailbox domain
+inbound,inbound_signups.csv,INB-0003,mateo.kim@proton.me,stackwell.dev,stackwell.dev,Stackwell,VP of Security,drop,PERSONAL_EMAIL,Consumer mailbox domain
+inbound,inbound_signups.csv,INB-0005,parker.silva@hotmail.com,jensen.dev,jensen.dev,Jensen,Head of Cloud Infrastructure,drop,PERSONAL_EMAIL,Consumer mailbox domain
+inbound,inbound_signups.csv,INB-0007,hayden.garcia@outlook.com,lennox.dev,lennox.dev,Lennox,Director of Information Security,drop,PERSONAL_EMAIL,Consumer mailbox domain
+inbound,inbound_signups.csv,INB-0009,aisha.rossi@gmail.com,navarro.dev,navarro.dev,Navarro Labs,CISO,drop,PERSONAL_EMAIL,Consumer mailbox domain
+inbound,inbound_signups.csv,INB-0011,jonah.berg@hotmail.com,paredes.net,paredes.net,Paredes Systems,Head of Cloud Infrastructure,drop,PERSONAL_EMAIL,Consumer mailbox domain
+inbound,inbound_signups.csv,INB-0013,reese.walsh@gmail.com,ramos.net,ramos.net,Ramos Labs,Technical Recruiter,drop,PERSONAL_EMAIL,Consumer mailbox domain
+inbound,inbound_signups.csv,INB-0015,hayden.andersen@proton.me,torres.com,torres.com,Torres Health,Director of Information Security,drop,PERSONAL_EMAIL,Consumer mailbox domain
+inbound,inbound_signups.csv,INB-0017,sam.ibrahim@proton.me,valdez.io,valdez.io,Valdez HQ,Director of Information Security,drop,PERSONAL_EMAIL,Consumer mailbox domain
+inbound,inbound_signups.csv,INB-0019,omar.ibrahim@gmail.com,xu.dev,xu.dev,Xu Cloud,CISO,drop,PERSONAL_EMAIL,Consumer mailbox domain
+inbound,inbound_signups.csv,INB-0021,sam.patel@proton.me,zimmerman.dev,zimmerman.dev,Zimmerman,Head of Cloud Infrastructure,drop,PERSONAL_EMAIL,Consumer mailbox domain
+inbound,inbound_signups.csv,INB-0023,taylor.ibrahim@icloud.com,bellwether.net,bellwether.net,Bellwether Labs,Head of Cloud Infrastructure,drop,PERSONAL_EMAIL,Consumer mailbox domain
+inbound,inbound_signups.csv,INB-0025,cameron.kim@proton.me,dawnstar.co,dawnstar.co,Dawnstar HQ,Technical Recruiter,drop,PERSONAL_EMAIL,Consumer mailbox domain
+inbound,inbound_signups.csv,INB-0027,parker.singh@proton.me,foxfire.co,foxfire.co,Foxfire Systems,IT Helpdesk Technician,drop,PERSONAL_EMAIL,Consumer mailbox domain
+inbound,inbound_signups.csv,INB-0029,skyler.garcia@gmail.com,hartwell.io,hartwell.io,Hartwell Systems,CISO,drop,PERSONAL_EMAIL,Consumer mailbox domain
+inbound,inbound_signups.csv,INB-0031,parker.khan@yahoo.com,jadeite.net,jadeite.net,Jadeite Systems,Technical Recruiter,drop,PERSONAL_EMAIL,Consumer mailbox domain
+inbound,inbound_signups.csv,INB-0033,taylor.kim@icloud.com,lowell.com,lowell.com,Lowell Health,IT Helpdesk Technician,drop,PERSONAL_EMAIL,Consumer mailbox domain
+inbound,inbound_signups.csv,INB-0035,skyler.singh@yahoo.com,northstarx.io,northstarx.io,Northstarx Health,Help Desk Analyst,drop,PERSONAL_EMAIL,Consumer mailbox domain
+inbound,inbound_signups.csv,INB-0037,taylor.patel@icloud.com,peregrine.dev,peregrine.dev,Peregrine Cloud,Head of Cloud Infrastructure,drop,PERSONAL_EMAIL,Consumer mailbox domain
+inbound,inbound_signups.csv,INB-0039,diego.silva@yahoo.com,rookery.net,rookery.net,Rookery Systems,Security Engineer,drop,PERSONAL_EMAIL,Consumer mailbox domain
+inbound,inbound_signups.csv,INB-0062,hayden.garcia@paperkite.co,paperkite.co,paperkite.co,Paperkite,CISO,drop,DUPLICATE_CONTACT,Email already kept from an earlier source row
+inbound,inbound_signups.csv,INB-0096,alex.brooks@apploy.co,apploy.co,apploy.co,Apploy Labs,Security Engineer,drop,DUPLICATE_CONTACT,Email already kept from an earlier source row
+inbound,inbound_signups.csv,INB-0114,jonah.novak@salazar.io,salazar.io,salazar.io,Salazar Health,VP of Security,drop,DUPLICATE_CONTACT,Email already kept from an earlier source row
+apollo,apollo_export_maya.csv,apollo_export_maya:35,sam.andersen@truewire.com,truewire.com,truewire.com,Truewire,VP of Infrastructure,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+apollo,apollo_export_maya.csv,apollo_export_maya:46,skyler.garcia@pinecresthealth.com,pinecresthealth.com,pinecresthealth.com,Pinecrest Health,Head of Cloud Infrastructure,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+apollo,apollo_export_maya.csv,apollo_export_maya:57,cameron.costa@quillstack.com,quillstack.com,quillstack.com,Quill Stack Inc,Director of Information Security,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+apollo,apollo_export_maya.csv,apollo_export_maya:68,priya.nguyen@acmehealth.com,acmehealth.com,acmehealth.com,Acme Health,CISO,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+apollo,apollo_export_maya.csv,apollo_export_maya:90,alex.kim@nimbushr.com,nimbushr.com,nimbushr.com,Nimbus People,Director of Information Security,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+apollo,apollo_export_maya.csv,apollo_export_maya:101,jamie.ibrahim@heliocloud.com,heliocloud.com,heliocloud.com,Helio Cloud,VP of Security,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+apollo,apollo_export_maya.csv,apollo_export_maya:112,avery.novak@quillstack.com,quill-stack.io,quillstack.com,Quillstack,VP of Infrastructure,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+apollo,apollo_export_owen.csv,apollo_export_owen:35,parker.novak@northstarpay.com,northstarpay.com,northstarpay.com,Northstar Payments,VP of Security,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+apollo,apollo_export_owen.csv,apollo_export_owen:46,reese.novak@vividops.com,vividops.com,vividops.com,VividOps,Director of Information Security,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+apollo,apollo_export_owen.csv,apollo_export_owen:57,taylor.garcia@vividops.com,vividops.com,vividops.com,VividOps,Director of Information Security,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+apollo,apollo_export_owen.csv,apollo_export_owen:68,nina.silva@ledgerly.com,ledgerly.com,ledgerly.com,Ledgerly,Head of Cloud Infrastructure,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+apollo,apollo_export_owen.csv,apollo_export_owen:90,avery.rossi@cobaltsaas.com,cobaltsaas.com,cobaltsaas.com,Cobalt,VP of Infrastructure,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+apollo,apollo_export_owen.csv,apollo_export_owen:101,riley.kim@brightledger.com,bright-ledger.co,brightledger.com,Brightledger,Director of Information Security,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+apollo,apollo_export_owen.csv,apollo_export_owen:112,riley.walsh@harborpay.com,harborpay.com,harborpay.com,HarborPay,VP of Security,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+apollo,apollo_export_sofia.csv,apollo_export_sofia:35,casey.costa@cobaltsaas.com,cobaltsaas.com,cobaltsaas.com,Cobalt,VP of Infrastructure,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+apollo,apollo_export_sofia.csv,apollo_export_sofia:46,mateo.nguyen@brightledger.com,brightledger.com,brightledger.com,Brightledger,VP of Infrastructure,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+apollo,apollo_export_sofia.csv,apollo_export_sofia:57,taylor.murphy@quillstack.com,quillstack.com,quillstack.com,Quillstack,Director of Information Security,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+apollo,apollo_export_sofia.csv,apollo_export_sofia:68,sam.ibrahim@harborpay.com,harborpay.com,harborpay.com,HarborPay,CISO,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+apollo,apollo_export_sofia.csv,apollo_export_sofia:90,casey.andersen@nimbushr.com,nimbushr.com,nimbushr.com,Nimbus HR,CISO,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+apollo,apollo_export_sofia.csv,apollo_export_sofia:101,mateo.costa@quillstack.com,quillstack.com,quillstack.com,Quillstack,VP of Security,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+apollo,apollo_export_sofia.csv,apollo_export_sofia:112,mateo.singh@quillstack.com,quillstack.com,quillstack.com,Quillstack,VP of Security,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+inbound,inbound_signups.csv,INB-0151,parker.novak@acmehealth.com,acmehealth.com,acmehealth.com,Acme Health,Help Desk Analyst,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+inbound,inbound_signups.csv,INB-0152,nina.rossi@northstarpay.com,northstarpay.com,northstarpay.com,Northstar Payments,Director of Information Security,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+inbound,inbound_signups.csv,INB-0153,diego.khan@heliocloud.com,heliocloud.com,heliocloud.com,Helio Cloud,Director of Information Security,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+inbound,inbound_signups.csv,INB-0154,quinn.patel@brightledger.com,brightledger.com,brightledger.com,Brightledger,Director of Information Security,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+inbound,inbound_signups.csv,INB-0155,quinn.brooks@cobaltsaas.com,cobaltsaas.com,cobaltsaas.com,Cobalt HQ,Head of Cloud Infrastructure,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+inbound,inbound_signups.csv,INB-0156,diego.patel@pinecresthealth.com,pinecresthealth.com,pinecresthealth.com,Pinecrest Health,Security Engineer,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+inbound,inbound_signups.csv,INB-0157,jonah.kim@nimbushr.com,nimbushr.com,nimbushr.com,Nimbus HR,Technical Recruiter,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+inbound,inbound_signups.csv,INB-0158,jamie.garcia@ledgerly.com,ledgerly.com,ledgerly.com,Ledgerly,VP of Security,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+inbound,inbound_signups.csv,INB-0159,jordan.rossi@harborpay.com,harborpay.com,harborpay.com,HarborPay,CISO,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+inbound,inbound_signups.csv,INB-0160,taylor.singh@quillstack.com,quillstack.com,quillstack.com,Quillstack,Head of Cloud Infrastructure,suppress,EXISTING_CUSTOMER,Canonical domain matches a Salesforce customer account
+apollo,apollo_export_maya.csv,apollo_export_maya:63,reese.andersen@oakline.com,oaklinepay.com,oakline.com,Oak Line Payments,VP of Security,drop,LIKELY_BOUNCE,Mock email verification status=LIKELY_BOUNCE
+apollo,apollo_export_owen.csv,apollo_export_owen:23,alex.khan@crosswind.dev,crosswind.dev,crosswind.dev,Crosswind Financial,Head of Cloud Infrastructure,drop,LIKELY_BOUNCE,Mock email verification status=LIKELY_BOUNCE
+apollo,apollo_export_owen.csv,apollo_export_owen:75,sam.singh@greyhaven.com,greyhaven.com,greyhaven.com,Greyhaven HQ,Head of Cloud Infrastructure,drop,LIKELY_BOUNCE,Mock email verification status=LIKELY_BOUNCE
+apollo,apollo_export_owen.csv,apollo_export_owen:89,avery.singh@kowalski.net,kowalski.net,kowalski.net,Kowalski Pay,Director of Information Security,drop,LIKELY_BOUNCE,Mock email verification status=LIKELY_BOUNCE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:3,reese.rossi@wiremint.co,wiremint.co,wiremint.co,Wiremint Pay,Head of Cloud Infrastructure,drop,LIKELY_BOUNCE,Mock email verification status=LIKELY_BOUNCE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:48,jonah.andersen@novapay.co,novapay.co,novapay.co,Novapay Health,Head of Cloud Infrastructure,drop,LIKELY_BOUNCE,Mock email verification status=LIKELY_BOUNCE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:66,aisha.patel@oakenshield.com,oakenshield.com,oakenshield.com,Oakenshield Financial,Head of Cloud Infrastructure,drop,LIKELY_BOUNCE,Mock email verification status=LIKELY_BOUNCE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:81,hayden.kim@jetledger.net,jetledger.net,jetledger.net,Jetledger Health,Director of Information Security,drop,LIKELY_BOUNCE,Mock email verification status=LIKELY_BOUNCE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:83,casey.silva@afterglow.dev,afterglow.dev,afterglow.dev,Afterglow Financial,Head of Cloud Infrastructure,drop,LIKELY_BOUNCE,Mock email verification status=LIKELY_BOUNCE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:94,aisha.novak@kitebank.net,kitebank.net,kitebank.net,Kitebank Financial,CISO,drop,LIKELY_BOUNCE,Mock email verification status=LIKELY_BOUNCE
+inbound,inbound_signups.csv,INB-0038,avery.ibrahim@quietwater.co,quietwater.co,quietwater.co,Quietwater Pay,Head of Cloud Infrastructure,drop,LIKELY_BOUNCE,Mock email verification status=LIKELY_BOUNCE
+apollo,apollo_export_maya.csv,apollo_export_maya:33,diego.costa@openlane.co,openlane.co,openlane.co,Openlane Financial,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:34,diego.walsh@windermere.io,windermere.io,windermere.io,Windermere HQ,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:37,hayden.patel@paredes.net,paredes.net,paredes.net,Paredes Systems,Help Desk Analyst,drop,NON_BUYER_PERSONA,Non-buyer title: Help Desk Analyst
+apollo,apollo_export_maya.csv,apollo_export_maya:44,riley.ibrahim@bricklane.io,bricklane.io,bricklane.io,Bricklane Pay,Help Desk Analyst,drop,NON_BUYER_PERSONA,Non-buyer title: Help Desk Analyst
+apollo,apollo_export_maya.csv,apollo_export_maya:45,nina.novak@vanguard.co,vanguard.co,vanguard.co,Vanguard Financial,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:49,parker.berg@mistvale.dev,mistvale.dev,mistvale.dev,Mistvale Labs,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:50,cameron.khan@quickclear.net,quickclear.net,quickclear.net,Quickclear Health,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:51,nina.andersen@foxfire.co,foxfire.co,foxfire.co,Foxfire Systems,IT Support Associate,drop,NON_BUYER_PERSONA,Non-buyer title: IT Support Associate
+apollo,apollo_export_maya.csv,apollo_export_maya:52,morgan.rossi@moonridge.co,moonridge.co,moonridge.co,Moonridge,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:54,drew.rossi@kingfisher.io,kingfisher.io,kingfisher.io,Kingfisher HQ,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:55,leah.garcia@mintclear.com,mintclear.com,mintclear.com,Mintclear,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:56,nina.andersen@trustlyx.dev,trustlyx.dev,trustlyx.dev,Trustlyx,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:58,skyler.silva@buildora.io,buildora.io,buildora.io,Buildora Pay,Desktop Support Specialist,drop,NON_BUYER_PERSONA,Non-buyer title: Desktop Support Specialist
+apollo,apollo_export_maya.csv,apollo_export_maya:59,casey.singh@cardinalpay.net,cardinalpay.net,cardinalpay.net,Cardinalpay Financial,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:60,priya.costa@torres.com,torres.com,torres.com,Torres Health,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:64,diego.silva@kitebank.net,kitebank.net,kitebank.net,Kitebank Financial,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:65,drew.murphy@foxfire.co,foxfire.co,foxfire.co,Foxfire Systems,IT Support Associate,drop,NON_BUYER_PERSONA,Non-buyer title: IT Support Associate
+apollo,apollo_export_maya.csv,apollo_export_maya:66,riley.nguyen@upliftpay.io,upliftpay.io,upliftpay.io,Upliftpay Financial,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:67,reese.rossi@umbrella.dev,umbrella.dev,umbrella.dev,Umbrella Cloud,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:70,taylor.rossi@quickbeam.dev,quickbeam.dev,quickbeam.dev,Quickbeam Financial,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:72,quinn.murphy@lennox.dev,lennox.dev,lennox.dev,Lennox,Help Desk Analyst,drop,NON_BUYER_PERSONA,Non-buyer title: Help Desk Analyst
+apollo,apollo_export_maya.csv,apollo_export_maya:75,quinn.khan@yonder.io,yonder.io,yonder.io,Yonder Labs,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:79,hayden.rossi@bellwether.net,bellwether.net,bellwether.net,Bellwether Labs,Help Desk Analyst,drop,NON_BUYER_PERSONA,Non-buyer title: Help Desk Analyst
+apollo,apollo_export_maya.csv,apollo_export_maya:82,diego.brooks@buildora.io,buildora.io,buildora.io,Buildora Pay,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:85,jonah.khan@paperkite.co,paperkite.co,paperkite.co,Paperkite,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:86,mateo.patel@thunderbay.co,thunderbay.co,thunderbay.co,Thunderbay Cloud,Help Desk Analyst,drop,NON_BUYER_PERSONA,Non-buyer title: Help Desk Analyst
+apollo,apollo_export_maya.csv,apollo_export_maya:87,casey.garcia@glasswing.net,glasswing.net,glasswing.net,Glasswing Labs,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:88,avery.berg@rainier.net,rainier.net,rainier.net,Rainier HQ,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:89,hayden.garcia@quietwater.co,quietwater.co,quietwater.co,Quietwater Pay,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:91,mateo.andersen@kindling.co,kindling.co,kindling.co,Kindling Pay,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:93,skyler.novak@invoicely.co,invoicely.co,invoicely.co,Invoicely,Facilities Coordinator,drop,NON_BUYER_PERSONA,Non-buyer title: Facilities Coordinator
+apollo,apollo_export_maya.csv,apollo_export_maya:94,drew.andersen@helixpay.com,helixpay.com,helixpay.com,Helixpay Pay,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:95,skyler.brooks@jensen.dev,jensen.dev,jensen.dev,Jensen,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:97,jonah.kim@longbow.dev,longbow.dev,longbow.dev,Longbow Health,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:98,alex.patel@cloudnest.io,cloudnest.io,cloudnest.io,Cloudnest Systems,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:100,nina.berg@mintclear.com,mintclear.com,mintclear.com,Mintclear,Technical Recruiter,drop,NON_BUYER_PERSONA,Non-buyer title: Technical Recruiter
+apollo,apollo_export_maya.csv,apollo_export_maya:102,aisha.silva@ironclad.co,ironclad.co,ironclad.co,Ironclad Systems,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:105,aisha.costa@nightwatch.co,nightwatch.co,nightwatch.co,Nightwatch,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:106,taylor.nguyen@salazar.io,salazar.io,salazar.io,Salazar Health,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:107,jamie.rossi@dollarhive.io,dollarhive.io,dollarhive.io,Dollarhive Financial,IT Support Associate,drop,NON_BUYER_PERSONA,Non-buyer title: IT Support Associate
+apollo,apollo_export_maya.csv,apollo_export_maya:108,jordan.novak@yieldly.co,yieldly.co,yieldly.co,Yieldly HQ,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:110,jonah.patel@valdez.io,valdez.io,valdez.io,Valdez HQ,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:114,taylor.berg@navarro.dev,navarro.dev,navarro.dev,Navarro Labs,Facilities Coordinator,drop,NON_BUYER_PERSONA,Non-buyer title: Facilities Coordinator
+apollo,apollo_export_maya.csv,apollo_export_maya:115,alex.silva@riskora.net,riskora.net,riskora.net,Riskora HQ,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:116,mateo.patel@bankwell.co,bankwell.co,bankwell.co,Bankwell HQ,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:118,casey.costa@lowell.com,lowell.com,lowell.com,Lowell Health,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_maya.csv,apollo_export_maya:121,mateo.khan@navarro.dev,navarro.dev,navarro.dev,Navarro Labs,Help Desk Analyst,drop,NON_BUYER_PERSONA,Non-buyer title: Help Desk Analyst
+apollo,apollo_export_owen.csv,apollo_export_owen:32,leah.kim@zenith.com,zenith.com,zenith.com,Zenith Health,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:34,nina.kim@lennox.dev,lennox.dev,lennox.dev,Lennox,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:36,parker.novak@bellwether.net,bellwether.net,bellwether.net,Bellwether Labs,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:37,omar.walsh@jetledger.net,jetledger.net,jetledger.net,Jetledger Health,Office Manager,drop,NON_BUYER_PERSONA,Non-buyer title: Office Manager
+apollo,apollo_export_owen.csv,apollo_export_owen:42,diego.berg@maddox.net,maddox.net,maddox.net,Maddox Systems,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:43,jordan.singh@cloudmere.co,cloudmere.co,cloudmere.co,Cloudmere Labs,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:44,jamie.murphy@spendwise.io,spendwise.io,spendwise.io,Spendwise Cloud,IT Support Associate,drop,NON_BUYER_PERSONA,Non-buyer title: IT Support Associate
+apollo,apollo_export_owen.csv,apollo_export_owen:47,sam.andersen@eastwind.co,eastwind.co,eastwind.co,Eastwind,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:48,avery.murphy@twinleaf.net,twinleaf.net,twinleaf.net,Twinleaf Labs,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:49,nina.kim@hartwell.io,hartwell.io,hartwell.io,Hartwell Systems,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:50,quinn.rossi@novapay.co,novapay.co,novapay.co,Novapay Health,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:51,hayden.ibrahim@navarro.dev,navarro.dev,navarro.dev,Navarro Labs,IT Support Associate,drop,NON_BUYER_PERSONA,Non-buyer title: IT Support Associate
+apollo,apollo_export_owen.csv,apollo_export_owen:54,omar.singh@glasswing.net,glasswing.net,glasswing.net,Glasswing Labs,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:55,diego.murphy@apploy.co,apploy.co,apploy.co,Apploy Labs,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:58,skyler.novak@arcadia.net,arcadia.net,arcadia.net,Arcadia Financial,Office Manager,drop,NON_BUYER_PERSONA,Non-buyer title: Office Manager
+apollo,apollo_export_owen.csv,apollo_export_owen:59,skyler.singh@eastbrook.net,eastbrook.net,eastbrook.net,Eastbrook,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:60,nina.costa@quintero.co,quintero.co,quintero.co,Quintero Pay,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:62,jonah.murphy@jensen.dev,jensen.dev,jensen.dev,Jensen,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:65,quinn.ibrahim@foxhollow.net,foxhollow.net,foxhollow.net,Foxhollow,Technical Recruiter,drop,NON_BUYER_PERSONA,Non-buyer title: Technical Recruiter
+apollo,apollo_export_owen.csv,apollo_export_owen:71,drew.nguyen@gridmint.io,gridmint.io,gridmint.io,Gridmint Cloud,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:72,leah.singh@deepwell.net,deepwell.net,deepwell.net,Deepwell Systems,Office Manager,drop,NON_BUYER_PERSONA,Non-buyer title: Office Manager
+apollo,apollo_export_owen.csv,apollo_export_owen:73,sam.berg@salazar.io,salazar.io,salazar.io,Salazar Health,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:74,priya.silva@inkblot.co,inkblot.co,inkblot.co,Inkblot HQ,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:77,nina.ibrahim@navarro.dev,navarro.dev,navarro.dev,Navarro Labs,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:79,omar.patel@rainier.net,rainier.net,rainier.net,Rainier HQ,IT Support Associate,drop,NON_BUYER_PERSONA,Non-buyer title: IT Support Associate
+apollo,apollo_export_owen.csv,apollo_export_owen:81,diego.andersen@arcadia.net,arcadia.net,arcadia.net,Arcadia Financial,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:84,hayden.costa@trustlyx.dev,trustlyx.dev,trustlyx.dev,Trustlyx,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:86,alex.nguyen@youngblood.com,youngblood.com,youngblood.com,Youngblood Labs,IT Support Associate,drop,NON_BUYER_PERSONA,Non-buyer title: IT Support Associate
+apollo,apollo_export_owen.csv,apollo_export_owen:87,alex.walsh@mintpath.io,mintpath.io,mintpath.io,Mintpath Health,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:88,avery.nguyen@quietwater.co,quietwater.co,quietwater.co,Quietwater Pay,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:93,taylor.andersen@bellwether.net,bellwether.net,bellwether.net,Bellwether Labs,Desktop Support Specialist,drop,NON_BUYER_PERSONA,Non-buyer title: Desktop Support Specialist
+apollo,apollo_export_owen.csv,apollo_export_owen:96,reese.garcia@mintclear.com,mintclear-ins.com,mintclear.com,Mintclear,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:100,taylor.rossi@quickclear.net,quickclear.net,quickclear.net,Quickclear Health,Help Desk Analyst,drop,NON_BUYER_PERSONA,Non-buyer title: Help Desk Analyst
+apollo,apollo_export_owen.csv,apollo_export_owen:107,skyler.ibrahim@salazar.io,salazar.io,salazar.io,Salazar Health,Office Manager,drop,NON_BUYER_PERSONA,Non-buyer title: Office Manager
+apollo,apollo_export_owen.csv,apollo_export_owen:108,drew.silva@windermere.io,windermere.io,windermere.io,Windermere HQ,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:109,casey.garcia@kindling.co,kindling.co,kindling.co,Kindling Pay,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:110,hayden.nguyen@kitebank.net,kitebank.net,kitebank.net,Kitebank Financial,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:114,taylor.walsh@openledger.net,openledger.net,openledger.net,Openledger HQ,IT Helpdesk Technician,drop,NON_BUYER_PERSONA,Non-buyer title: IT Helpdesk Technician
+apollo,apollo_export_owen.csv,apollo_export_owen:117,drew.patel@cloudnest.io,cloudnest.io,cloudnest.io,Cloudnest Systems,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:118,sam.murphy@afterglow.dev,afterglow.dev,afterglow.dev,Afterglow Financial,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:119,riley.khan@walsh.co,walsh.co,walsh.co,Walsh Cloud,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:120,diego.kim@paperkite.co,paperkite.co,paperkite.co,Paperkite,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_owen.csv,apollo_export_owen:121,casey.singh@dollarhive.io,dollarhive.io,dollarhive.io,Dollarhive Financial,Facilities Coordinator,drop,NON_BUYER_PERSONA,Non-buyer title: Facilities Coordinator
+apollo,apollo_export_sofia.csv,apollo_export_sofia:32,omar.patel@whitecliff.com,whitecliff.com,whitecliff.com,Whitecliff Health,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:34,riley.andersen@arcadia.net,arcadia.net,arcadia.net,Arcadia Financial,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:37,omar.brooks@rainier.net,rainier.net,rainier.net,Rainier HQ,Facilities Coordinator,drop,NON_BUYER_PERSONA,Non-buyer title: Facilities Coordinator
+apollo,apollo_export_sofia.csv,apollo_export_sofia:40,aisha.berg@quickbeam.dev,quickbeam.dev,quickbeam.dev,Quickbeam Financial,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:41,casey.silva@vaultly.com,vaultly.com,vaultly.com,Vaultly Labs,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:42,casey.patel@kindling.co,kindling.co,kindling.co,Kindling Pay,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:44,alex.ibrahim@youngblood.com,youngblood.com,youngblood.com,Youngblood Labs,IT Support Associate,drop,NON_BUYER_PERSONA,Non-buyer title: IT Support Associate
+apollo,apollo_export_sofia.csv,apollo_export_sofia:45,avery.murphy@zimmerman.dev,zimmerman.dev,zimmerman.dev,Zimmerman,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:49,casey.andersen@eastwind.co,eastwind.co,eastwind.co,Eastwind,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:50,casey.ibrahim@equitylane.com,equitylane.com,equitylane.com,Equitylane Health,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:51,drew.berg@openlane.co,openlane.co,openlane.co,Openlane Financial,IT Support Associate,drop,NON_BUYER_PERSONA,Non-buyer title: IT Support Associate
+apollo,apollo_export_sofia.csv,apollo_export_sofia:53,jordan.kim@edgekit.co,edgekit.co,edgekit.co,Edgekit Financial,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:54,diego.andersen@torres.com,torres.com,torres.com,Torres Health,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:55,drew.brooks@ueda.net,ueda.net,ueda.net,Ueda Financial,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:58,riley.nguyen@afterglow.dev,afterglow.dev,afterglow.dev,Afterglow Financial,Desktop Support Specialist,drop,NON_BUYER_PERSONA,Non-buyer title: Desktop Support Specialist
+apollo,apollo_export_sofia.csv,apollo_export_sofia:62,cameron.ibrahim@ironclad.co,ironclad.co,ironclad.co,Ironclad Systems,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:63,diego.silva@thunderbay.co,thunderbay.co,thunderbay.co,Thunderbay Cloud,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:65,casey.berg@upliftpay.io,upliftpay.io,upliftpay.io,Upliftpay Financial,Technical Recruiter,drop,NON_BUYER_PERSONA,Non-buyer title: Technical Recruiter
+apollo,apollo_export_sofia.csv,apollo_export_sofia:67,jamie.murphy@dollarhive.io,dollarhive.io,dollarhive.io,Dollarhive Financial,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:72,cameron.ibrahim@paredes.net,paredes.net,paredes.net,Paredes Systems,IT Helpdesk Technician,drop,NON_BUYER_PERSONA,Non-buyer title: IT Helpdesk Technician
+apollo,apollo_export_sofia.csv,apollo_export_sofia:78,sam.costa@jensen.dev,jensen.dev,jensen.dev,Jensen,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:79,aisha.ibrahim@eastbrook.net,eastbrook.net,eastbrook.net,Eastbrook,Office Manager,drop,NON_BUYER_PERSONA,Non-buyer title: Office Manager
+apollo,apollo_export_sofia.csv,apollo_export_sofia:80,omar.garcia@eastbrook.net,eastbrook.net,eastbrook.net,Eastbrook,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:86,hayden.berg@peregrine.dev,peregrine.dev,peregrine.dev,Peregrine Cloud,Facilities Coordinator,drop,NON_BUYER_PERSONA,Non-buyer title: Facilities Coordinator
+apollo,apollo_export_sofia.csv,apollo_export_sofia:88,leah.silva@yonder.io,yonder.io,yonder.io,Yonder Labs,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:89,skyler.kim@bankwell.co,bankwell.co,bankwell.co,Bankwell HQ,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:93,riley.murphy@bankwell.co,bankwell.co,bankwell.co,Bankwell HQ,Office Manager,drop,NON_BUYER_PERSONA,Non-buyer title: Office Manager
+apollo,apollo_export_sofia.csv,apollo_export_sofia:97,priya.silva@umbrella.dev,umbrella.dev,umbrella.dev,Umbrella Cloud,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:100,jonah.costa@mistvale.dev,mistvale.dev,mistvale.dev,Mistvale Labs,IT Helpdesk Technician,drop,NON_BUYER_PERSONA,Non-buyer title: IT Helpdesk Technician
+apollo,apollo_export_sofia.csv,apollo_export_sofia:103,aisha.rossi@paynest.io,paynest.io,paynest.io,Paynest Cloud,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:105,diego.rossi@yellowstone.com,yellowstone.com,yellowstone.com,Yellowstone HQ,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:106,skyler.garcia@lendora.com,lendora.com,lendora.com,Lendora HQ,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:107,omar.nguyen@ironclad.co,ironclad.co,ironclad.co,Ironclad Systems,Facilities Coordinator,drop,NON_BUYER_PERSONA,Non-buyer title: Facilities Coordinator
+apollo,apollo_export_sofia.csv,apollo_export_sofia:111,quinn.brooks@voltara.com,voltara.com,voltara.com,Voltara Cloud,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:114,morgan.brooks@youngblood.com,youngblood.com,youngblood.com,Youngblood Labs,IT Support Associate,drop,NON_BUYER_PERSONA,Non-buyer title: IT Support Associate
+apollo,apollo_export_sofia.csv,apollo_export_sofia:117,avery.berg@xu.dev,xu.dev,xu.dev,Xu Cloud,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:118,jamie.ibrahim@foxhollow.net,foxhollow.net,foxhollow.net,Foxhollow,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:119,taylor.novak@mistvale.dev,mistvale.dev,mistvale.dev,Mistvale Labs,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+apollo,apollo_export_sofia.csv,apollo_export_sofia:121,diego.murphy@cloudnest.io,cloudnest.io,cloudnest.io,Cloudnest Systems,Office Manager,drop,NON_BUYER_PERSONA,Non-buyer title: Office Manager
+inbound,inbound_signups.csv,INB-0041,skyler.walsh@twinleaf.net,twinleaf.net,twinleaf.net,Twinleaf Labs,Security Engineer,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0043,quinn.murphy@vanguard.co,vanguard.co,vanguard.co,Vanguard Financial,Office Manager,drop,NON_BUYER_PERSONA,Non-buyer title: Office Manager
+inbound,inbound_signups.csv,INB-0044,morgan.kim@windermere.io,windermere.io,windermere.io,Windermere HQ,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0045,jamie.singh@yellowstone.com,yellowstone.com,yellowstone.com,Yellowstone HQ,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0046,parker.walsh@zenith.com,zenith.com,zenith.com,Zenith Health,Security Engineer,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0048,leah.nguyen@bricklane.io,bricklane.io,bricklane.io,Bricklane Pay,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0049,nina.berg@cloudmere.co,cloudmere.co,cloudmere.co,Cloudmere Labs,Facilities Coordinator,drop,NON_BUYER_PERSONA,Non-buyer title: Facilities Coordinator
+inbound,inbound_signups.csv,INB-0050,omar.nguyen@deepwell.net,deepwell.net,deepwell.net,Deepwell Systems,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0051,priya.garcia@eastbrook.net,eastbrook.net,eastbrook.net,Eastbrook,Security Engineer,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0052,aisha.ibrahim@foxhollow.net,foxhollow.net,foxhollow.net,Foxhollow,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0054,reese.silva@honeywellx.dev,honeywellx.dev,honeywellx.dev,Honeywellx,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0055,jonah.garcia@inkblot.co,inkblot.co,inkblot.co,Inkblot HQ,Technical Recruiter,drop,NON_BUYER_PERSONA,Non-buyer title: Technical Recruiter
+inbound,inbound_signups.csv,INB-0056,taylor.berg@jollyroger.io,jollyroger.io,jollyroger.io,Jollyroger HQ,Security Engineer,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0057,drew.singh@kingfisher.io,kingfisher.io,kingfisher.io,Kingfisher HQ,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0058,cameron.khan@longbow.dev,longbow.dev,longbow.dev,Longbow Health,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0061,aisha.andersen@openlane.co,openlane.co,openlane.co,Openlane Financial,Facilities Coordinator,drop,NON_BUYER_PERSONA,Non-buyer title: Facilities Coordinator
+inbound,inbound_signups.csv,INB-0064,jamie.costa@rainier.net,rainier.net,rainier.net,Rainier HQ,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0066,parker.silva@thunderbay.co,thunderbay.co,thunderbay.co,Thunderbay Cloud,Security Engineer,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0067,jamie.brooks@ultraviolet.co,ultraviolet.co,ultraviolet.co,Ultraviolet Financial,IT Support Associate,drop,NON_BUYER_PERSONA,Non-buyer title: IT Support Associate
+inbound,inbound_signups.csv,INB-0069,casey.singh@whitecliff.com,whitecliff.com,whitecliff.com,Whitecliff Health,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0071,drew.singh@zincworks.net,zincworks.net,zincworks.net,Zincworks,Security Engineer,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0073,alex.berg@bankwell.co,bankwell.co,bankwell.co,Bankwell HQ,Facilities Coordinator,drop,NON_BUYER_PERSONA,Non-buyer title: Facilities Coordinator
+inbound,inbound_signups.csv,INB-0075,cameron.kim@dollarhive.io,dollarhive.io,dollarhive.io,Dollarhive Financial,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0076,alex.berg@equitylane.com,equitylane.com,equitylane.com,Equitylane Health,Security Engineer,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0077,cameron.patel@fundora.co,fundora.co,fundora.co,Fundora HQ,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0079,riley.walsh@helixpay.com,helixpay.com,helixpay.com,Helixpay Pay,Office Manager,drop,NON_BUYER_PERSONA,Non-buyer title: Office Manager
+inbound,inbound_signups.csv,INB-0080,reese.brooks@invoicely.co,invoicely.co,invoicely.co,Invoicely,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0081,drew.novak@jetledger.net,jetledger.net,jetledger.net,Jetledger Health,Security Engineer,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0082,diego.ibrahim@kitebank.net,kitebank.net,kitebank.net,Kitebank Financial,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0085,casey.ibrahim@novapay.co,novapay.co,novapay.co,Novapay Health,Help Desk Analyst,drop,NON_BUYER_PERSONA,Non-buyer title: Help Desk Analyst
+inbound,inbound_signups.csv,INB-0086,jamie.walsh@openledger.net,openledger.net,openledger.net,Openledger HQ,Security Engineer,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0091,nina.nguyen@trustlyx.dev,trustlyx.dev,trustlyx.dev,Trustlyx,IT Support Associate,drop,NON_BUYER_PERSONA,Non-buyer title: IT Support Associate
+inbound,inbound_signups.csv,INB-0097,cameron.singh@buildora.io,buildora.io,buildora.io,Buildora Pay,IT Helpdesk Technician,drop,NON_BUYER_PERSONA,Non-buyer title: IT Helpdesk Technician
+inbound,inbound_signups.csv,INB-0098,omar.kim@cloudnest.io,cloudnest.io,cloudnest.io,Cloudnest Systems,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0101,jamie.brooks@riverbank.com,riverbank.com,riverbank.com,Riverbank,Security Engineer,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0102,alex.walsh@oakline.com,oakline.com,oakline.com,Oakline,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0103,skyler.kim@stackwell.dev,stackwell.dev,stackwell.dev,Stackwell,Office Manager,drop,NON_BUYER_PERSONA,Non-buyer title: Office Manager
+inbound,inbound_signups.csv,INB-0105,drew.singh@jensen.dev,jensen.dev,jensen.dev,Jensen,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0106,leah.nguyen@kowalski.net,kowalski.net,kowalski.net,Kowalski Pay,Security Engineer,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0108,aisha.singh@maddox.net,maddox.net,maddox.net,Maddox Systems,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0109,parker.murphy@navarro.dev,navarro.dev,navarro.dev,Navarro Labs,Technical Recruiter,drop,NON_BUYER_PERSONA,Non-buyer title: Technical Recruiter
+inbound,inbound_signups.csv,INB-0110,hayden.kim@ortega.co,ortega.co,ortega.co,Ortega Financial,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0111,omar.patel@paredes.net,paredes.net,paredes.net,Paredes Systems,Security Engineer,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0112,jamie.ibrahim@quintero.co,quintero.co,quintero.co,Quintero Pay,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0115,hayden.garcia@torres.com,torres.com,torres.com,Torres Health,IT Helpdesk Technician,drop,NON_BUYER_PERSONA,Non-buyer title: IT Helpdesk Technician
+inbound,inbound_signups.csv,INB-0116,sam.novak@ueda.net,ueda.net,ueda.net,Ueda Financial,Security Engineer,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0117,avery.costa@valdez.io,valdez.io,valdez.io,Valdez HQ,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0118,drew.walsh@walsh.co,walsh.co,walsh.co,Walsh Cloud,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0121,reese.silva@zimmerman.dev,zimmerman.dev,zimmerman.dev,Zimmerman,Desktop Support Specialist,drop,NON_BUYER_PERSONA,Non-buyer title: Desktop Support Specialist
+inbound,inbound_signups.csv,INB-0122,jonah.walsh@arcadia.net,arcadia.net,arcadia.net,Arcadia Financial,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0123,nina.rossi@bellwether.net,bellwether.net,bellwether.net,Bellwether Labs,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0124,parker.kim@crosswind.dev,crosswind.dev,crosswind.dev,Crosswind Financial,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0126,skyler.costa@eastwind.co,eastwind.co,eastwind.co,Eastwind,Security Engineer,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0127,taylor.walsh@foxfire.co,foxfire.co,foxfire.co,Foxfire Systems,Help Desk Analyst,drop,NON_BUYER_PERSONA,Non-buyer title: Help Desk Analyst
+inbound,inbound_signups.csv,INB-0128,omar.singh@greyhaven.com,greyhaven.com,greyhaven.com,Greyhaven HQ,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0130,drew.novak@ironclad.co,ironclad.co,ironclad.co,Ironclad Systems,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0131,parker.novak@jadeite.net,jadeite.net,jadeite.net,Jadeite Systems,Security Engineer,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0133,taylor.silva@lowell.com,lowell.com,lowell.com,Lowell Health,Desktop Support Specialist,drop,NON_BUYER_PERSONA,Non-buyer title: Desktop Support Specialist
+inbound,inbound_signups.csv,INB-0134,jonah.costa@moonridge.co,moonridge.co,moonridge.co,Moonridge,VP of Infrastructure,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0136,skyler.kim@oakenshield.com,oakenshield.com,oakenshield.com,Oakenshield Financial,Security Engineer,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0139,aisha.kim@rookery.net,rookery.net,rookery.net,Rookery Systems,Technical Recruiter,drop,NON_BUYER_PERSONA,Non-buyer title: Technical Recruiter
+inbound,inbound_signups.csv,INB-0141,jonah.silva@twinleaf.net,twinleaf.net,twinleaf.net,Twinleaf Labs,Security Engineer,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0145,parker.costa@yellowstone.com,yellowstone.com,yellowstone.com,Yellowstone HQ,Office Manager,drop,NON_BUYER_PERSONA,Non-buyer title: Office Manager
+inbound,inbound_signups.csv,INB-0146,jamie.singh@zenith.com,zenith.com,zenith.com,Zenith Health,Security Engineer,drop,ICP_TITLE,ICP fail: ICP_TITLE
+inbound,inbound_signups.csv,INB-0148,skyler.costa@bricklane.io,bricklane.io,bricklane.io,Bricklane Pay,Director of Information Security,drop,ICP_TITLE,ICP fail: ICP_TITLE

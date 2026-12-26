@@ -1,17 +1,27 @@
 # Pipelines
 
-This folder is reserved for GTM pipelines that run against the shared Milestone 0 data pack in `data/raw/`.
+Pipelines read the shared Milestone 0 pack in `data/raw/` and write cleaned outputs to `data/processed/`.
 
-## Planned next: Build 1
+## Build 1 — enrichment and outbound
 
-Multi-provider enrichment and outbound:
+Entrypoint:
 
-1. Ingest and normalize raw Apollo exports and inbound signup lists
-2. Drop personal emails
-3. Canonicalize domains
-4. Dedupe parent/subsidiary accounts
-5. Suppress current customers
-6. Run a mock multi-provider waterfall enrichment for missing titles, cloud provider (AWS/GCP/Azure), and tech team size
-7. Emit a clean, verified security-buyer list for Instantly and HubSpot
+```bash
+python3 scripts/run_build1.py
+```
 
-Do not start Build 1 until Milestone 0 row counts and baked-in flaws have been checked.
+What it does:
+
+1. Ingest and normalize the Maya, Owen, and Sofia Apollo exports plus `inbound_signups.csv`
+2. Drop personal emails and log every dropped row with a reason code
+3. Canonicalize domains and collapse parent/subsidiary aliases from Salesforce
+4. Suppress existing customers on canonical domain
+5. Fill remaining gaps from Salesforce, then a mock Apollo → Clearbit → ZoomInfo waterfall
+6. Verify emails, drop non-buyer personas, score ICP fit, and assign one BDR owner per canonical account
+7. Write Instantly and HubSpot files, a rejection/suppression audit log, and DuckDB `processed` tables
+
+Build 2 is not started.
+
+## Later builds
+
+Build 2+ will land in this folder after Build 1 is accepted.

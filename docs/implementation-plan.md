@@ -1,18 +1,13 @@
 # Implementation plan
 
-## Milestone 0 — messy synthetic data pack (this slice)
+## Milestone 0 — messy synthetic data pack (done)
 
-Build a repeatable generator that writes Wardline's shared source files with the real-world flaws later pipelines must survive.
+Repeatable generator for Wardline's shared dirty source files, DuckDB load, and flaw checks.
 
-Deliverables:
+## Build 1 — enrichment and outbound (done)
 
-- Python repo with `data/`, `pipelines/`, `docs/`, and `tests/`
-- Local DuckDB warehouse loaded from the raw pack
-- `scripts/generate_synthetic_data.py` as the rebuild entrypoint
-- Validation that row counts and each flaw are present
+Ingest Apollo and inbound lists, drop personal emails with an audit log, canonicalize domains, collapse parent/subsidiary accounts, suppress customers, run Salesforce plus mock Apollo → Clearbit → ZoomInfo enrichment, verify emails, score ICP fit, assign one BDR owner per account, and write Instantly/HubSpot files.
 
-## Build 1 — enrichment and outbound (not started)
+## Build 2 — not started
 
-Ingest and normalize raw Apollo exports and inbound lists, drop personal emails, canonicalize domains, dedupe parent/subsidiary accounts, suppress current customers, and run a mock multi-provider waterfall enrichment to fill missing titles, cloud provider, and tech team size. Output a verified security-buyer list for Instantly and HubSpot.
-
-Build 1 should read `data/raw/` and write cleaned tables to `data/processed/` plus DuckDB. Do not start it until Milestone 0 checks pass.
+Do not start Build 2 until Build 1 is accepted.

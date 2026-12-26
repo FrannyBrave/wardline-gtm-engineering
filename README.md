@@ -45,6 +45,14 @@ python3 scripts/generate_synthetic_data.py --skip-duckdb
 python3 -m pytest -q
 ```
 
+## Run Build 1
+
+```bash
+python3 scripts/run_build1.py
+```
+
+This writes Instantly and HubSpot outbound files, a rejection/suppression audit log, and verified buyers to `data/processed/`, then loads those tables into DuckDB.
+
 ## What comes next
 
-Build 1 is the multi-provider enrichment and outbound pipeline. It is not implemented yet. See `pipelines/README.md` and `docs/implementation-plan.md`.
+Build 2 is not started. See `pipelines/README.md` and `docs/implementation-plan.md`.
