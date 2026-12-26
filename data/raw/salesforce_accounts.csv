@@ -1,0 +1,277 @@
+account_id,company_key,account_name,domain,website,industry,cloud_provider,tech_team_size,employee_count,account_type,account_status,plan_tier,contract_value,renewal_date,owner_ae,csm,is_duplicate_record,duplicate_of_domain,last_modified,last_modified_by
+001WL00001,acme-health,Acme Health,acmehealth.com,https://acmehealth.com,,Azure,22,271,Customer,Customer,Growth,42000,2027-01-12,Camila Ruiz,Marcus Hale,False,,2026-11-26,salesforce_user
+001WL00002,acme-health,Acme Labs,acme-labs.io,https://acme-labs.io,,Azure,22,271,Customer,Customer,Growth,42000,2027-01-12,Camila Ruiz,Marcus Hale,True,acmehealth.com,2026-09-25,hubspot_sync
+001WL00003,northstar-pay,Northstar Payments,northstarpay.com,https://northstarpay.com,Payments,AWS,21,1605,Customer,Customer,Enterprise,90000,2027-01-12,Hannah Cho,Marcus Hale,False,,2026-08-13,salesforce_user
+001WL00004,northstar-pay,Northstar Fin,northstar-fin.io,https://northstar-fin.io,Payments,AWS,21,1605,Customer,Customer,Enterprise,90000,2027-01-12,Hannah Cho,Marcus Hale,True,northstarpay.com,2026-10-12,hubspot_sync
+001WL00005,helio-cloud,Helio Cloud,heliocloud.com,https://heliocloud.com,SaaS,Azure,,285,Customer,Customer,Team,18000,2027-01-12,Priya Shah,Marcus Hale,False,,2026-11-29,hubspot_sync
+001WL00006,helio-cloud,Helio Systems,gethelio.io,https://gethelio.io,SaaS,Azure,62,285,Customer,Customer,Team,18000,2027-01-12,Priya Shah,Marcus Hale,True,heliocloud.com,2026-12-16,salesforce_user
+001WL00007,brightledger,Brightledger,brightledger.com,https://brightledger.com,Fintech,AWS,72,1452,Customer,Customer,Growth,42000,2027-01-12,Hannah Cho,Marcus Hale,False,,2026-08-28,hubspot_sync
+001WL00008,brightledger,Bright Ledger Inc,bright-ledger.co,https://bright-ledger.co,Fintech,AWS,,1452,Customer,Customer,Growth,42000,2027-01-12,Hannah Cho,Marcus Hale,True,brightledger.com,2026-09-04,hubspot_sync
+001WL00009,riverbank,Riverbank,riverbank.com,https://riverbank.com,Fintech,Azure,,1079,Prospect,Qualified,,,,Jonah Ellis,,False,,2026-11-02,hubspot_sync
+001WL00010,riverbank,River Bank Financial,riverbankfinancial.com,https://riverbankfinancial.com,Fintech,Azure,77,1079,Prospect,Working,,,,Jonah Ellis,,True,riverbank.com,2026-08-12,hubspot_sync
+001WL00011,cobalt,Cobalt,cobaltsaas.com,https://cobaltsaas.com,SaaS,GCP,,233,Customer,Customer,Team,18000,2027-01-12,Jonah Ellis,Riley Nguyen,False,,2026-08-14,salesforce_user
+001WL00012,cobalt,Cobalt HQ,cobalt-hq.io,https://cobalt-hq.io,SaaS,GCP,43,233,Customer,Customer,Team,18000,2027-01-12,Jonah Ellis,Riley Nguyen,True,cobaltsaas.com,2026-11-01,hubspot_sync
+001WL00013,pinecrest,Pinecrest Health,pinecresthealth.com,https://pinecresthealth.com,,GCP,51,789,Customer,Customer,Growth,42000,2027-01-12,Jonah Ellis,Elena Voss,False,,2026-08-19,hubspot_sync
+001WL00014,pinecrest,Pine Crest Labs,pinecrest-labs.io,https://pinecrest-labs.io,Healthcare SaaS,GCP,51,789,Customer,Customer,Growth,42000,2027-01-12,Jonah Ellis,Elena Voss,True,pinecresthealth.com,2026-12-08,hubspot_sync
+001WL00015,oakline,Oakline,oakline.com,https://oakline.com,Payments,AWS,19,998,Prospect,Qualified,,,,Priya Shah,,False,,2026-10-11,salesforce_user
+001WL00016,oakline,Oak Line Payments,oaklinepay.com,https://oaklinepay.com,Payments,,19,998,Prospect,Prospect,,,,Priya Shah,,True,oakline.com,2026-08-25,hubspot_sync
+001WL00017,nimbus-hr,Nimbus HR,nimbushr.com,https://nimbushr.com,HR Tech,GCP,,1456,Customer,Customer,Team,18000,2027-01-12,Priya Shah,Riley Nguyen,False,,2026-11-04,hubspot_sync
+001WL00018,nimbus-hr,Nimbus People,nimbuspeople.io,https://nimbuspeople.io,HR Tech,GCP,52,1456,Customer,Customer,Team,18000,2027-01-12,Priya Shah,Riley Nguyen,True,nimbushr.com,2026-12-21,hubspot_sync
+001WL00019,ledgerly,Ledgerly,ledgerly.com,https://ledgerly.com,Fintech,Azure,23,995,Customer,Customer,Enterprise,110000,2027-01-12,Hannah Cho,Elena Voss,False,,2026-09-06,salesforce_user
+001WL00020,ledgerly,Ledgerly Finance,ledgerly-finance.com,https://ledgerly-finance.com,,Azure,23,995,Customer,Customer,Enterprise,110000,2027-01-12,Hannah Cho,Elena Voss,True,ledgerly.com,2026-12-09,hubspot_sync
+001WL00021,stackwell,Stackwell,stackwell.dev,https://stackwell.dev,Developer Tools,Azure,54,1402,Prospect,Qualified,,,,Jonah Ellis,,False,,2026-08-11,salesforce_user
+001WL00022,stackwell,Stackwell Cloud,stackwellcloud.com,https://stackwellcloud.com,Developer Tools,Azure,54,1402,Prospect,Prospect,,,,Jonah Ellis,,True,stackwell.dev,2026-09-05,hubspot_sync
+001WL00023,harborpay,HarborPay,harborpay.com,https://harborpay.com,Payments,Azure,16,313,Customer,Customer,Growth,42000,2027-06-15,Jonah Ellis,Elena Voss,False,,2026-11-30,hubspot_sync
+001WL00024,harborpay,Harbor Payments Co,harbor-payments.net,https://harbor-payments.net,Payments,Azure,16,313,Customer,Customer,Growth,42000,2027-06-15,Jonah Ellis,Elena Voss,True,harborpay.com,2026-09-08,salesforce_user
+001WL00025,quillstack,Quillstack,quillstack.com,https://quillstack.com,SaaS,AWS,37,426,Customer,Customer,Team,18000,2027-04-04,Camila Ruiz,Elena Voss,False,,2026-10-23,hubspot_sync
+001WL00026,quillstack,Quill Stack Inc,quill-stack.io,https://quill-stack.io,SaaS,AWS,37,426,Customer,Customer,Team,18000,2027-04-04,Camila Ruiz,Elena Voss,True,quillstack.com,2026-09-11,hubspot_sync
+001WL00027,mintclear,Mintclear,mintclear.com,https://mintclear.com,Insurance Tech,Azure,54,553,Prospect,Qualified,,,,Camila Ruiz,,False,,2026-10-16,hubspot_sync
+001WL00028,mintclear,Mint Clear Insurance,mintclear-ins.com,https://mintclear-ins.com,Insurance Tech,Azure,54,553,Prospect,Qualified,,,,Camila Ruiz,,True,mintclear.com,2026-12-09,hubspot_sync
+001WL00029,vividops,VividOps,vividops.com,https://vividops.com,SaaS,GCP,,1592,Customer,Customer,Growth,42000,2027-03-06,Luis Ortega,Riley Nguyen,False,,2026-10-16,hubspot_sync
+001WL00030,vividops,Vivid Operations,vivid-ops.io,https://vivid-ops.io,SaaS,GCP,34,1592,Customer,Customer,Growth,42000,2027-03-06,Luis Ortega,Riley Nguyen,True,vividops.com,2026-08-05,hubspot_sync
+001WL00031,truewire,Truewire,truewire.com,https://truewire.com,,,17,1467,Customer,Customer,Team,18000,2027-06-08,Jonah Ellis,Riley Nguyen,False,,2026-10-24,salesforce_user
+001WL00032,truewire,True Wire Security,truewiresec.com,https://truewiresec.com,Fintech,Azure,17,1467,Customer,Customer,Team,18000,2027-06-08,Jonah Ellis,Riley Nguyen,True,truewire.com,2026-11-15,hubspot_sync
+001WL00033,aperture,Aperture Pay,aperture.net,https://aperture.net,Fintech,,58,589,Customer,Customer,Enterprise,120000,2027-08-27,Priya Shah,Marcus Hale,False,,2026-08-07,hubspot_sync
+001WL00034,bluepeak,Bluepeak Labs,bluepeak.dev,https://bluepeak.dev,Healthcare SaaS,,12,1579,Customer,Customer,Growth,42000,2027-08-01,Luis Ortega,Elena Voss,False,,2026-10-07,salesforce_user
+001WL00035,cinder,Cinder Labs,cinder.com,https://cinder.com,,AWS,30,589,Customer,Customer,Team,18000,2027-06-19,Hannah Cho,Marcus Hale,False,,2026-08-14,hubspot_sync
+001WL00036,driftwood,Driftwood Financial,driftwood.io,https://driftwood.io,Insurance Tech,AWS,15,1107,Customer,Customer,Enterprise,88000,2027-05-19,Hannah Cho,Elena Voss,False,,2026-09-13,hubspot_sync
+001WL00037,elmstreet,Elmstreet Labs,elmstreet.com,https://elmstreet.com,HR Tech,AWS,27,1032,Customer,Customer,Growth,42000,2027-01-04,Ben Okonkwo,Marcus Hale,False,,2026-09-07,salesforce_user
+001WL00038,fairwind,Fairwind Financial,fairwind.io,https://fairwind.io,Developer Tools,,54,204,Customer,Customer,Growth,42000,2027-07-21,Ben Okonkwo,Marcus Hale,False,,2026-08-09,salesforce_user
+001WL00039,goldleaf,Goldleaf Cloud,goldleaf.dev,https://goldleaf.dev,Healthcare SaaS,Azure,77,1555,Customer,Customer,Growth,42000,2027-08-01,Luis Ortega,Riley Nguyen,False,,2026-09-18,salesforce_user
+001WL00040,highline,Highline Financial,highline.io,https://highline.io,Fintech,AWS,80,1706,Customer,Customer,Growth,42000,2027-05-28,Hannah Cho,Marcus Hale,False,,2026-11-21,hubspot_sync
+001WL00041,ironwood,Ironwood,ironwood.co,https://ironwood.co,SaaS,,70,1946,Customer,Customer,Team,18000,2027-01-22,Hannah Cho,Riley Nguyen,False,,2026-11-16,salesforce_user
+001WL00042,juniper,Juniper Health,juniper.com,https://juniper.com,Payments,AWS,,339,Customer,Customer,Team,18000,2027-02-07,Luis Ortega,Marcus Hale,False,,2026-11-14,salesforce_user
+001WL00043,keel,Keel Pay,keel.dev,https://keel.dev,SaaS,Azure,11,1468,Customer,Customer,Growth,42000,2027-05-03,Priya Shah,Riley Nguyen,False,,2026-11-14,hubspot_sync
+001WL00044,lumen,Lumen Systems,lumen.net,https://lumen.net,Payments,AWS,46,688,Customer,Customer,Team,18000,2027-06-07,Camila Ruiz,Elena Voss,False,,2026-08-16,salesforce_user
+001WL00045,maple,Maple Systems,maple.io,https://maple.io,,,15,219,Customer,Customer,Growth,42000,2027-05-30,Ben Okonkwo,Elena Voss,False,,2026-12-11,salesforce_user
+001WL00046,northwind,Northwind Labs,northwind.com,https://northwind.com,Payments,GCP,,914,Customer,Customer,Growth,42000,2027-04-16,Priya Shah,Riley Nguyen,False,,2026-12-22,hubspot_sync
+001WL00047,orchard,Orchard Pay,orchard.co,https://orchard.co,Healthcare SaaS,Azure,44,1452,Customer,Customer,Growth,42000,2027-03-18,Luis Ortega,Elena Voss,False,,2026-12-01,hubspot_sync
+001WL00048,pinnacle,Pinnacle,pinnacle.net,https://pinnacle.net,Healthcare SaaS,,20,419,Customer,Customer,Team,18000,2027-02-19,Luis Ortega,Marcus Hale,False,,2026-10-20,salesforce_user
+001WL00049,quartz,Quartz Health,quartz.co,https://quartz.co,Healthcare SaaS,,,1607,Customer,Customer,Growth,42000,2027-04-14,Luis Ortega,Riley Nguyen,False,,2026-11-26,hubspot_sync
+001WL00050,redwood,Redwood Cloud,redwood.net,https://redwood.net,Insurance Tech,,87,1067,Customer,Customer,Growth,42000,2027-05-05,Camila Ruiz,Marcus Hale,False,,2026-12-18,hubspot_sync
+001WL00051,summit,Summit,summit.com,https://summit.com,Healthcare SaaS,Azure,62,1329,Customer,Customer,Enterprise,88000,2027-05-11,Luis Ortega,Marcus Hale,False,,2026-10-07,hubspot_sync
+001WL00052,tidepool,Tidepool Systems,tidepool.net,https://tidepool.net,SaaS,Azure,25,1317,Customer,Customer,Growth,42000,2027-02-23,Priya Shah,Marcus Hale,False,,2026-09-19,salesforce_user
+001WL00053,umbra,Umbra HQ,umbra.net,https://umbra.net,Payments,AWS,11,831,Customer,Customer,Team,18000,2027-03-13,Camila Ruiz,Elena Voss,False,,2026-10-11,hubspot_sync
+001WL00054,valley,Valley,valley.co,https://valley.co,Fintech,AWS,51,1797,Customer,Customer,Team,18000,2027-05-04,Hannah Cho,Riley Nguyen,False,,2026-09-27,hubspot_sync
+001WL00055,westbridge,Westbridge Systems,westbridge.net,https://westbridge.net,HR Tech,AWS,28,1044,Customer,Customer,Growth,42000,2027-03-17,Priya Shah,Marcus Hale,False,,2026-10-13,salesforce_user
+001WL00056,yellowfin,Yellowfin Health,yellowfin.co,https://yellowfin.co,Developer Tools,Azure,37,746,Customer,Customer,Growth,42000,2027-07-26,Jonah Ellis,Riley Nguyen,False,,2026-12-04,hubspot_sync
+001WL00057,zephyr,Zephyr Labs,zephyr.dev,https://zephyr.dev,Developer Tools,AWS,31,1872,Customer,Customer,Growth,42000,2027-01-16,Ben Okonkwo,Elena Voss,False,,2026-12-01,hubspot_sync
+001WL00058,amberly,Amberly HQ,amberly.co,https://amberly.co,Developer Tools,,,595,Customer,Customer,Growth,42000,2027-04-23,Ben Okonkwo,Marcus Hale,False,,2026-12-22,hubspot_sync
+001WL00059,brookside,Brookside HQ,brookside.co,https://brookside.co,,Azure,71,1018,Customer,Customer,Enterprise,85000,2027-05-19,Luis Ortega,Elena Voss,False,,2026-10-13,salesforce_user
+001WL00060,clearwater,Clearwater HQ,clearwater.com,https://clearwater.com,SaaS,Azure,39,278,Customer,Customer,Growth,42000,2027-05-10,Priya Shah,Marcus Hale,False,,2026-12-18,hubspot_sync
+001WL00061,daybreak,Daybreak Systems,daybreak.co,https://daybreak.co,,Azure,71,436,Customer,Customer,Growth,42000,2027-06-06,Ben Okonkwo,Elena Voss,False,,2026-11-10,hubspot_sync
+001WL00062,evergreen,Evergreen Pay,evergreen.co,https://evergreen.co,SaaS,Azure,74,1606,Customer,Customer,Growth,42000,2027-08-08,Luis Ortega,Marcus Hale,False,,2026-09-07,hubspot_sync
+001WL00063,foxglove,Foxglove Pay,foxglove.co,https://foxglove.co,Insurance Tech,GCP,85,842,Customer,Customer,Team,18000,2027-02-01,Luis Ortega,Riley Nguyen,False,,2026-08-11,hubspot_sync
+001WL00064,granite,Granite Labs,granite.co,https://granite.co,Payments,GCP,43,1335,Customer,Customer,Enterprise,92000,2027-07-25,Jonah Ellis,Elena Voss,False,,2026-08-21,hubspot_sync
+001WL00065,horizon,Horizon Pay,horizon.dev,https://horizon.dev,HR Tech,Azure,44,1031,Customer,Customer,Enterprise,105000,2027-03-27,Hannah Cho,Riley Nguyen,False,,2026-11-22,hubspot_sync
+001WL00066,ivory,Ivory,ivory.co,https://ivory.co,Healthcare SaaS,Azure,,1540,Customer,Customer,Team,18000,2027-04-14,Camila Ruiz,Elena Voss,False,,2026-12-01,salesforce_user
+001WL00067,jade,Jade Financial,jade.dev,https://jade.dev,Insurance Tech,GCP,27,1549,Customer,Customer,Team,18000,2027-04-16,Priya Shah,Riley Nguyen,False,,2026-09-21,hubspot_sync
+001WL00068,kestrel,Kestrel Cloud,kestrel.net,https://kestrel.net,,AWS,,660,Customer,Customer,Growth,42000,2027-06-17,Jonah Ellis,Marcus Hale,False,,2026-12-22,hubspot_sync
+001WL00069,larkspur,Larkspur Health,larkspur.com,https://larkspur.com,SaaS,Azure,,1132,Customer,Customer,Team,18000,2027-05-02,Ben Okonkwo,Elena Voss,False,,2026-09-05,salesforce_user
+001WL00070,meadow,Meadow Pay,meadow.dev,https://meadow.dev,Insurance Tech,AWS,89,1608,Customer,Customer,Growth,42000,2027-07-20,Priya Shah,Marcus Hale,False,,2026-10-01,salesforce_user
+001WL00071,nightingale,Nightingale Labs,nightingale.dev,https://nightingale.dev,Fintech,Azure,37,1937,Customer,Customer,Enterprise,88000,2027-08-22,Priya Shah,Marcus Hale,False,,2026-08-13,salesforce_user
+001WL00072,opal,Opal Financial,opal.io,https://opal.io,Developer Tools,Azure,77,1419,Customer,Customer,Team,18000,2027-08-22,Camila Ruiz,Riley Nguyen,False,,2026-09-29,salesforce_user
+001WL00073,parkside,Parkside Financial,parkside.net,https://parkside.net,,Azure,63,525,Customer,Customer,Team,18000,2027-09-12,Luis Ortega,Elena Voss,False,,2026-08-26,hubspot_sync
+001WL00074,quarry,Quarry Financial,quarry.dev,https://quarry.dev,Healthcare SaaS,,72,1192,Customer,Customer,Team,18000,2027-05-03,Luis Ortega,Riley Nguyen,False,,2026-10-24,hubspot_sync
+001WL00075,ridgeway,Ridgeway Pay,ridgeway.co,https://ridgeway.co,Insurance Tech,GCP,36,756,Customer,Customer,Team,18000,2027-02-05,Camila Ruiz,Riley Nguyen,False,,2026-08-26,salesforce_user
+001WL00076,silverline,Silverline HQ,silverline.net,https://silverline.net,SaaS,AWS,55,1621,Customer,Customer,Team,18000,2027-03-08,Jonah Ellis,Marcus Hale,False,,2026-08-02,salesforce_user
+001WL00077,thornfield,Thornfield Pay,thornfield.com,https://thornfield.com,Insurance Tech,,59,327,Customer,Customer,Enterprise,105000,2027-06-15,Jonah Ellis,Riley Nguyen,False,,2026-11-13,hubspot_sync
+001WL00078,upland,Upland Systems,upland.dev,https://upland.dev,Developer Tools,GCP,67,212,Customer,Customer,Growth,42000,2027-01-07,Camila Ruiz,Riley Nguyen,False,,2026-12-01,salesforce_user
+001WL00079,violet,Violet Cloud,violet.dev,https://violet.dev,Developer Tools,Azure,75,1838,Customer,Customer,Team,18000,2027-07-30,Hannah Cho,Riley Nguyen,False,,2026-10-13,hubspot_sync
+001WL00080,willow,Willow Pay,willow.dev,https://willow.dev,Fintech,AWS,55,888,Customer,Customer,Enterprise,92000,2027-08-08,Luis Ortega,Elena Voss,False,,2026-10-13,salesforce_user
+001WL00081,xenon,Xenon Systems,xenon.io,https://xenon.io,Developer Tools,Azure,74,255,Customer,Customer,Growth,42000,2027-08-24,Ben Okonkwo,Marcus Hale,False,,2026-08-23,salesforce_user
+001WL00082,yarrow,Yarrow,yarrow.com,https://yarrow.com,HR Tech,GCP,29,302,Customer,Customer,Growth,42000,2027-08-04,Camila Ruiz,Marcus Hale,False,,2026-12-15,salesforce_user
+001WL00083,anchor,Anchor Systems,anchor.co,https://anchor.co,Fintech,GCP,54,769,Customer,Customer,Team,18000,2027-08-17,Ben Okonkwo,Elena Voss,False,,2026-09-14,hubspot_sync
+001WL00084,beacon,Beacon Cloud,beacon.com,https://beacon.com,Insurance Tech,Azure,12,916,Customer,Customer,Team,18000,2027-01-06,Jonah Ellis,Riley Nguyen,False,,2026-09-15,salesforce_user
+001WL00085,copper,Copper Labs,copper.com,https://copper.com,Developer Tools,AWS,8,1472,Customer,Customer,Growth,42000,2027-01-12,Jonah Ellis,Marcus Hale,False,,2026-11-10,hubspot_sync
+001WL00086,dune,Dune Pay,dune.io,https://dune.io,,,65,1632,Customer,Customer,Team,18000,2027-02-24,Camila Ruiz,Riley Nguyen,False,,2026-09-17,hubspot_sync
+001WL00087,ember,Ember HQ,ember.io,https://ember.io,Payments,GCP,19,1385,Customer,Customer,Team,18000,2027-02-24,Priya Shah,Marcus Hale,False,,2026-08-10,salesforce_user
+001WL00088,flint,Flint Cloud,flint.net,https://flint.net,HR Tech,Azure,31,355,Customer,Customer,Growth,42000,2027-07-08,Hannah Cho,Elena Voss,False,,2026-10-16,salesforce_user
+001WL00089,grove,Grove Pay,grove.com,https://grove.com,HR Tech,Azure,21,1830,Customer,Customer,Growth,42000,2027-05-31,Hannah Cho,Riley Nguyen,False,,2026-10-25,hubspot_sync
+001WL00090,harborlight,Harborlight,harborlight.co,https://harborlight.co,Payments,GCP,14,1236,Customer,Customer,Growth,42000,2027-08-04,Luis Ortega,Riley Nguyen,False,,2026-11-25,hubspot_sync
+001WL00091,inlet,Inlet HQ,inlet.com,https://inlet.com,Developer Tools,GCP,52,1501,Customer,Customer,Enterprise,105000,2027-09-04,Ben Okonkwo,Marcus Hale,False,,2026-09-04,hubspot_sync
+001WL00092,keystone,Keystone Health,keystone.dev,https://keystone.dev,Fintech,,,1152,Customer,Customer,Team,18000,2027-05-15,Ben Okonkwo,Riley Nguyen,False,,2026-10-09,salesforce_user
+001WL00093,lighthouse,Lighthouse Cloud,lighthouse.co,https://lighthouse.co,Developer Tools,GCP,63,699,Customer,Customer,Growth,42000,2027-05-02,Ben Okonkwo,Marcus Hale,False,,2026-08-29,hubspot_sync
+001WL00094,mariner,Mariner Systems,mariner.co,https://mariner.co,SaaS,AWS,68,634,Customer,Customer,Team,18000,2027-09-07,Camila Ruiz,Elena Voss,False,,2026-09-11,hubspot_sync
+001WL00095,nexus,Nexus Cloud,nexus.co,https://nexus.co,Healthcare SaaS,AWS,72,591,Customer,Customer,Growth,42000,2027-05-18,Priya Shah,Riley Nguyen,False,,2026-10-05,salesforce_user
+001WL00096,overlook,Overlook Pay,overlook.dev,https://overlook.dev,Insurance Tech,GCP,88,1657,Customer,Customer,Enterprise,120000,2027-04-30,Ben Okonkwo,Riley Nguyen,False,,2026-08-04,hubspot_sync
+001WL00097,prairie,Prairie Financial,prairie.com,https://prairie.com,SaaS,Azure,37,827,Customer,Customer,Enterprise,92000,2027-04-20,Luis Ortega,Elena Voss,False,,2026-10-15,salesforce_user
+001WL00098,quest,Quest HQ,quest.dev,https://quest.dev,Payments,,76,877,Customer,Customer,Growth,42000,2027-06-22,Camila Ruiz,Elena Voss,False,,2026-09-14,hubspot_sync
+001WL00099,sable,Sable Financial,sable.co,https://sable.co,Healthcare SaaS,,30,846,Customer,Customer,Growth,42000,2027-05-05,Priya Shah,Marcus Hale,False,,2026-11-18,hubspot_sync
+001WL00100,trailhead,Trailhead Health,trailhead.io,https://trailhead.io,Fintech,Azure,81,1756,Customer,Customer,Team,18000,2027-09-01,Hannah Cho,Elena Voss,False,,2026-08-23,hubspot_sync
+001WL00101,union,Union Cloud,union.com,https://union.com,Developer Tools,AWS,52,567,Customer,Customer,Growth,42000,2027-04-06,Camila Ruiz,Elena Voss,False,,2026-08-25,salesforce_user
+001WL00102,vista,Vista,vista.net,https://vista.net,Fintech,,76,798,Customer,Customer,Team,18000,2027-05-17,Luis Ortega,Marcus Hale,False,,2026-09-05,hubspot_sync
+001WL00103,wharf,Wharf Health,wharf.dev,https://wharf.dev,SaaS,GCP,66,1180,Customer,Customer,Growth,42000,2027-01-03,Ben Okonkwo,Riley Nguyen,False,,2026-10-22,salesforce_user
+001WL00104,yield,Yield HQ,yield.io,https://yield.io,SaaS,AWS,14,1020,Customer,Customer,Team,18000,2027-05-06,Ben Okonkwo,Elena Voss,False,,2026-08-02,hubspot_sync
+001WL00105,alpine,Alpine Labs,alpine.net,https://alpine.net,HR Tech,AWS,78,822,Customer,Customer,Team,18000,2027-01-24,Priya Shah,Marcus Hale,False,,2026-11-07,salesforce_user
+001WL00106,bayside,Bayside Pay,bayside.com,https://bayside.com,Payments,Azure,,662,Customer,Customer,Growth,42000,2027-07-29,Hannah Cho,Riley Nguyen,False,,2026-11-23,hubspot_sync
+001WL00107,crest,Crest Systems,crest.dev,https://crest.dev,Insurance Tech,GCP,45,1364,Customer,Customer,Team,18000,2027-05-29,Hannah Cho,Riley Nguyen,False,,2026-10-24,hubspot_sync
+001WL00108,delta,Delta,delta.net,https://delta.net,HR Tech,Azure,33,741,Customer,Customer,Growth,42000,2027-02-16,Luis Ortega,Marcus Hale,False,,2026-08-03,hubspot_sync
+001WL00109,eastgate,Eastgate Labs,eastgate.io,https://eastgate.io,Fintech,AWS,26,205,Customer,Customer,Growth,42000,2027-03-26,Ben Okonkwo,Riley Nguyen,False,,2026-11-01,salesforce_user
+001WL00110,fieldstone,Fieldstone Financial,fieldstone.net,https://fieldstone.net,Insurance Tech,,,1647,Customer,Customer,Team,18000,2027-05-26,Camila Ruiz,Marcus Hale,False,,2026-08-16,salesforce_user
+001WL00111,glen,Glen Financial,glen.com,https://glen.com,HR Tech,Azure,90,1846,Customer,Customer,Enterprise,88000,2027-05-12,Jonah Ellis,Riley Nguyen,False,,2026-11-28,hubspot_sync
+001WL00112,hillcrest,Hillcrest Systems,hillcrest.com,https://hillcrest.com,,AWS,,322,Customer,Customer,Enterprise,88000,2027-03-14,Jonah Ellis,Elena Voss,False,,2026-09-10,hubspot_sync
+001WL00113,isle,Isle Cloud,isle.net,https://isle.net,HR Tech,AWS,65,1610,Customer,Customer,Growth,42000,2027-05-24,Camila Ruiz,Elena Voss,False,,2026-12-07,hubspot_sync
+001WL00114,jetty,Jetty Systems,jetty.co,https://jetty.co,Payments,AWS,,281,Customer,Customer,Team,18000,2027-09-06,Ben Okonkwo,Elena Voss,False,,2026-08-31,hubspot_sync
+001WL00115,knoll,Knoll HQ,knoll.net,https://knoll.net,Healthcare SaaS,AWS,79,1402,Customer,Customer,Growth,42000,2027-01-10,Priya Shah,Marcus Hale,False,,2026-11-03,salesforce_user
+001WL00116,lakefront,Lakefront Cloud,lakefront.net,https://lakefront.net,SaaS,Azure,89,1105,Customer,Customer,Team,18000,2027-03-27,Camila Ruiz,Elena Voss,False,,2026-09-26,salesforce_user
+001WL00117,millstone,Millstone Health,millstone.net,https://millstone.net,Insurance Tech,GCP,50,1036,Customer,Customer,Growth,42000,2027-09-05,Camila Ruiz,Marcus Hale,False,,2026-12-01,salesforce_user
+001WL00118,narrows,Narrows HQ,narrows.com,https://narrows.com,,,69,790,Customer,Customer,Team,18000,2027-03-20,Luis Ortega,Elena Voss,False,,2026-11-25,hubspot_sync
+001WL00119,oakmont,Oakmont Systems,oakmont.net,https://oakmont.net,SaaS,GCP,47,437,Customer,Customer,Enterprise,105000,2027-02-11,Ben Okonkwo,Elena Voss,False,,2026-11-15,hubspot_sync
+001WL00120,pier,Pier,pier.net,https://pier.net,,AWS,72,940,Customer,Customer,Growth,42000,2027-07-27,Hannah Cho,Marcus Hale,False,,2026-12-16,salesforce_user
+001WL00121,riverside,Riverside Financial,riverside.dev,https://riverside.dev,,,76,468,Customer,Customer,Growth,42000,2027-01-23,Camila Ruiz,Marcus Hale,False,,2026-10-03,salesforce_user
+001WL00122,stonegate,Stonegate Financial,stonegate.dev,https://stonegate.dev,SaaS,Azure,36,1653,Customer,Customer,Team,18000,2027-01-11,Jonah Ellis,Riley Nguyen,False,,2026-12-13,hubspot_sync
+001WL00123,terrace,Terrace Cloud,terrace.net,https://terrace.net,SaaS,AWS,20,1145,Customer,Customer,Growth,42000,2027-07-24,Priya Shah,Marcus Hale,False,,2026-12-14,hubspot_sync
+001WL00124,upton,Upton Health,upton.dev,https://upton.dev,HR Tech,Azure,40,1050,Customer,Customer,Team,18000,2027-05-26,Ben Okonkwo,Riley Nguyen,False,,2026-08-20,salesforce_user
+001WL00125,vale,Vale Financial,vale.io,https://vale.io,Insurance Tech,AWS,,1240,Customer,Customer,Growth,42000,2027-03-12,Luis Ortega,Elena Voss,False,,2026-08-16,salesforce_user
+001WL00126,woodland,Woodland Health,woodland.com,https://woodland.com,Healthcare SaaS,Azure,40,1880,Customer,Customer,Growth,42000,2027-07-28,Priya Shah,Elena Voss,False,,2026-12-16,salesforce_user
+001WL00127,ashford,Ashford Cloud,ashford.co,https://ashford.co,Developer Tools,,74,1191,Customer,Customer,Growth,42000,2027-09-04,Camila Ruiz,Marcus Hale,False,,2026-09-12,hubspot_sync
+001WL00128,birch,Birch HQ,birch.net,https://birch.net,Developer Tools,GCP,30,1628,Customer,Customer,Team,18000,2027-07-09,Jonah Ellis,Elena Voss,False,,2026-12-12,hubspot_sync
+001WL00129,canyon,Canyon Systems,canyon.io,https://canyon.io,Developer Tools,GCP,66,1644,Customer,Customer,Team,18000,2027-07-26,Ben Okonkwo,Marcus Hale,False,,2026-08-30,salesforce_user
+001WL00130,dover,Dover Systems,dover.io,https://dover.io,Insurance Tech,Azure,48,1981,Customer,Customer,Enterprise,85000,2027-03-02,Priya Shah,Riley Nguyen,False,,2026-12-04,salesforce_user
+001WL00131,essex,Essex Financial,essex.com,https://essex.com,Payments,Azure,24,1039,Customer,Customer,Growth,42000,2027-08-18,Luis Ortega,Marcus Hale,False,,2026-12-09,hubspot_sync
+001WL00132,fairfax,Fairfax Health,fairfax.com,https://fairfax.com,,Azure,56,1530,Customer,Customer,Growth,42000,2027-05-12,Priya Shah,Elena Voss,False,,2026-08-15,hubspot_sync
+001WL00133,gibson,Gibson HQ,gibson.net,https://gibson.net,Insurance Tech,Azure,68,1986,Customer,Customer,Growth,42000,2027-06-08,Hannah Cho,Riley Nguyen,False,,2026-09-03,hubspot_sync
+001WL00134,hampton,Hampton,hampton.net,https://hampton.net,SaaS,Azure,42,665,Customer,Customer,Team,18000,2027-04-27,Luis Ortega,Riley Nguyen,False,,2026-11-25,salesforce_user
+001WL00135,ingram,Ingram Labs,ingram.dev,https://ingram.dev,,Azure,44,259,Customer,Customer,Enterprise,85000,2027-08-12,Priya Shah,Marcus Hale,False,,2026-12-22,hubspot_sync
+001WL00136,kingsley,Kingsley HQ,kingsley.com,https://kingsley.com,,GCP,24,700,Customer,Customer,Team,18000,2027-06-29,Hannah Cho,Elena Voss,False,,2026-10-18,salesforce_user
+001WL00137,langley,Langley Systems,langley.net,https://langley.net,HR Tech,AWS,84,1983,Customer,Customer,Enterprise,88000,2027-03-25,Ben Okonkwo,Marcus Hale,False,,2026-11-10,hubspot_sync
+001WL00138,monroe,Monroe Pay,monroe.dev,https://monroe.dev,Payments,GCP,87,720,Customer,Customer,Team,18000,2027-03-11,Ben Okonkwo,Marcus Hale,False,,2026-08-01,salesforce_user
+001WL00139,newbury,Newbury Cloud,newbury.com,https://newbury.com,,Azure,75,523,Customer,Customer,Growth,42000,2027-08-23,Priya Shah,Elena Voss,False,,2026-08-19,salesforce_user
+001WL00140,osprey,Osprey Financial,osprey.co,https://osprey.co,Payments,GCP,38,1135,Customer,Customer,Team,18000,2027-05-30,Camila Ruiz,Riley Nguyen,False,,2026-11-17,hubspot_sync
+001WL00141,prescott,Prescott Pay,prescott.dev,https://prescott.dev,Developer Tools,AWS,54,1371,Customer,Customer,Growth,42000,2027-09-01,Camila Ruiz,Marcus Hale,False,,2026-08-17,salesforce_user
+001WL00142,radcliffe,Radcliffe Cloud,radcliffe.co,https://radcliffe.co,SaaS,AWS,,1971,Customer,Customer,Growth,42000,2027-07-18,Luis Ortega,Elena Voss,False,,2026-08-18,hubspot_sync
+001WL00143,sutton,Sutton,sutton.net,https://sutton.net,HR Tech,Azure,51,648,Customer,Customer,Enterprise,105000,2027-05-23,Luis Ortega,Marcus Hale,False,,2026-08-09,hubspot_sync
+001WL00144,trenton,Trenton Pay,trenton.net,https://trenton.net,Healthcare SaaS,AWS,86,1523,Customer,Customer,Team,18000,2027-03-08,Priya Shah,Riley Nguyen,False,,2026-11-13,salesforce_user
+001WL00145,ulster,Ulster Cloud,ulster.dev,https://ulster.dev,SaaS,AWS,17,804,Customer,Customer,Team,18000,2027-07-02,Camila Ruiz,Riley Nguyen,False,,2026-09-04,hubspot_sync
+001WL00146,vernon,Vernon Systems,vernon.io,https://vernon.io,,GCP,73,1227,Customer,Customer,Growth,42000,2027-03-05,Camila Ruiz,Riley Nguyen,False,,2026-11-04,hubspot_sync
+001WL00147,waverly,Waverly Health,waverly.co,https://waverly.co,Developer Tools,,20,1159,Customer,Customer,Enterprise,105000,2027-05-28,Priya Shah,Riley Nguyen,False,,2026-11-23,hubspot_sync
+001WL00148,yorktown,Yorktown Health,yorktown.io,https://yorktown.io,Developer Tools,GCP,17,1819,Customer,Customer,Growth,42000,2027-07-19,Ben Okonkwo,Riley Nguyen,False,,2026-11-05,salesforce_user
+001WL00149,alder,Alder,alder.co,https://alder.co,Payments,Azure,39,1397,Customer,Customer,Enterprise,85000,2027-08-17,Ben Okonkwo,Elena Voss,False,,2026-12-17,salesforce_user
+001WL00150,bramble,Bramble HQ,bramble.com,https://bramble.com,HR Tech,AWS,85,1349,Customer,Customer,Growth,42000,2027-04-26,Camila Ruiz,Elena Voss,False,,2026-10-29,salesforce_user
+001WL00151,cedar,Cedar Pay,cedar.com,https://cedar.com,HR Tech,GCP,20,486,Customer,Customer,Enterprise,105000,2027-05-31,Priya Shah,Riley Nguyen,False,,2026-09-15,hubspot_sync
+001WL00152,dunbar,Dunbar,dunbar.co,https://dunbar.co,Insurance Tech,Azure,23,995,Customer,Customer,Enterprise,85000,2027-02-15,Ben Okonkwo,Marcus Hale,False,,2026-12-14,salesforce_user
+001WL00153,ellison,Ellison HQ,ellison.net,https://ellison.net,Insurance Tech,Azure,18,1907,Customer,Customer,Enterprise,120000,2027-03-17,Ben Okonkwo,Elena Voss,False,,2026-09-27,salesforce_user
+001WL00154,fulton,Fulton Systems,fulton.co,https://fulton.co,SaaS,GCP,62,683,Customer,Customer,Growth,42000,2027-07-05,Camila Ruiz,Marcus Hale,False,,2026-08-06,hubspot_sync
+001WL00155,garrison,Garrison Labs,garrison.co,https://garrison.co,Payments,,41,588,Customer,Customer,Growth,42000,2027-06-29,Priya Shah,Marcus Hale,False,,2026-11-27,hubspot_sync
+001WL00156,hadley,Hadley Financial,hadley.com,https://hadley.com,HR Tech,Azure,82,243,Customer,Customer,Team,18000,2027-04-15,Priya Shah,Riley Nguyen,False,,2026-12-15,hubspot_sync
+001WL00157,iverson,Iverson HQ,iverson.io,https://iverson.io,Fintech,Azure,32,1400,Customer,Customer,Team,18000,2027-04-12,Jonah Ellis,Marcus Hale,False,,2026-09-28,salesforce_user
+001WL00158,jasper,Jasper Pay,jasper.co,https://jasper.co,,AWS,41,1958,Customer,Customer,Team,18000,2027-03-13,Jonah Ellis,Riley Nguyen,False,,2026-11-26,hubspot_sync
+001WL00159,kendall,Kendall Health,kendall.net,https://kendall.net,Healthcare SaaS,Azure,9,469,Customer,Customer,Team,18000,2027-03-27,Priya Shah,Marcus Hale,False,,2026-09-09,hubspot_sync
+001WL00160,lockhart,Lockhart HQ,lockhart.io,https://lockhart.io,Payments,,39,307,Customer,Customer,Growth,42000,2027-06-11,Jonah Ellis,Marcus Hale,False,,2026-09-18,salesforce_user
+001WL00161,merritt,Merritt Systems,merritt.net,https://merritt.net,SaaS,GCP,52,1251,Customer,Customer,Growth,42000,2027-01-29,Hannah Cho,Elena Voss,False,,2026-08-09,hubspot_sync
+001WL00162,nolan,Nolan Labs,nolan.dev,https://nolan.dev,,Azure,72,817,Customer,Customer,Enterprise,88000,2027-01-19,Ben Okonkwo,Riley Nguyen,False,,2026-08-05,salesforce_user
+001WL00163,osborne,Osborne,osborne.com,https://osborne.com,Insurance Tech,AWS,68,1658,Customer,Customer,Enterprise,105000,2027-08-03,Ben Okonkwo,Riley Nguyen,False,,2026-09-22,salesforce_user
+001WL00164,pemberly,Pemberly Labs,pemberly.com,https://pemberly.com,Healthcare SaaS,AWS,41,1478,Customer,Customer,Enterprise,120000,2027-03-13,Luis Ortega,Marcus Hale,False,,2026-08-26,salesforce_user
+001WL00165,quincy,Quincy HQ,quincy.dev,https://quincy.dev,Payments,Azure,83,1081,Customer,Customer,Growth,42000,2027-05-27,Priya Shah,Elena Voss,False,,2026-11-23,salesforce_user
+001WL00166,rowan,Rowan Labs,rowan.net,https://rowan.net,HR Tech,GCP,35,1047,Customer,Customer,Team,18000,2027-04-17,Camila Ruiz,Elena Voss,False,,2026-10-02,salesforce_user
+001WL00167,sheffield,Sheffield Financial,sheffield.dev,https://sheffield.dev,Insurance Tech,GCP,46,1562,Customer,Customer,Growth,42000,2027-02-14,Camila Ruiz,Elena Voss,False,,2026-11-11,hubspot_sync
+001WL00168,talbot,Talbot HQ,talbot.io,https://talbot.io,,AWS,,390,Customer,Customer,Growth,42000,2027-08-27,Ben Okonkwo,Marcus Hale,False,,2026-09-29,salesforce_user
+001WL00169,underwood,Underwood Labs,underwood.co,https://underwood.co,Developer Tools,AWS,81,1350,Customer,Customer,Growth,42000,2027-03-04,Hannah Cho,Riley Nguyen,False,,2026-08-15,salesforce_user
+001WL00170,vaughn,Vaughn HQ,vaughn.com,https://vaughn.com,Insurance Tech,GCP,12,789,Customer,Customer,Team,18000,2027-06-27,Hannah Cho,Riley Nguyen,False,,2026-12-07,hubspot_sync
+001WL00171,whitaker,Whitaker Cloud,whitaker.co,https://whitaker.co,SaaS,AWS,90,1187,Customer,Customer,Growth,42000,2027-09-13,Jonah Ellis,Marcus Hale,False,,2026-09-29,hubspot_sync
+001WL00172,yorke,Yorke Labs,yorke.co,https://yorke.co,Developer Tools,GCP,79,663,Customer,Customer,Team,18000,2027-07-04,Ben Okonkwo,Marcus Hale,False,,2026-10-22,salesforce_user
+001WL00173,adler,Adler,adler.net,https://adler.net,HR Tech,AWS,40,1639,Customer,Customer,Growth,42000,2027-05-13,Camila Ruiz,Marcus Hale,False,,2026-10-17,salesforce_user
+001WL00174,barrett,Barrett HQ,barrett.co,https://barrett.co,,Azure,,1020,Customer,Customer,Growth,42000,2027-03-30,Priya Shah,Marcus Hale,False,,2026-12-12,salesforce_user
+001WL00175,callahan,Callahan Health,callahan.com,https://callahan.com,SaaS,GCP,64,898,Customer,Customer,Enterprise,120000,2027-04-17,Jonah Ellis,Elena Voss,False,,2026-11-14,hubspot_sync
+001WL00176,donovan,Donovan HQ,donovan.co,https://donovan.co,,,16,307,Customer,Customer,Growth,42000,2027-06-12,Jonah Ellis,Riley Nguyen,False,,2026-10-10,salesforce_user
+001WL00177,farrell,Farrell,farrell.com,https://farrell.com,Healthcare SaaS,GCP,68,1443,Customer,Customer,Growth,42000,2027-08-11,Ben Okonkwo,Riley Nguyen,False,,2026-12-21,salesforce_user
+001WL00178,gallagher,Gallagher Systems,gallagher.co,https://gallagher.co,Fintech,GCP,20,780,Customer,Customer,Growth,42000,2027-02-24,Luis Ortega,Elena Voss,False,,2026-11-18,hubspot_sync
+001WL00179,hollis,Hollis Financial,hollis.net,https://hollis.net,HR Tech,AWS,56,1427,Customer,Customer,Team,18000,2027-06-03,Priya Shah,Marcus Hale,False,,2026-08-13,hubspot_sync
+001WL00180,ibarra,Ibarra,ibarra.io,https://ibarra.io,Healthcare SaaS,GCP,43,871,Customer,Customer,Growth,42000,2027-04-15,Priya Shah,Marcus Hale,False,,2026-11-06,hubspot_sync
+001WL00181,jensen,Jensen,jensen.dev,https://jensen.dev,HR Tech,GCP,,464,Prospect,Qualified,,,,Ben Okonkwo,,False,,2026-11-15,hubspot_sync
+001WL00182,kowalski,Kowalski Pay,kowalski.net,https://kowalski.net,Payments,Azure,51,347,Prospect,Prospect,,,,Ben Okonkwo,,False,,2026-10-16,hubspot_sync
+001WL00183,lennox,Lennox,lennox.dev,https://lennox.dev,SaaS,GCP,15,1965,Prospect,Prospect,,,,Camila Ruiz,,False,,2026-12-16,hubspot_sync
+001WL00184,maddox,Maddox Systems,maddox.net,https://maddox.net,Insurance Tech,Azure,87,1055,Prospect,Prospect,,,,Camila Ruiz,,False,,2026-09-27,hubspot_sync
+001WL00185,navarro,Navarro Labs,navarro.dev,https://navarro.dev,SaaS,GCP,27,1841,Prospect,Qualified,,,,Hannah Cho,,False,,2026-09-06,hubspot_sync
+001WL00186,ortega,Ortega Financial,ortega.co,https://ortega.co,SaaS,GCP,19,698,Prospect,Prospect,,,,Ben Okonkwo,,False,,2026-12-22,hubspot_sync
+001WL00187,paredes,Paredes Systems,paredes.net,https://paredes.net,SaaS,GCP,45,1727,Prospect,Working,,,,Camila Ruiz,,False,,2026-12-21,salesforce_user
+001WL00188,quintero,Quintero Pay,quintero.co,https://quintero.co,Developer Tools,AWS,15,1245,Prospect,Working,,,,Luis Ortega,,False,,2026-10-02,hubspot_sync
+001WL00189,ramos,Ramos Labs,ramos.net,https://ramos.net,Payments,AWS,50,919,Prospect,Prospect,,,,Luis Ortega,,False,,2026-10-24,salesforce_user
+001WL00190,salazar,Salazar Health,salazar.io,https://salazar.io,SaaS,AWS,,604,Prospect,Working,,,,Jonah Ellis,,False,,2026-11-03,salesforce_user
+001WL00191,torres,Torres Health,torres.com,https://torres.com,Fintech,Azure,,1150,Prospect,Qualified,,,,Hannah Cho,,False,,2026-09-18,salesforce_user
+001WL00192,ueda,Ueda Financial,ueda.net,https://ueda.net,HR Tech,Azure,,861,Prospect,Working,,,,Luis Ortega,,False,,2026-11-05,salesforce_user
+001WL00193,valdez,Valdez HQ,valdez.io,https://valdez.io,Insurance Tech,AWS,66,1105,Prospect,Prospect,,,,Luis Ortega,,False,,2026-09-18,salesforce_user
+001WL00194,walsh,Walsh Cloud,walsh.co,https://walsh.co,Payments,AWS,51,1239,Prospect,Working,,,,Priya Shah,,False,,2026-09-23,hubspot_sync
+001WL00195,xu,Xu Cloud,xu.dev,https://xu.dev,Insurance Tech,AWS,13,955,Prospect,Working,,,,Camila Ruiz,,False,,2026-08-04,salesforce_user
+001WL00196,youngblood,Youngblood Labs,youngblood.com,https://youngblood.com,Payments,Azure,70,987,Prospect,Prospect,,,,Ben Okonkwo,,False,,2026-08-31,hubspot_sync
+001WL00197,zimmerman,Zimmerman,zimmerman.dev,https://zimmerman.dev,Developer Tools,Azure,89,585,Prospect,Prospect,,,,Camila Ruiz,,False,,2026-09-22,hubspot_sync
+001WL00198,arcadia,Arcadia Financial,arcadia.net,https://arcadia.net,Fintech,AWS,,411,Prospect,Prospect,,,,Camila Ruiz,,False,,2026-12-20,hubspot_sync
+001WL00199,bellwether,Bellwether Labs,bellwether.net,https://bellwether.net,HR Tech,,11,707,Prospect,Working,,,,Luis Ortega,,False,,2026-11-06,hubspot_sync
+001WL00200,crosswind,Crosswind Financial,crosswind.dev,https://crosswind.dev,Payments,Azure,84,525,Prospect,Qualified,,,,Camila Ruiz,,False,,2026-10-31,hubspot_sync
+001WL00201,dawnstar,Dawnstar HQ,dawnstar.co,https://dawnstar.co,Insurance Tech,GCP,49,1590,Prospect,Working,,,,Hannah Cho,,False,,2026-11-01,hubspot_sync
+001WL00202,eastwind,Eastwind,eastwind.co,https://eastwind.co,SaaS,GCP,18,1342,Prospect,Working,,,,Luis Ortega,,False,,2026-08-26,hubspot_sync
+001WL00203,foxfire,Foxfire Systems,foxfire.co,https://foxfire.co,Healthcare SaaS,Azure,90,1434,Prospect,Working,,,,Jonah Ellis,,False,,2026-09-22,hubspot_sync
+001WL00204,greyhaven,Greyhaven HQ,greyhaven.com,https://greyhaven.com,Payments,Azure,24,916,Prospect,Working,,,,Camila Ruiz,,False,,2026-11-14,salesforce_user
+001WL00205,hartwell,Hartwell Systems,hartwell.io,https://hartwell.io,Payments,Azure,16,834,Prospect,Qualified,,,,Hannah Cho,,False,,2026-09-26,salesforce_user
+001WL00206,ironclad,Ironclad Systems,ironclad.co,https://ironclad.co,Developer Tools,AWS,73,391,Prospect,Prospect,,,,Luis Ortega,,False,,2026-10-06,hubspot_sync
+001WL00207,jadeite,Jadeite Systems,jadeite.net,https://jadeite.net,Healthcare SaaS,AWS,,832,Prospect,Working,,,,Jonah Ellis,,False,,2026-09-09,salesforce_user
+001WL00208,kindling,Kindling Pay,kindling.co,https://kindling.co,Developer Tools,,,663,Prospect,Working,,,,Jonah Ellis,,False,,2026-09-28,hubspot_sync
+001WL00209,lowell,Lowell Health,lowell.com,https://lowell.com,Healthcare SaaS,,70,1778,Prospect,Qualified,,,,Hannah Cho,,False,,2026-10-02,hubspot_sync
+001WL00210,moonridge,Moonridge,moonridge.co,https://moonridge.co,Developer Tools,Azure,22,1423,Prospect,Qualified,,,,Ben Okonkwo,,False,,2026-10-26,hubspot_sync
+001WL00211,northstarx,Northstarx Health,northstarx.io,https://northstarx.io,,Azure,85,1856,Prospect,Working,,,,Jonah Ellis,,False,,2026-12-04,hubspot_sync
+001WL00212,oakenshield,Oakenshield Financial,oakenshield.com,https://oakenshield.com,,GCP,,1109,Prospect,Prospect,,,,Hannah Cho,,False,,2026-10-30,salesforce_user
+001WL00213,peregrine,Peregrine Cloud,peregrine.dev,https://peregrine.dev,Fintech,Azure,36,833,Prospect,Prospect,,,,Ben Okonkwo,,False,,2026-12-18,hubspot_sync
+001WL00214,quietwater,Quietwater Pay,quietwater.co,https://quietwater.co,HR Tech,Azure,,1145,Prospect,Prospect,,,,Camila Ruiz,,False,,2026-12-17,salesforce_user
+001WL00215,rookery,Rookery Systems,rookery.net,https://rookery.net,Payments,GCP,26,1872,Prospect,Qualified,,,,Jonah Ellis,,False,,2026-08-09,salesforce_user
+001WL00216,starling,Starling Health,starling.co,https://starling.co,SaaS,Azure,67,1990,Prospect,Qualified,,,,Camila Ruiz,,False,,2026-08-13,salesforce_user
+001WL00217,twinleaf,Twinleaf Labs,twinleaf.net,https://twinleaf.net,Developer Tools,,42,371,Prospect,Working,,,,Jonah Ellis,,False,,2026-09-05,salesforce_user
+001WL00218,umbrella,Umbrella Cloud,umbrella.dev,https://umbrella.dev,Payments,AWS,61,387,Prospect,Prospect,,,,Jonah Ellis,,False,,2026-09-08,salesforce_user
+001WL00219,vanguard,Vanguard Financial,vanguard.co,https://vanguard.co,SaaS,GCP,12,1011,Prospect,Prospect,,,,Hannah Cho,,False,,2026-12-08,hubspot_sync
+001WL00220,windermere,Windermere HQ,windermere.io,https://windermere.io,Insurance Tech,AWS,53,659,Prospect,Working,,,,Priya Shah,,False,,2026-08-16,hubspot_sync
+001WL00221,yellowstone,Yellowstone HQ,yellowstone.com,https://yellowstone.com,Developer Tools,Azure,89,886,Prospect,Qualified,,,,Jonah Ellis,,False,,2026-12-03,salesforce_user
+001WL00222,zenith,Zenith Health,zenith.com,https://zenith.com,,GCP,23,1754,Prospect,Prospect,,,,Luis Ortega,,False,,2026-12-15,hubspot_sync
+001WL00223,afterglow,Afterglow Financial,afterglow.dev,https://afterglow.dev,Payments,AWS,16,238,Prospect,Prospect,,,,Camila Ruiz,,False,,2026-08-05,hubspot_sync
+001WL00224,bricklane,Bricklane Pay,bricklane.io,https://bricklane.io,Payments,,83,1280,Prospect,Qualified,,,,Ben Okonkwo,,False,,2026-10-13,salesforce_user
+001WL00225,cloudmere,Cloudmere Labs,cloudmere.co,https://cloudmere.co,Fintech,GCP,,297,Prospect,Qualified,,,,Jonah Ellis,,False,,2026-11-19,salesforce_user
+001WL00226,deepwell,Deepwell Systems,deepwell.net,https://deepwell.net,Insurance Tech,AWS,20,1913,Prospect,Prospect,,,,Ben Okonkwo,,False,,2026-08-25,salesforce_user
+001WL00227,eastbrook,Eastbrook,eastbrook.net,https://eastbrook.net,Payments,,24,796,Prospect,Prospect,,,,Ben Okonkwo,,False,,2026-09-19,hubspot_sync
+001WL00228,foxhollow,Foxhollow,foxhollow.net,https://foxhollow.net,Healthcare SaaS,AWS,79,1053,Prospect,Working,,,,Jonah Ellis,,False,,2026-10-08,hubspot_sync
+001WL00229,glasswing,Glasswing Labs,glasswing.net,https://glasswing.net,Healthcare SaaS,AWS,73,1314,Prospect,Prospect,,,,Hannah Cho,,False,,2026-11-04,hubspot_sync
+001WL00230,honeywellx,Honeywellx,honeywellx.dev,https://honeywellx.dev,Developer Tools,,11,1501,Prospect,Working,,,,Ben Okonkwo,,False,,2026-10-02,salesforce_user
+001WL00231,inkblot,Inkblot HQ,inkblot.co,https://inkblot.co,HR Tech,AWS,,1814,Prospect,Working,,,,Priya Shah,,False,,2026-08-21,salesforce_user
+001WL00232,jollyroger,Jollyroger HQ,jollyroger.io,https://jollyroger.io,,Azure,86,412,Prospect,Prospect,,,,Hannah Cho,,False,,2026-11-12,hubspot_sync
+001WL00233,kingfisher,Kingfisher HQ,kingfisher.io,https://kingfisher.io,SaaS,GCP,75,893,Prospect,Working,,,,Luis Ortega,,False,,2026-12-20,hubspot_sync
+001WL00234,longbow,Longbow Health,longbow.dev,https://longbow.dev,HR Tech,GCP,86,573,Prospect,Prospect,,,,Jonah Ellis,,False,,2026-08-03,salesforce_user
+001WL00235,mistvale,Mistvale Labs,mistvale.dev,https://mistvale.dev,SaaS,GCP,31,289,Prospect,Prospect,,,,Jonah Ellis,,False,,2026-12-06,hubspot_sync
+001WL00236,nightwatch,Nightwatch,nightwatch.co,https://nightwatch.co,Healthcare SaaS,Azure,56,1869,Prospect,Qualified,,,,Hannah Cho,,False,,2026-10-24,salesforce_user
+001WL00237,openlane,Openlane Financial,openlane.co,https://openlane.co,SaaS,Azure,30,785,Prospect,Qualified,,,,Camila Ruiz,,False,,2026-08-11,salesforce_user
+001WL00238,paperkite,Paperkite,paperkite.co,https://paperkite.co,Healthcare SaaS,,,1094,Prospect,Prospect,,,,Ben Okonkwo,,False,,2026-11-30,hubspot_sync
+001WL00239,quickbeam,Quickbeam Financial,quickbeam.dev,https://quickbeam.dev,Healthcare SaaS,AWS,69,1617,Prospect,Prospect,,,,Ben Okonkwo,,False,,2026-08-20,hubspot_sync
+001WL00240,rainier,Rainier HQ,rainier.net,https://rainier.net,,AWS,,361,Prospect,Qualified,,,,Ben Okonkwo,,False,,2026-08-09,salesforce_user
+001WL00241,snowline,Snowline Health,snowline.net,https://snowline.net,Healthcare SaaS,GCP,19,363,Prospect,Working,,,,Camila Ruiz,,False,,2026-08-05,salesforce_user
+001WL00242,thunderbay,Thunderbay Cloud,thunderbay.co,https://thunderbay.co,Insurance Tech,Azure,60,541,Prospect,Qualified,,,,Luis Ortega,,False,,2026-09-06,hubspot_sync
+001WL00243,ultraviolet,Ultraviolet Financial,ultraviolet.co,https://ultraviolet.co,Insurance Tech,AWS,51,1459,Prospect,Prospect,,,,Ben Okonkwo,,False,,2026-10-16,salesforce_user
+001WL00244,voltara,Voltara Cloud,voltara.com,https://voltara.com,,Azure,87,1031,Prospect,Qualified,,,,Camila Ruiz,,False,,2026-10-01,hubspot_sync
+001WL00245,whitecliff,Whitecliff Health,whitecliff.com,https://whitecliff.com,,Azure,62,271,Prospect,Qualified,,,,Jonah Ellis,,False,,2026-12-17,hubspot_sync
+001WL00246,yonder,Yonder Labs,yonder.io,https://yonder.io,Developer Tools,Azure,52,941,Prospect,Working,,,,Ben Okonkwo,,False,,2026-09-05,salesforce_user
+001WL00247,zincworks,Zincworks,zincworks.net,https://zincworks.net,Fintech,Azure,63,959,Prospect,Qualified,,,,Camila Ruiz,,False,,2026-10-28,salesforce_user
+001WL00248,aeroledger,Aeroledger Financial,aeroledger.com,https://aeroledger.com,Payments,AWS,73,951,Prospect,Prospect,,,,Ben Okonkwo,,False,,2026-11-20,salesforce_user
+001WL00249,bankwell,Bankwell HQ,bankwell.co,https://bankwell.co,,AWS,9,1706,Prospect,Prospect,,,,Jonah Ellis,,False,,2026-10-27,hubspot_sync
+001WL00250,cardinalpay,Cardinalpay Financial,cardinalpay.net,https://cardinalpay.net,Insurance Tech,Azure,21,736,Prospect,Working,,,,Camila Ruiz,,False,,2026-08-08,hubspot_sync
+001WL00251,dollarhive,Dollarhive Financial,dollarhive.io,https://dollarhive.io,Payments,GCP,68,609,Prospect,Working,,,,Priya Shah,,False,,2026-12-04,salesforce_user
+001WL00252,equitylane,Equitylane Health,equitylane.com,https://equitylane.com,,AWS,62,379,Prospect,Working,,,,Luis Ortega,,False,,2026-12-20,hubspot_sync
+001WL00253,fundora,Fundora HQ,fundora.co,https://fundora.co,HR Tech,AWS,76,1310,Prospect,Working,,,,Camila Ruiz,,False,,2026-09-17,hubspot_sync
+001WL00254,gridmint,Gridmint Cloud,gridmint.io,https://gridmint.io,HR Tech,Azure,87,556,Prospect,Prospect,,,,Camila Ruiz,,False,,2026-10-15,salesforce_user
+001WL00255,helixpay,Helixpay Pay,helixpay.com,https://helixpay.com,Fintech,AWS,36,1818,Prospect,Qualified,,,,Ben Okonkwo,,False,,2026-08-19,salesforce_user
+001WL00256,invoicely,Invoicely,invoicely.co,https://invoicely.co,Payments,Azure,53,1157,Prospect,Working,,,,Hannah Cho,,False,,2026-09-09,hubspot_sync
+001WL00257,jetledger,Jetledger Health,jetledger.net,https://jetledger.net,SaaS,AWS,45,1015,Prospect,Qualified,,,,Luis Ortega,,False,,2026-09-09,hubspot_sync
+001WL00258,kitebank,Kitebank Financial,kitebank.net,https://kitebank.net,Insurance Tech,GCP,79,351,Prospect,Working,,,,Jonah Ellis,,False,,2026-11-01,salesforce_user
+001WL00259,lendora,Lendora HQ,lendora.com,https://lendora.com,,GCP,72,905,Prospect,Prospect,,,,Jonah Ellis,,False,,2026-08-02,hubspot_sync
+001WL00260,mintpath,Mintpath Health,mintpath.io,https://mintpath.io,Insurance Tech,Azure,13,1902,Prospect,Working,,,,Priya Shah,,False,,2026-11-01,hubspot_sync
+001WL00261,novapay,Novapay Health,novapay.co,https://novapay.co,Fintech,AWS,47,1652,Prospect,Prospect,,,,Jonah Ellis,,False,,2026-09-03,salesforce_user
+001WL00262,openledger,Openledger HQ,openledger.net,https://openledger.net,Healthcare SaaS,AWS,38,602,Prospect,Prospect,,,,Luis Ortega,,False,,2026-11-19,hubspot_sync
+001WL00263,paynest,Paynest Cloud,paynest.io,https://paynest.io,HR Tech,GCP,,1292,Prospect,Qualified,,,,Priya Shah,,False,,2026-12-21,hubspot_sync
+001WL00264,quickclear,Quickclear Health,quickclear.net,https://quickclear.net,Payments,,27,1549,Prospect,Prospect,,,,Hannah Cho,,False,,2026-08-07,salesforce_user
+001WL00265,riskora,Riskora HQ,riskora.net,https://riskora.net,SaaS,AWS,,293,Prospect,Working,,,,Luis Ortega,,False,,2026-12-20,salesforce_user
+001WL00266,spendwise,Spendwise Cloud,spendwise.io,https://spendwise.io,Developer Tools,Azure,59,1465,Prospect,Qualified,,,,Luis Ortega,,False,,2026-10-23,hubspot_sync
+001WL00267,trustlyx,Trustlyx,trustlyx.dev,https://trustlyx.dev,HR Tech,Azure,43,1514,Prospect,Prospect,,,,Camila Ruiz,,False,,2026-10-14,hubspot_sync
+001WL00268,upliftpay,Upliftpay Financial,upliftpay.io,https://upliftpay.io,Developer Tools,,,809,Prospect,Working,,,,Ben Okonkwo,,False,,2026-08-22,salesforce_user
+001WL00269,vaultly,Vaultly Labs,vaultly.com,https://vaultly.com,Fintech,GCP,59,1191,Prospect,Qualified,,,,Ben Okonkwo,,False,,2026-12-12,salesforce_user
+001WL00270,wiremint,Wiremint Pay,wiremint.co,https://wiremint.co,Payments,AWS,46,1964,Prospect,Qualified,,,,Luis Ortega,,False,,2026-11-06,salesforce_user
+001WL00271,yieldly,Yieldly HQ,yieldly.co,https://yieldly.co,Insurance Tech,AWS,53,1254,Prospect,Prospect,,,,Hannah Cho,,False,,2026-10-08,hubspot_sync
+001WL00272,apploy,Apploy Labs,apploy.co,https://apploy.co,Fintech,,21,747,Prospect,Working,,,,Ben Okonkwo,,False,,2026-12-05,salesforce_user
+001WL00273,buildora,Buildora Pay,buildora.io,https://buildora.io,SaaS,AWS,43,986,Prospect,Prospect,,,,Hannah Cho,,False,,2026-09-12,hubspot_sync
+001WL00274,cloudnest,Cloudnest Systems,cloudnest.io,https://cloudnest.io,Developer Tools,AWS,47,1383,Prospect,Working,,,,Luis Ortega,,False,,2026-11-16,hubspot_sync
+001WL00275,deployly,Deployly HQ,deployly.io,https://deployly.io,Developer Tools,AWS,69,1254,Prospect,Working,,,,Ben Okonkwo,,False,,2026-08-20,hubspot_sync
+001WL00276,edgekit,Edgekit Financial,edgekit.co,https://edgekit.co,Insurance Tech,AWS,17,1005,Prospect,Working,,,,Hannah Cho,,False,,2026-10-03,hubspot_sync

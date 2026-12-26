@@ -1,0 +1,48 @@
+Wardline partner weekly findings,week of 12/21/26,,CONFIDENTIAL
+
+Company Name,Domain??,Risk,Severity (H/M/L),Found On,Cloud,Notes,,asset
+Acme Labs,,Public S3 bucket with snapshot exports,H,12/21/26,,still open from last week,,vm-prod-1
+
+Northstar Payments,northstarpay.com,Security group open to 0.0.0.0/0 on 22,High,Dec 21,azure,new this week,,bucket-logs
+Helio Cloud,heliocloud.com,Unencrypted disk on prod VM,,Dec 21,AWS,,,
+Brightledger,brightledger.com,Public S3 bucket with snapshot exports,,Dec 21,azure,new this week,,vm-prod-1
+Riverbank,riverbank.com,Security group open to 0.0.0.0/0 on 22,H,21/12/2026,Azure,,,bucket-logs
+Cobalt HQ,cobalt-hq.io,Kubernetes dashboard exposed,medium,12/21/26,azure,new this week,,vm-prod-1
+Pinecrest Health,pinecresthealth.com,Unencrypted disk on prod VM,,Dec 21,,emailed to secops,,bucket-logs
+Oakline,,Security group open to 0.0.0.0/0 on 22,High,12/21/26,AWS,,,vm-prod-1
+Nimbus HR,nimbushr.com,Unencrypted disk on prod VM,M,yesterday,,emailed to secops,,bucket-logs
+Ledgerly,ledgerly.com,Public S3 bucket with snapshot exports,L,2026-12-21,AWS,emailed to secops,,
+
+Stackwell Cloud,stackwellcloud.com,Public S3 bucket with snapshot exports,,yesterday,azure,emailed to secops,,
+HarborPay,harborpay.com,Public S3 bucket with snapshot exports,High,Dec 21,aws,still open from last week,,
+Quillstack,quillstack.com,Security group open to 0.0.0.0/0 on 22,High,Dec 21,aws,emailed to secops,,bucket-logs
+Mintclear,mintclear.com,Stale admin key older than 180 days,H,2026-12-21,Azure,still open from last week,,bucket-logs
+VividOps,,Kubernetes dashboard exposed,High,Dec 21,Azure,emailed to secops,,
+True Wire Security,truewiresec.com,IMDSv1 still enabled,High,yesterday,,new this week,,i-0abc
+Aperture Pay,aperture.net,IMDSv1 still enabled,M,yesterday,,emailed to secops,,i-0abc
+Bluepeak Labs,bluepeak.dev,IMDSv1 still enabled,medium,2026-12-21,AWS,new this week,,
+Cinder Labs,cinder.com,Public S3 bucket with snapshot exports,High,yesterday,,emailed to secops,,
+
+Driftwood Financial,driftwood.io,Stale admin key older than 180 days,H,yesterday,,,,vm-prod-1
+Elmstreet Labs,elmstreet.com,Stale admin key older than 180 days,H,2026-12-21,aws,still open from last week,,i-0abc
+Fairwind Financial,,Public S3 bucket with snapshot exports,,2026-12-21,Azure,new this week,,i-0abc
+Goldleaf Cloud,goldleaf.dev,Public S3 bucket with snapshot exports,L,2026-12-21,AWS,new this week,,vm-prod-1
+Highline Financial,highline.io,Public S3 bucket with snapshot exports,,21/12/2026,AWS,still open from last week,,vm-prod-1
+Ironwood,ironwood.co,IMDSv1 still enabled,H,21/12/2026,aws,still open from last week,,i-0abc
+Juniper Health,juniper.com,Unencrypted disk on prod VM,,2026-12-21,AWS,emailed to secops,,vm-prod-1
+Keel Pay,keel.dev,Security group open to 0.0.0.0/0 on 22,H,yesterday,aws,emailed to secops,,vm-prod-1
+Lumen Systems,lumen.net,Kubernetes dashboard exposed,medium,2026-12-21,azure,,,vm-prod-1
+
+Maple Systems,,Kubernetes dashboard exposed,medium,yesterday,AWS,new this week,,i-0abc
+Northwind Labs,northwind.com,Unencrypted disk on prod VM,High,2026-12-21,azure,,,
+Orchard Pay,orchard.co,Kubernetes dashboard exposed,H,21/12/2026,AWS,emailed to secops,,
+Pinnacle,pinnacle.net,IMDSv1 still enabled,LOW,yesterday,azure,,,bucket-logs
+Quartz Health,quartz.co,Security group open to 0.0.0.0/0 on 22,LOW,yesterday,Azure,emailed to secops,,
+Redwood Cloud,redwood.net,Kubernetes dashboard exposed,,Dec 21,aws,still open from last week,,vm-prod-1
+Summit,summit.com,Kubernetes dashboard exposed,L,12/21/26,aws,still open from last week,,bucket-logs
+Tidepool Systems,,Public S3 bucket with snapshot exports,High,12/21/26,,,,bucket-logs
+Umbra HQ,umbra.net,Unencrypted disk on prod VM,L,Dec 21,,emailed to secops,,bucket-logs
+
+Valley,valley.co,Unencrypted disk on prod VM,M,2026-12-21,,new this week,,vm-prod-1
+Westbridge Systems,westbridge.net,Unencrypted disk on prod VM,M,12/21/26,aws,still open from last week,,bucket-logs
+Yellowfin Health,yellowfin.co,Unencrypted disk on prod VM,H,12/21/26,azure,new this week,,i-0abc

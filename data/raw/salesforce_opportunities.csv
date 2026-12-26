@@ -1,0 +1,101 @@
+opportunity_id,company_key,account_name,domain,stage,amount,demo_date,close_date,owner_ae,lead_source,created_date
+006WL00001,riverbank,Riverbank,riverbank.com,Demo Held,42000,2026-11-08,2026-12-08,Jonah Ellis,Event,2026-10-21
+006WL00002,oakline,Oakline,oakline.com,Demo Held,18000,2026-11-18,2027-01-13,Priya Shah,Outbound,2026-11-07
+006WL00003,stackwell,Stackwell,stackwell.dev,Demo Held,42000,2026-11-25,2027-01-18,Jonah Ellis,Outbound,2026-11-08
+006WL00004,mintclear,Mintclear,mintclear.com,Demo Scheduled,42000,2026-11-18,2026-12-14,Camila Ruiz,Inbound,2026-11-06
+006WL00005,jensen,Jensen,jensen.dev,Demo Scheduled,42000,2026-11-28,2027-01-03,Ben Okonkwo,Partner,2026-11-23
+006WL00006,kowalski,Kowalski Pay,kowalski.net,Demo Scheduled,18000,2026-11-15,2026-12-18,Ben Okonkwo,Partner,2026-10-30
+006WL00007,lennox,Lennox,lennox.dev,Demo Held,18000,2026-11-06,2027-01-15,Camila Ruiz,Inbound,2026-10-28
+006WL00008,maddox,Maddox Systems,maddox.net,Demo Scheduled,85000,2026-11-26,2027-01-07,Camila Ruiz,Partner,2026-11-18
+006WL00009,navarro,Navarro Labs,navarro.dev,Demo Held,42000,2026-11-11,2026-12-19,Hannah Cho,Partner,2026-11-05
+006WL00010,ortega,Ortega Financial,ortega.co,Demo Completed,18000,2026-11-05,2026-12-12,Ben Okonkwo,Inbound,2026-10-29
+006WL00011,paredes,Paredes Systems,paredes.net,Demo Scheduled,85000,2026-11-08,2026-12-18,Camila Ruiz,Inbound,2026-10-24
+006WL00012,quintero,Quintero Pay,quintero.co,Demo Scheduled,85000,2026-11-16,2027-01-15,Luis Ortega,Partner,2026-10-31
+006WL00013,ramos,Ramos Labs,ramos.net,Demo Completed,18000,2026-11-13,2027-01-12,Luis Ortega,Outbound,2026-10-29
+006WL00014,salazar,Salazar Health,salazar.io,Demo Held,42000,2026-11-17,2027-01-20,Jonah Ellis,Partner,2026-10-31
+006WL00015,torres,Torres Health,torres.com,Demo Completed,85000,2026-11-16,2026-12-06,Hannah Cho,Outbound,2026-10-30
+006WL00016,ueda,Ueda Financial,ueda.net,Demo Held,85000,2026-11-21,2027-01-02,Luis Ortega,Outbound,2026-11-06
+006WL00017,valdez,Valdez HQ,valdez.io,Demo Completed,18000,2026-11-07,2026-12-28,Luis Ortega,Partner,2026-10-25
+006WL00018,walsh,Walsh Cloud,walsh.co,Demo Completed,42000,2026-11-27,2027-01-21,Priya Shah,Inbound,2026-11-09
+006WL00019,xu,Xu Cloud,xu.dev,Demo Completed,85000,2026-11-26,2027-02-02,Camila Ruiz,Outbound,2026-11-22
+006WL00020,youngblood,Youngblood Labs,youngblood.com,Demo Held,42000,2026-11-04,2026-11-25,Ben Okonkwo,Outbound,2026-10-27
+006WL00021,zimmerman,Zimmerman,zimmerman.dev,Demo Completed,18000,2026-11-15,2027-01-01,Camila Ruiz,Inbound,2026-11-08
+006WL00022,arcadia,Arcadia Financial,arcadia.net,Demo Held,42000,2026-11-29,2026-12-29,Camila Ruiz,Partner,2026-11-24
+006WL00023,bellwether,Bellwether Labs,bellwether.net,Demo Completed,42000,2026-11-21,2026-12-16,Luis Ortega,Partner,2026-11-13
+006WL00024,crosswind,Crosswind Financial,crosswind.dev,Demo Completed,85000,2026-11-02,2026-12-11,Camila Ruiz,Inbound,2026-10-17
+006WL00025,dawnstar,Dawnstar HQ,dawnstar.co,Demo Scheduled,85000,2026-11-21,2026-12-17,Hannah Cho,Outbound,2026-11-12
+006WL00026,eastwind,Eastwind,eastwind.co,Demo Scheduled,18000,2026-11-16,2027-01-12,Luis Ortega,Inbound,2026-10-30
+006WL00027,foxfire,Foxfire Systems,foxfire.co,Demo Scheduled,85000,2026-11-01,2026-12-12,Jonah Ellis,Outbound,2026-10-16
+006WL00028,greyhaven,Greyhaven HQ,greyhaven.com,Demo Scheduled,42000,2026-11-23,2026-12-17,Camila Ruiz,Inbound,2026-11-08
+006WL00029,hartwell,Hartwell Systems,hartwell.io,Demo Held,18000,2026-11-03,2026-11-29,Hannah Cho,Partner,2026-10-20
+006WL00030,ironclad,Ironclad Systems,ironclad.co,Demo Completed,18000,2026-11-29,2027-01-12,Luis Ortega,Inbound,2026-11-22
+006WL00031,jadeite,Jadeite Systems,jadeite.net,Demo Held,85000,2026-11-03,2026-11-23,Jonah Ellis,Inbound,2026-10-17
+006WL00032,kindling,Kindling Pay,kindling.co,Demo Held,18000,2026-11-12,2027-01-11,Jonah Ellis,Inbound,2026-10-27
+006WL00033,lowell,Lowell Health,lowell.com,Demo Held,42000,2026-11-20,2026-12-23,Hannah Cho,Outbound,2026-11-14
+006WL00034,moonridge,Moonridge,moonridge.co,Demo Scheduled,85000,2026-11-05,2027-01-10,Ben Okonkwo,Event,2026-10-22
+006WL00035,northstarx,Northstarx Health,northstarx.io,Demo Completed,18000,2026-11-14,2026-12-19,Jonah Ellis,Partner,2026-11-09
+006WL00036,oakenshield,Oakenshield Financial,oakenshield.com,Demo Held,85000,2026-11-08,2027-01-05,Hannah Cho,Partner,2026-11-05
+006WL00037,peregrine,Peregrine Cloud,peregrine.dev,Demo Held,42000,2026-11-28,2026-12-31,Ben Okonkwo,Inbound,2026-11-13
+006WL00038,quietwater,Quietwater Pay,quietwater.co,Demo Held,18000,2026-11-10,2027-01-19,Camila Ruiz,Inbound,2026-10-23
+006WL00039,rookery,Rookery Systems,rookery.net,Demo Scheduled,18000,2026-11-13,2027-01-03,Jonah Ellis,Outbound,2026-11-10
+006WL00040,starling,Starling Health,starling.co,Demo Completed,18000,2026-11-12,2026-12-26,Camila Ruiz,Event,2026-10-29
+006WL00041,twinleaf,Twinleaf Labs,twinleaf.net,Demo Held,18000,2026-11-18,2027-01-25,Jonah Ellis,Event,2026-11-13
+006WL00042,umbrella,Umbrella Cloud,umbrella.dev,Demo Held,18000,2026-11-01,2026-11-21,Jonah Ellis,Partner,2026-10-23
+006WL00043,vanguard,Vanguard Financial,vanguard.co,Demo Scheduled,42000,2026-11-02,2026-12-24,Hannah Cho,Partner,2026-10-17
+006WL00044,windermere,Windermere HQ,windermere.io,Demo Held,42000,2026-11-14,2026-12-09,Priya Shah,Inbound,2026-11-03
+006WL00045,yellowstone,Yellowstone HQ,yellowstone.com,Demo Completed,18000,2026-11-03,2026-12-25,Jonah Ellis,Inbound,2026-10-27
+006WL00046,zenith,Zenith Health,zenith.com,Demo Completed,42000,2026-11-18,2027-01-14,Luis Ortega,Outbound,2026-11-06
+006WL00047,afterglow,Afterglow Financial,afterglow.dev,Demo Completed,85000,2026-11-23,2026-12-28,Camila Ruiz,Outbound,2026-11-13
+006WL00048,bricklane,Bricklane Pay,bricklane.io,Demo Completed,18000,2026-11-03,2026-12-22,Ben Okonkwo,Outbound,2026-10-22
+006WL00049,cloudmere,Cloudmere Labs,cloudmere.co,Demo Held,85000,2026-11-22,2027-01-28,Jonah Ellis,Inbound,2026-11-16
+006WL00050,deepwell,Deepwell Systems,deepwell.net,Demo Held,18000,2026-11-01,2027-01-04,Ben Okonkwo,Outbound,2026-10-24
+006WL00051,eastbrook,Eastbrook,eastbrook.net,Demo Completed,85000,2026-11-16,2027-01-08,Ben Okonkwo,Partner,2026-11-08
+006WL00052,foxhollow,Foxhollow,foxhollow.net,Demo Scheduled,85000,2026-11-12,2027-01-20,Jonah Ellis,Partner,2026-11-06
+006WL00053,glasswing,Glasswing Labs,glasswing.net,Demo Scheduled,42000,2026-11-25,2027-01-11,Hannah Cho,Partner,2026-11-20
+006WL00054,honeywellx,Honeywellx,honeywellx.dev,Demo Held,85000,2026-11-09,2027-01-08,Ben Okonkwo,Outbound,2026-10-22
+006WL00055,inkblot,Inkblot HQ,inkblot.co,Demo Held,42000,2026-11-15,2026-12-08,Priya Shah,Event,2026-11-07
+006WL00056,jollyroger,Jollyroger HQ,jollyroger.io,Demo Scheduled,42000,2026-11-12,2027-01-20,Hannah Cho,Outbound,2026-11-06
+006WL00057,kingfisher,Kingfisher HQ,kingfisher.io,Demo Held,85000,2026-11-08,2026-11-28,Luis Ortega,Outbound,2026-11-05
+006WL00058,longbow,Longbow Health,longbow.dev,Demo Scheduled,42000,2026-11-08,2026-12-21,Jonah Ellis,Event,2026-11-01
+006WL00059,mistvale,Mistvale Labs,mistvale.dev,Demo Scheduled,85000,2026-11-06,2027-01-10,Jonah Ellis,Event,2026-10-27
+006WL00060,nightwatch,Nightwatch,nightwatch.co,Demo Scheduled,42000,2026-11-11,2027-01-16,Hannah Cho,Partner,2026-10-31
+006WL00061,openlane,Openlane Financial,openlane.co,Demo Scheduled,85000,2026-11-27,2027-01-09,Camila Ruiz,Outbound,2026-11-23
+006WL00062,paperkite,Paperkite,paperkite.co,Demo Scheduled,85000,2026-11-06,2026-11-28,Ben Okonkwo,Event,2026-11-01
+006WL00063,quickbeam,Quickbeam Financial,quickbeam.dev,Demo Completed,42000,2026-11-29,2027-02-06,Ben Okonkwo,Partner,2026-11-16
+006WL00064,rainier,Rainier HQ,rainier.net,Demo Held,42000,2026-11-03,2026-11-23,Ben Okonkwo,Partner,2026-10-25
+006WL00065,snowline,Snowline Health,snowline.net,Demo Held,42000,2026-11-10,2027-01-16,Camila Ruiz,Inbound,2026-10-24
+006WL00066,zimmerman,Zimmerman,zimmerman.dev,Closed Lost,18000,,2026-12-02,Camila Ruiz,Outbound,2026-10-18
+006WL00067,arcadia,Arcadia Financial,arcadia.net,Qualification,42000,,2026-11-04,Camila Ruiz,Outbound,2026-09-20
+006WL00068,bellwether,Bellwether Labs,bellwether.net,Negotiation,85000,,2026-11-14,Luis Ortega,Outbound,2026-09-30
+006WL00069,crosswind,Crosswind Financial,crosswind.dev,Qualification,85000,,2026-11-27,Camila Ruiz,Inbound,2026-10-13
+006WL00070,dawnstar,Dawnstar HQ,dawnstar.co,Negotiation,18000,,2027-02-01,Hannah Cho,Outbound,2026-12-18
+006WL00071,eastwind,Eastwind,eastwind.co,Proposal,42000,,2026-12-22,Luis Ortega,Inbound,2026-11-07
+006WL00072,foxfire,Foxfire Systems,foxfire.co,Proposal,85000,,2026-10-23,Jonah Ellis,Inbound,2026-09-08
+006WL00073,greyhaven,Greyhaven HQ,greyhaven.com,Qualification,18000,,2026-10-27,Camila Ruiz,Inbound,2026-09-12
+006WL00074,hartwell,Hartwell Systems,hartwell.io,Negotiation,42000,,2027-01-13,Hannah Cho,Outbound,2026-11-29
+006WL00075,ironclad,Ironclad Systems,ironclad.co,Qualification,85000,,2026-12-29,Luis Ortega,Outbound,2026-11-14
+006WL00076,jadeite,Jadeite Systems,jadeite.net,Closed Lost,18000,,2027-01-05,Jonah Ellis,Outbound,2026-11-21
+006WL00077,kindling,Kindling Pay,kindling.co,Proposal,18000,,2026-12-10,Jonah Ellis,Inbound,2026-10-26
+006WL00078,lowell,Lowell Health,lowell.com,Negotiation,42000,,2026-11-18,Hannah Cho,Inbound,2026-10-04
+006WL00079,moonridge,Moonridge,moonridge.co,Closed Lost,42000,,2026-11-25,Ben Okonkwo,Outbound,2026-10-11
+006WL00080,northstarx,Northstarx Health,northstarx.io,Proposal,18000,,2026-10-25,Jonah Ellis,Outbound,2026-09-10
+006WL00081,oakenshield,Oakenshield Financial,oakenshield.com,Qualification,18000,,2026-11-04,Hannah Cho,Inbound,2026-09-20
+006WL00082,peregrine,Peregrine Cloud,peregrine.dev,Negotiation,42000,,2026-12-14,Ben Okonkwo,Outbound,2026-10-30
+006WL00083,quietwater,Quietwater Pay,quietwater.co,Negotiation,18000,,2026-12-23,Camila Ruiz,Inbound,2026-11-08
+006WL00084,rookery,Rookery Systems,rookery.net,Closed Lost,42000,,2026-11-24,Jonah Ellis,Outbound,2026-10-10
+006WL00085,starling,Starling Health,starling.co,Proposal,85000,,2026-10-27,Camila Ruiz,Inbound,2026-09-12
+006WL00086,twinleaf,Twinleaf Labs,twinleaf.net,Qualification,18000,,2027-01-29,Jonah Ellis,Inbound,2026-12-15
+006WL00087,umbrella,Umbrella Cloud,umbrella.dev,Qualification,85000,,2026-11-03,Jonah Ellis,Outbound,2026-09-19
+006WL00088,vanguard,Vanguard Financial,vanguard.co,Closed Lost,85000,,2026-11-30,Hannah Cho,Outbound,2026-10-16
+006WL00089,windermere,Windermere HQ,windermere.io,Negotiation,42000,,2027-01-10,Priya Shah,Outbound,2026-11-26
+006WL00090,yellowstone,Yellowstone HQ,yellowstone.com,Closed Lost,42000,,2026-10-19,Jonah Ellis,Outbound,2026-09-04
+006WL00091,zenith,Zenith Health,zenith.com,Closed Lost,18000,,2026-10-28,Luis Ortega,Outbound,2026-09-13
+006WL00092,afterglow,Afterglow Financial,afterglow.dev,Qualification,18000,,2026-10-31,Camila Ruiz,Outbound,2026-09-16
+006WL00093,bricklane,Bricklane Pay,bricklane.io,Proposal,42000,,2026-11-01,Ben Okonkwo,Inbound,2026-09-17
+006WL00094,cloudmere,Cloudmere Labs,cloudmere.co,Qualification,85000,,2027-01-11,Jonah Ellis,Inbound,2026-11-27
+006WL00095,deepwell,Deepwell Systems,deepwell.net,Qualification,18000,,2027-01-28,Ben Okonkwo,Outbound,2026-12-14
+006WL00096,eastbrook,Eastbrook,eastbrook.net,Closed Lost,18000,,2026-11-10,Ben Okonkwo,Outbound,2026-09-26
+006WL00097,foxhollow,Foxhollow,foxhollow.net,Negotiation,18000,,2027-02-01,Jonah Ellis,Outbound,2026-12-18
+006WL00098,glasswing,Glasswing Labs,glasswing.net,Qualification,18000,,2026-12-14,Hannah Cho,Inbound,2026-10-30
+006WL00099,honeywellx,Honeywellx,honeywellx.dev,Closed Lost,42000,,2027-01-29,Ben Okonkwo,Outbound,2026-12-15
+006WL00100,inkblot,Inkblot HQ,inkblot.co,Closed Lost,18000,,2026-12-03,Priya Shah,Inbound,2026-10-19

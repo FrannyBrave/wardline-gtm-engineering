@@ -1,0 +1,27 @@
+Marcus Implementation Tracker,,,,,,,
+exported from Google Sheets,tab=Active Onboarding
+
+Account Name,domain,Kickoff,Target Go-Live,Status,Health,Owner,Notes
+Acme Health,acmehealth.com,pending legal,pending legal,TBD,green-ish,Marcus Hale,waiting on IT
+,,,,,,,
+Northstar Payments,northstarpay.com,,pending legal,TBD,Yellow,Marcus Hale,see sheet
+Helio Cloud,heliocloud.com,pending legal,ASAP,in progress,Red / stalled,Marcus Hale,
+Brightledger,brightledger.com,ASAP,last Tuesday,blocked,Red,Marcus Hale,waiting on IT
+Cobalt,cobaltsaas.com,TBD,pending legal,TBD,YELLOW waiting on SSO,Riley Nguyen,
+,,,,,,,
+Pinecrest Health,pinecresthealth.com,10/4,waiting on IT,waiting on IT,G,Elena Voss,TBD
+Nimbus HR,nimbushr.com,10/4,waiting on IT,blocked,Yellow,Riley Nguyen,TBD
+Ledgerly,ledgerly.com,next week maybe,4-Oct,waiting on IT,at risk??,Elena Voss,waiting on IT
+HarborPay,harborpay.com,ASAP,waiting on IT,blocked,YELLOW waiting on SSO,Elena Voss,
+,,,,,,,
+Quillstack,quillstack.com,10/4,ASAP,in progress,yelow,Elena Voss,see sheet
+VividOps,vividops.com,2026/10/04,last Tuesday,in progress,Red,Riley Nguyen,waiting on IT
+Truewire,truewire.com,,next week maybe,blocked,yelow,Riley Nguyen,waiting on IT
+Aperture Pay,aperture.net,last Tuesday,Oct 4?,waiting on IT,Green ,Marcus Hale,
+,,,,,,,
+Bluepeak Labs,bluepeak.dev,,11/18,TBD,at risk??,Elena Voss,
+Cinder Labs,cinder.com,ASAP,last Tuesday,blocked,G,Marcus Hale,TBD
+Driftwood Financial,driftwood.io,4-Oct,next week maybe,blocked,at risk??,Elena Voss,see sheet
+Elmstreet Labs,elmstreet.com,,TBD,blocked,Red / stalled,Marcus Hale,waiting on IT
+,,,,,,,
+Fairwind Financial,fairwind.io,last Tuesday,last Tuesday,in progress,Yellow,Marcus Hale,

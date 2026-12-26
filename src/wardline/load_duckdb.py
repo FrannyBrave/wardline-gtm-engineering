@@ -1,0 +1,66 @@
+"""Load the raw Milestone 0 pack into a local DuckDB warehouse."""
+
+from __future__ import annotations
+
+from pathlib import Path
+
+import duckdb
+
+from wardline.config import DUCKDB_PATH
+
+CSV_TABLES = {
+    "salesforce_accounts": "salesforce_accounts.csv",
+    "salesforce_opportunities": "salesforce_opportunities.csv",
+    "salesforce_billing": "salesforce_billing.csv",
+    "hubspot_companies": "hubspot_companies.csv",
+    "hubspot_contacts": "hubspot_contacts.csv",
+    "hubspot_deals": "hubspot_deals.csv",
+    "crm_sync_conflicts": "crm_sync_conflicts.csv",
+    "inbound_signups": "inbound_signups.csv",
+    "stripe_customers": "stripe_customers.csv",
+    "stripe_subscriptions": "stripe_subscriptions.csv",
+    "stripe_invoices": "stripe_invoices.csv",
+    "snowflake_usage_daily": "snowflake_usage_daily.csv",
+    "zendesk_tickets": "zendesk_tickets.csv",
+    "canonical_companies": "_canonical_companies.csv",
+}
+
+
+def load_raw_into_duckdb(raw_dir: Path, db_path: Path = DUCKDB_PATH) -> Path:
+    db_path.parent.mkdir(parents=True, exist_ok=True)
+    if db_path.exists():
+        db_path.unlink()
+    con = duckdb.connect(str(db_path))
+    try:
+        con.execute("CREATE SCHEMA IF NOT EXISTS raw")
+        for table, filename in CSV_TABLES.items():
+            csv_path = raw_dir / filename
+            con.execute(
+                f"CREATE OR REPLACE TABLE raw.{table} AS SELECT * FROM read_csv_auto(?, header=true, ignore_errors=true)",
+                [str(csv_path)],
+            )
+
+        apollo_files = sorted(raw_dir.glob("apollo_export_*.csv"))
+        if apollo_files:
+            selects = " UNION ALL BY NAME ".join(
+                [f"SELECT * FROM read_csv_auto('{path.as_posix()}', header=true)" for path in apollo_files]
+            )
+            con.execute(f"CREATE OR REPLACE TABLE raw.apollo_exports AS {selects}")
+
+        # Messy files stay queryable as raw text lines so later pipelines can parse them.
+        for table, filename in {
+            "marcus_implementation_tracker_csv": "marcus_implementation_tracker.csv",
+            "partner_risk_weekly": "partner_risk_weekly_2026-12-21.csv",
+        }.items():
+            path = raw_dir / filename
+            con.execute(
+                f"""
+                CREATE OR REPLACE TABLE raw.{table} AS
+                SELECT row_number() OVER () AS line_number, line
+                FROM read_csv(?, header=false, columns={{'line': 'VARCHAR'}}, sep='\\x1e', quote='', escape='')
+                """,
+                [str(path)],
+            )
+    finally:
+        con.close()
+    return db_path

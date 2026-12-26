@@ -1,0 +1,261 @@
+hs_company_id,company_key,name,domain,lifecycle_stage,industry,owner,last_modified,last_modified_by
+HSCO-00001,acme-health,Acme Health,acmehealth.com,opportunity,Healthcare SaaS,Maya Chen,2026-11-22,hubspot_user
+HSCO-00002,northstar-pay,Northstar Payments,northstarpay.com,SQL,Payments,Sofia Patel,2026-09-18,hubspot_user
+HSCO-00003,helio-cloud,Helio Cloud,heliocloud.com,opportunity,SaaS,Owen Blake,2026-10-11,hubspot_user
+HSCO-00004,brightledger,Brightledger,brightledger.com,SQL,,Sofia Patel,2026-12-01,hubspot_user
+HSCO-00005,riverbank,Riverbank,riverbank.com,customer,Fintech,Owen Blake,2026-10-28,salesforce_sync
+HSCO-00006,cobalt,Cobalt HQ,cobalt-hq.io,SQL,,Maya Chen,2026-11-27,salesforce_sync
+HSCO-00007,pinecrest,Pinecrest Health,pinecresthealth.com,opportunity,,Owen Blake,2026-10-18,hubspot_user
+HSCO-00008,oakline,Oakline,oakline.com,opportunity,Payments,Sofia Patel,2026-09-29,hubspot_user
+HSCO-00009,nimbus-hr,Nimbus HR,nimbushr.com,customer,HR Tech,Sofia Patel,2026-11-18,hubspot_user
+HSCO-00010,ledgerly,Ledgerly,ledgerly.com,customer,Fintech,Maya Chen,2026-10-04,hubspot_user
+HSCO-00011,stackwell,Stackwell,stackwell.dev,lead,Developer Tools,Owen Blake,2026-11-16,salesforce_sync
+HSCO-00012,harborpay,Harbor Payments Co,harbor-payments.net,SQL,,Owen Blake,2026-09-22,hubspot_user
+HSCO-00013,quillstack,Quillstack,quillstack.com,customer,SaaS,Owen Blake,2026-12-08,salesforce_sync
+HSCO-00014,mintclear,Mintclear,mintclear.com,opportunity,,Sofia Patel,2026-09-27,hubspot_user
+HSCO-00015,vividops,VividOps,vividops.com,opportunity,SaaS,Owen Blake,2026-10-19,hubspot_user
+HSCO-00016,truewire,Truewire,truewire.com,SQL,Fintech,Sofia Patel,2026-09-28,salesforce_sync
+HSCO-00017,aperture,Aperture Pay,aperture.net,SQL,Fintech,Owen Blake,2026-09-24,salesforce_sync
+HSCO-00018,bluepeak,Bluepeak Labs,bluepeak.dev,customer,,Owen Blake,2026-10-01,salesforce_sync
+HSCO-00019,cinder,Cinder Labs,cinder.com,customer,Insurance Tech,Sofia Patel,2026-11-22,salesforce_sync
+HSCO-00020,driftwood,Driftwood Financial,driftwood.io,SQL,,Maya Chen,2026-12-21,salesforce_sync
+HSCO-00021,elmstreet,Elmstreet Labs,elmstreet.com,SQL,HR Tech,Maya Chen,2026-12-01,salesforce_sync
+HSCO-00022,fairwind,Fairwind Financial,fairwind.io,SQL,Developer Tools,Sofia Patel,2026-10-03,hubspot_user
+HSCO-00023,goldleaf,Goldleaf Cloud,goldleaf.dev,customer,Healthcare SaaS,Maya Chen,2026-10-13,hubspot_user
+HSCO-00024,highline,Highline Financial,highline.io,SQL,Fintech,Sofia Patel,2026-11-25,hubspot_user
+HSCO-00025,ironwood,Ironwood,ironwood.co,customer,SaaS,Sofia Patel,2026-10-19,salesforce_sync
+HSCO-00026,juniper,Juniper Health,juniper.com,opportunity,Payments,Maya Chen,2026-11-11,hubspot_user
+HSCO-00027,keel,Keel Pay,keel.dev,SQL,,Maya Chen,2026-11-04,salesforce_sync
+HSCO-00028,lumen,Lumen Systems,lumen.net,SQL,Payments,Maya Chen,2026-09-12,salesforce_sync
+HSCO-00029,maple,Maple Systems,maple.io,SQL,HR Tech,Maya Chen,2026-10-04,hubspot_user
+HSCO-00030,northwind,Northwind Labs,northwind.com,opportunity,,Maya Chen,2026-11-03,salesforce_sync
+HSCO-00031,orchard,Orchard Pay,orchard.co,SQL,Healthcare SaaS,Owen Blake,2026-10-07,salesforce_sync
+HSCO-00032,pinnacle,Pinnacle,pinnacle.net,SQL,Healthcare SaaS,Owen Blake,2026-11-06,salesforce_sync
+HSCO-00033,quartz,Quartz Health,quartz.co,opportunity,Healthcare SaaS,Owen Blake,2026-12-04,salesforce_sync
+HSCO-00034,redwood,Redwood Cloud,redwood.net,customer,Insurance Tech,Sofia Patel,2026-11-21,salesforce_sync
+HSCO-00035,summit,Summit,summit.com,customer,,Maya Chen,2026-09-30,hubspot_user
+HSCO-00036,tidepool,Tidepool Systems,tidepool.net,SQL,SaaS,Maya Chen,2026-11-30,salesforce_sync
+HSCO-00037,umbra,Umbra HQ,umbra.net,opportunity,,Owen Blake,2026-09-06,salesforce_sync
+HSCO-00038,valley,Valley,valley.co,opportunity,Fintech,Sofia Patel,2026-11-02,salesforce_sync
+HSCO-00039,westbridge,Westbridge Systems,westbridge.net,opportunity,,Sofia Patel,2026-12-20,hubspot_user
+HSCO-00040,yellowfin,Yellowfin Health,yellowfin.co,SQL,Developer Tools,Maya Chen,2026-12-21,salesforce_sync
+HSCO-00041,zephyr,Zephyr Labs,zephyr.dev,customer,Developer Tools,Sofia Patel,2026-11-05,salesforce_sync
+HSCO-00042,amberly,Amberly HQ,amberly.co,SQL,Developer Tools,Sofia Patel,2026-09-28,hubspot_user
+HSCO-00043,brookside,Brookside HQ,brookside.co,SQL,Developer Tools,Maya Chen,2026-10-24,hubspot_user
+HSCO-00044,clearwater,Clearwater HQ,clearwater.com,SQL,SaaS,Sofia Patel,2026-09-13,salesforce_sync
+HSCO-00045,daybreak,Daybreak Systems,daybreak.co,customer,HR Tech,Sofia Patel,2026-09-16,salesforce_sync
+HSCO-00046,evergreen,Evergreen Pay,evergreen.co,opportunity,SaaS,Maya Chen,2026-12-17,salesforce_sync
+HSCO-00047,foxglove,Foxglove Pay,foxglove.co,customer,,Owen Blake,2026-12-16,salesforce_sync
+HSCO-00048,granite,Granite Labs,granite.co,SQL,Payments,Owen Blake,2026-11-16,hubspot_user
+HSCO-00049,horizon,Horizon Pay,horizon.dev,opportunity,HR Tech,Sofia Patel,2026-11-19,salesforce_sync
+HSCO-00050,ivory,Ivory,ivory.co,opportunity,Healthcare SaaS,Sofia Patel,2026-12-12,hubspot_user
+HSCO-00051,jade,Jade Financial,jade.dev,customer,Insurance Tech,Sofia Patel,2026-10-07,salesforce_sync
+HSCO-00052,kestrel,Kestrel Cloud,kestrel.net,SQL,HR Tech,Sofia Patel,2026-11-17,salesforce_sync
+HSCO-00053,larkspur,Larkspur Health,larkspur.com,customer,SaaS,Maya Chen,2026-10-01,salesforce_sync
+HSCO-00054,meadow,Meadow Pay,meadow.dev,customer,,Maya Chen,2026-09-21,salesforce_sync
+HSCO-00055,nightingale,Nightingale Labs,nightingale.dev,opportunity,Fintech,Sofia Patel,2026-09-20,hubspot_user
+HSCO-00056,opal,Opal Financial,opal.io,SQL,Developer Tools,Owen Blake,2026-12-04,salesforce_sync
+HSCO-00057,parkside,Parkside Financial,parkside.net,SQL,Developer Tools,Owen Blake,2026-11-25,hubspot_user
+HSCO-00058,quarry,Quarry Financial,quarry.dev,opportunity,Healthcare SaaS,Owen Blake,2026-10-28,salesforce_sync
+HSCO-00059,ridgeway,Ridgeway Pay,ridgeway.co,opportunity,Insurance Tech,Sofia Patel,2026-10-25,hubspot_user
+HSCO-00060,silverline,Silverline HQ,silverline.net,SQL,SaaS,Sofia Patel,2026-09-24,salesforce_sync
+HSCO-00061,thornfield,Thornfield Pay,thornfield.com,SQL,Insurance Tech,Maya Chen,2026-11-05,salesforce_sync
+HSCO-00062,upland,Upland Systems,upland.dev,opportunity,Developer Tools,Sofia Patel,2026-11-27,hubspot_user
+HSCO-00063,violet,Violet Cloud,violet.dev,opportunity,Developer Tools,Sofia Patel,2026-11-07,hubspot_user
+HSCO-00064,willow,Willow Pay,willow.dev,SQL,Fintech,Maya Chen,2026-12-12,salesforce_sync
+HSCO-00065,xenon,Xenon Systems,xenon.io,opportunity,,Maya Chen,2026-11-27,salesforce_sync
+HSCO-00066,yarrow,Yarrow,yarrow.com,customer,HR Tech,Owen Blake,2026-11-12,hubspot_user
+HSCO-00067,anchor,Anchor Systems,anchor.co,SQL,,Maya Chen,2026-11-05,hubspot_user
+HSCO-00068,beacon,Beacon Cloud,beacon.com,SQL,Insurance Tech,Maya Chen,2026-10-30,salesforce_sync
+HSCO-00069,copper,Copper Labs,copper.com,opportunity,Developer Tools,Maya Chen,2026-12-08,hubspot_user
+HSCO-00070,dune,Dune Pay,dune.io,customer,Insurance Tech,Owen Blake,2026-09-23,hubspot_user
+HSCO-00071,ember,Ember HQ,ember.io,opportunity,,Owen Blake,2026-12-22,salesforce_sync
+HSCO-00072,flint,Flint Cloud,flint.net,SQL,HR Tech,Owen Blake,2026-12-06,salesforce_sync
+HSCO-00073,grove,Grove Pay,grove.com,SQL,HR Tech,Owen Blake,2026-12-21,hubspot_user
+HSCO-00074,harborlight,Harborlight,harborlight.co,customer,,Sofia Patel,2026-11-17,salesforce_sync
+HSCO-00075,inlet,Inlet HQ,inlet.com,SQL,,Sofia Patel,2026-09-03,hubspot_user
+HSCO-00076,keystone,Keystone Health,keystone.dev,SQL,,Maya Chen,2026-11-23,salesforce_sync
+HSCO-00077,lighthouse,Lighthouse Cloud,lighthouse.co,opportunity,Developer Tools,Sofia Patel,2026-12-05,salesforce_sync
+HSCO-00078,mariner,Mariner Systems,mariner.co,opportunity,SaaS,Sofia Patel,2026-10-17,salesforce_sync
+HSCO-00079,nexus,Nexus Cloud,nexus.co,opportunity,,Maya Chen,2026-09-02,hubspot_user
+HSCO-00080,overlook,Overlook Pay,overlook.dev,SQL,Insurance Tech,Sofia Patel,2026-09-25,hubspot_user
+HSCO-00081,prairie,Prairie Financial,prairie.com,customer,SaaS,Maya Chen,2026-11-23,hubspot_user
+HSCO-00082,quest,Quest HQ,quest.dev,opportunity,Payments,Sofia Patel,2026-09-25,hubspot_user
+HSCO-00083,sable,Sable Financial,sable.co,opportunity,Healthcare SaaS,Maya Chen,2026-10-31,salesforce_sync
+HSCO-00084,trailhead,Trailhead Health,trailhead.io,SQL,,Maya Chen,2026-12-04,salesforce_sync
+HSCO-00085,union,Union Cloud,union.com,opportunity,Developer Tools,Owen Blake,2026-11-14,hubspot_user
+HSCO-00086,vista,Vista,vista.net,customer,Fintech,Owen Blake,2026-09-07,salesforce_sync
+HSCO-00087,wharf,Wharf Health,wharf.dev,customer,,Sofia Patel,2026-10-26,salesforce_sync
+HSCO-00088,yield,Yield HQ,yield.io,SQL,SaaS,Sofia Patel,2026-12-03,salesforce_sync
+HSCO-00089,alpine,Alpine Labs,alpine.net,customer,HR Tech,Owen Blake,2026-11-05,salesforce_sync
+HSCO-00090,bayside,Bayside Pay,bayside.com,customer,Payments,Sofia Patel,2026-09-03,salesforce_sync
+HSCO-00091,crest,Crest Systems,crest.dev,SQL,Insurance Tech,Maya Chen,2026-10-05,salesforce_sync
+HSCO-00092,delta,Delta,delta.net,SQL,,Sofia Patel,2026-11-22,salesforce_sync
+HSCO-00093,eastgate,Eastgate Labs,eastgate.io,opportunity,Fintech,Maya Chen,2026-09-21,salesforce_sync
+HSCO-00094,fieldstone,Fieldstone Financial,fieldstone.net,SQL,,Owen Blake,2026-10-27,hubspot_user
+HSCO-00095,glen,Glen Financial,glen.com,SQL,HR Tech,Sofia Patel,2026-10-14,salesforce_sync
+HSCO-00096,hillcrest,Hillcrest Systems,hillcrest.com,SQL,Payments,Sofia Patel,2026-12-01,salesforce_sync
+HSCO-00097,isle,Isle Cloud,isle.net,opportunity,HR Tech,Sofia Patel,2026-11-23,salesforce_sync
+HSCO-00098,jetty,Jetty Systems,jetty.co,opportunity,Payments,Maya Chen,2026-11-19,hubspot_user
+HSCO-00099,knoll,Knoll HQ,knoll.net,opportunity,Healthcare SaaS,Maya Chen,2026-11-25,salesforce_sync
+HSCO-00100,lakefront,Lakefront Cloud,lakefront.net,SQL,,Maya Chen,2026-11-17,salesforce_sync
+HSCO-00101,millstone,Millstone Health,millstone.net,customer,Insurance Tech,Owen Blake,2026-10-09,hubspot_user
+HSCO-00102,narrows,Narrows HQ,narrows.com,customer,Developer Tools,Maya Chen,2026-10-16,salesforce_sync
+HSCO-00103,oakmont,Oakmont Systems,oakmont.net,opportunity,SaaS,Maya Chen,2026-12-15,hubspot_user
+HSCO-00104,pier,Pier,pier.net,SQL,Insurance Tech,Maya Chen,2026-11-19,hubspot_user
+HSCO-00105,riverside,Riverside Financial,riverside.dev,customer,Developer Tools,Owen Blake,2026-10-04,salesforce_sync
+HSCO-00106,stonegate,Stonegate Financial,stonegate.dev,opportunity,SaaS,Sofia Patel,2026-10-05,hubspot_user
+HSCO-00107,terrace,Terrace Cloud,terrace.net,SQL,SaaS,Sofia Patel,2026-11-25,hubspot_user
+HSCO-00108,upton,Upton Health,upton.dev,SQL,,Owen Blake,2026-12-12,salesforce_sync
+HSCO-00109,vale,Vale Financial,vale.io,customer,Insurance Tech,Sofia Patel,2026-11-18,hubspot_user
+HSCO-00110,woodland,Woodland Health,woodland.com,SQL,,Maya Chen,2026-09-22,hubspot_user
+HSCO-00111,ashford,Ashford Cloud,ashford.co,customer,Developer Tools,Maya Chen,2026-12-03,salesforce_sync
+HSCO-00112,birch,Birch HQ,birch.net,SQL,Developer Tools,Sofia Patel,2026-11-03,hubspot_user
+HSCO-00113,canyon,Canyon Systems,canyon.io,customer,Developer Tools,Owen Blake,2026-12-14,hubspot_user
+HSCO-00114,dover,Dover Systems,dover.io,customer,Insurance Tech,Owen Blake,2026-10-24,hubspot_user
+HSCO-00115,essex,Essex Financial,essex.com,customer,Payments,Owen Blake,2026-10-14,salesforce_sync
+HSCO-00116,fairfax,Fairfax Health,fairfax.com,SQL,,Owen Blake,2026-10-18,salesforce_sync
+HSCO-00117,gibson,Gibson HQ,gibson.net,opportunity,Insurance Tech,Maya Chen,2026-09-20,salesforce_sync
+HSCO-00118,hampton,Hampton,hampton.net,customer,,Owen Blake,2026-10-23,salesforce_sync
+HSCO-00119,ingram,Ingram Labs,ingram.dev,opportunity,SaaS,Sofia Patel,2026-12-11,salesforce_sync
+HSCO-00120,kingsley,Kingsley HQ,kingsley.com,SQL,Healthcare SaaS,Maya Chen,2026-12-01,hubspot_user
+HSCO-00121,langley,Langley Systems,langley.net,customer,HR Tech,Owen Blake,2026-12-08,hubspot_user
+HSCO-00122,monroe,Monroe Pay,monroe.dev,opportunity,,Maya Chen,2026-11-24,hubspot_user
+HSCO-00123,newbury,Newbury Cloud,newbury.com,SQL,,Sofia Patel,2026-12-01,salesforce_sync
+HSCO-00124,osprey,Osprey Financial,osprey.co,SQL,Payments,Sofia Patel,2026-11-29,salesforce_sync
+HSCO-00125,prescott,Prescott Pay,prescott.dev,SQL,Developer Tools,Owen Blake,2026-09-02,salesforce_sync
+HSCO-00126,radcliffe,Radcliffe Cloud,radcliffe.co,SQL,SaaS,Maya Chen,2026-11-29,salesforce_sync
+HSCO-00127,sutton,Sutton,sutton.net,opportunity,HR Tech,Sofia Patel,2026-11-19,salesforce_sync
+HSCO-00128,trenton,Trenton Pay,trenton.net,SQL,Healthcare SaaS,Sofia Patel,2026-10-22,hubspot_user
+HSCO-00129,ulster,Ulster Cloud,ulster.dev,opportunity,,Sofia Patel,2026-10-13,salesforce_sync
+HSCO-00130,vernon,Vernon Systems,vernon.io,SQL,Fintech,Maya Chen,2026-11-06,salesforce_sync
+HSCO-00131,waverly,Waverly Health,waverly.co,customer,,Sofia Patel,2026-10-10,salesforce_sync
+HSCO-00132,yorktown,Yorktown Health,yorktown.io,SQL,,Maya Chen,2026-12-11,salesforce_sync
+HSCO-00133,alder,Alder,alder.co,customer,Payments,Owen Blake,2026-12-02,salesforce_sync
+HSCO-00134,bramble,Bramble HQ,bramble.com,SQL,,Maya Chen,2026-12-17,salesforce_sync
+HSCO-00135,cedar,Cedar Pay,cedar.com,opportunity,HR Tech,Owen Blake,2026-09-16,hubspot_user
+HSCO-00136,dunbar,Dunbar,dunbar.co,SQL,Insurance Tech,Owen Blake,2026-10-09,hubspot_user
+HSCO-00137,ellison,Ellison HQ,ellison.net,opportunity,Insurance Tech,Maya Chen,2026-12-13,hubspot_user
+HSCO-00138,fulton,Fulton Systems,fulton.co,opportunity,SaaS,Sofia Patel,2026-12-10,hubspot_user
+HSCO-00139,garrison,Garrison Labs,garrison.co,SQL,Payments,Sofia Patel,2026-10-02,hubspot_user
+HSCO-00140,hadley,Hadley Financial,hadley.com,SQL,HR Tech,Maya Chen,2026-12-15,salesforce_sync
+HSCO-00141,iverson,Iverson HQ,iverson.io,opportunity,,Sofia Patel,2026-10-25,salesforce_sync
+HSCO-00142,jasper,Jasper Pay,jasper.co,customer,,Owen Blake,2026-09-17,salesforce_sync
+HSCO-00143,kendall,Kendall Health,kendall.net,customer,Healthcare SaaS,Owen Blake,2026-11-26,salesforce_sync
+HSCO-00144,lockhart,Lockhart HQ,lockhart.io,SQL,Payments,Owen Blake,2026-12-21,salesforce_sync
+HSCO-00145,merritt,Merritt Systems,merritt.net,SQL,SaaS,Owen Blake,2026-10-27,salesforce_sync
+HSCO-00146,nolan,Nolan Labs,nolan.dev,SQL,Payments,Maya Chen,2026-09-19,hubspot_user
+HSCO-00147,osborne,Osborne,osborne.com,opportunity,Insurance Tech,Maya Chen,2026-11-30,hubspot_user
+HSCO-00148,pemberly,Pemberly Labs,pemberly.com,SQL,Healthcare SaaS,Owen Blake,2026-09-05,hubspot_user
+HSCO-00149,quincy,Quincy HQ,quincy.dev,SQL,Payments,Maya Chen,2026-11-17,salesforce_sync
+HSCO-00150,rowan,Rowan Labs,rowan.net,customer,,Sofia Patel,2026-10-08,hubspot_user
+HSCO-00151,sheffield,Sheffield Financial,sheffield.dev,SQL,,Owen Blake,2026-10-10,salesforce_sync
+HSCO-00152,talbot,Talbot HQ,talbot.io,SQL,HR Tech,Maya Chen,2026-12-11,hubspot_user
+HSCO-00153,underwood,Underwood Labs,underwood.co,customer,Developer Tools,Owen Blake,2026-09-07,salesforce_sync
+HSCO-00154,vaughn,Vaughn HQ,vaughn.com,opportunity,Insurance Tech,Sofia Patel,2026-11-02,hubspot_user
+HSCO-00155,whitaker,Whitaker Cloud,whitaker.co,customer,SaaS,Maya Chen,2026-12-21,hubspot_user
+HSCO-00156,yorke,Yorke Labs,yorke.co,SQL,Developer Tools,Owen Blake,2026-11-12,salesforce_sync
+HSCO-00157,adler,Adler,adler.net,opportunity,HR Tech,Owen Blake,2026-12-16,hubspot_user
+HSCO-00158,barrett,Barrett HQ,barrett.co,customer,SaaS,Owen Blake,2026-12-07,salesforce_sync
+HSCO-00159,callahan,Callahan Health,callahan.com,SQL,SaaS,Sofia Patel,2026-10-12,hubspot_user
+HSCO-00160,donovan,Donovan HQ,donovan.co,SQL,HR Tech,Owen Blake,2026-10-20,hubspot_user
+HSCO-00161,farrell,Farrell,farrell.com,opportunity,Healthcare SaaS,Maya Chen,2026-11-25,salesforce_sync
+HSCO-00162,gallagher,Gallagher Systems,gallagher.co,SQL,Fintech,Maya Chen,2026-12-20,hubspot_user
+HSCO-00163,hollis,Hollis Financial,hollis.net,SQL,,Sofia Patel,2026-12-11,salesforce_sync
+HSCO-00164,ibarra,Ibarra,ibarra.io,SQL,Healthcare SaaS,Sofia Patel,2026-11-11,hubspot_user
+HSCO-00165,jensen,Jensen,jensen.dev,customer,HR Tech,Sofia Patel,2026-11-13,hubspot_user
+HSCO-00166,kowalski,Kowalski Pay,kowalski.net,MQL,Payments,Sofia Patel,2026-09-03,hubspot_user
+HSCO-00167,lennox,Lennox,lennox.dev,MQL,SaaS,Owen Blake,2026-12-10,hubspot_user
+HSCO-00168,maddox,Maddox Systems,maddox.net,MQL,Insurance Tech,Sofia Patel,2026-10-27,hubspot_user
+HSCO-00169,navarro,Navarro Labs,navarro.dev,SQL,SaaS,Maya Chen,2026-11-02,hubspot_user
+HSCO-00170,ortega,Ortega Financial,ortega.co,customer,SaaS,Owen Blake,2026-09-04,salesforce_sync
+HSCO-00171,paredes,Paredes Systems,paredes.net,opportunity,SaaS,Maya Chen,2026-09-13,hubspot_user
+HSCO-00172,quintero,Quintero Pay,quintero.co,SQL,,Owen Blake,2026-12-08,hubspot_user
+HSCO-00173,ramos,Ramos Labs,ramos.net,MQL,Payments,Owen Blake,2026-11-26,hubspot_user
+HSCO-00174,salazar,Salazar Health,salazar.io,lead,SaaS,Owen Blake,2026-09-24,hubspot_user
+HSCO-00175,torres,Torres Health,torres.com,customer,Fintech,Maya Chen,2026-10-11,hubspot_user
+HSCO-00176,ueda,Ueda Financial,ueda.net,opportunity,HR Tech,Owen Blake,2026-10-19,hubspot_user
+HSCO-00177,valdez,Valdez HQ,valdez.io,lead,Insurance Tech,Sofia Patel,2026-11-15,hubspot_user
+HSCO-00178,walsh,Walsh Cloud,walsh.co,opportunity,Payments,Sofia Patel,2026-10-20,hubspot_user
+HSCO-00179,xu,Xu Cloud,xu.dev,SQL,,Owen Blake,2026-11-10,salesforce_sync
+HSCO-00180,youngblood,Youngblood Labs,youngblood.com,customer,Payments,Owen Blake,2026-11-21,hubspot_user
+HSCO-00181,zimmerman,Zimmerman,zimmerman.dev,lead,Developer Tools,Sofia Patel,2026-11-26,hubspot_user
+HSCO-00182,arcadia,Arcadia Financial,arcadia.net,MQL,Fintech,Sofia Patel,2026-12-10,hubspot_user
+HSCO-00183,bellwether,Bellwether Labs,bellwether.net,SQL,HR Tech,Owen Blake,2026-09-11,hubspot_user
+HSCO-00184,crosswind,Crosswind Financial,crosswind.dev,MQL,Payments,Maya Chen,2026-12-10,hubspot_user
+HSCO-00185,dawnstar,Dawnstar HQ,dawnstar.co,customer,Insurance Tech,Sofia Patel,2026-10-28,hubspot_user
+HSCO-00186,eastwind,Eastwind,eastwind.co,lead,SaaS,Sofia Patel,2026-10-08,hubspot_user
+HSCO-00187,foxfire,Foxfire Systems,foxfire.co,lead,,Owen Blake,2026-10-05,salesforce_sync
+HSCO-00188,greyhaven,Greyhaven HQ,greyhaven.com,opportunity,Payments,Sofia Patel,2026-09-28,salesforce_sync
+HSCO-00189,hartwell,Hartwell Systems,hartwell.io,lead,,Sofia Patel,2026-11-12,hubspot_user
+HSCO-00190,ironclad,Ironclad Systems,ironclad.co,customer,,Sofia Patel,2026-09-16,hubspot_user
+HSCO-00191,jadeite,Jadeite Systems,jadeite.net,SQL,Healthcare SaaS,Maya Chen,2026-11-18,salesforce_sync
+HSCO-00192,kindling,Kindling Pay,kindling.co,SQL,Developer Tools,Sofia Patel,2026-10-28,salesforce_sync
+HSCO-00193,lowell,Lowell Health,lowell.com,MQL,Healthcare SaaS,Owen Blake,2026-10-14,hubspot_user
+HSCO-00194,moonridge,Moonridge,moonridge.co,opportunity,Developer Tools,Owen Blake,2026-09-03,hubspot_user
+HSCO-00195,northstarx,Northstarx Health,northstarx.io,customer,Fintech,Maya Chen,2026-09-02,hubspot_user
+HSCO-00196,oakenshield,Oakenshield Financial,oakenshield.com,opportunity,Insurance Tech,Sofia Patel,2026-11-30,salesforce_sync
+HSCO-00197,peregrine,Peregrine Cloud,peregrine.dev,opportunity,Fintech,Sofia Patel,2026-11-23,hubspot_user
+HSCO-00198,quietwater,Quietwater Pay,quietwater.co,lead,HR Tech,Sofia Patel,2026-10-27,hubspot_user
+HSCO-00199,rookery,Rookery Systems,rookery.net,SQL,Payments,Owen Blake,2026-12-15,salesforce_sync
+HSCO-00200,starling,Starling Health,starling.co,customer,,Sofia Patel,2026-09-02,hubspot_user
+HSCO-00201,twinleaf,Twinleaf Labs,twinleaf.net,opportunity,Developer Tools,Maya Chen,2026-10-27,hubspot_user
+HSCO-00202,umbrella,Umbrella Cloud,umbrella.dev,MQL,Payments,Owen Blake,2026-11-27,salesforce_sync
+HSCO-00203,vanguard,Vanguard Financial,vanguard.co,MQL,,Sofia Patel,2026-11-20,salesforce_sync
+HSCO-00204,windermere,Windermere HQ,windermere.io,MQL,Insurance Tech,Owen Blake,2026-10-17,hubspot_user
+HSCO-00205,yellowstone,Yellowstone HQ,yellowstone.com,customer,Developer Tools,Sofia Patel,2026-11-30,hubspot_user
+HSCO-00206,zenith,Zenith Health,zenith.com,lead,,Sofia Patel,2026-10-21,hubspot_user
+HSCO-00207,afterglow,Afterglow Financial,afterglow.dev,SQL,Payments,Owen Blake,2026-09-22,hubspot_user
+HSCO-00208,bricklane,Bricklane Pay,bricklane.io,MQL,,Maya Chen,2026-12-05,hubspot_user
+HSCO-00209,cloudmere,Cloudmere Labs,cloudmere.co,MQL,Fintech,Sofia Patel,2026-12-19,hubspot_user
+HSCO-00210,deepwell,Deepwell Systems,deepwell.net,customer,,Sofia Patel,2026-09-03,salesforce_sync
+HSCO-00211,eastbrook,Eastbrook,eastbrook.net,opportunity,,Owen Blake,2026-11-22,hubspot_user
+HSCO-00212,foxhollow,Foxhollow,foxhollow.net,SQL,Healthcare SaaS,Owen Blake,2026-10-06,hubspot_user
+HSCO-00213,glasswing,Glasswing Labs,glasswing.net,opportunity,Healthcare SaaS,Sofia Patel,2026-12-07,hubspot_user
+HSCO-00214,honeywellx,Honeywellx,honeywellx.dev,MQL,,Owen Blake,2026-11-08,salesforce_sync
+HSCO-00215,inkblot,Inkblot HQ,inkblot.co,customer,,Maya Chen,2026-10-13,hubspot_user
+HSCO-00216,jollyroger,Jollyroger HQ,jollyroger.io,lead,HR Tech,Maya Chen,2026-11-28,salesforce_sync
+HSCO-00217,kingfisher,Kingfisher HQ,kingfisher.io,lead,SaaS,Maya Chen,2026-09-22,salesforce_sync
+HSCO-00218,longbow,Longbow Health,longbow.dev,SQL,,Sofia Patel,2026-09-13,hubspot_user
+HSCO-00219,mistvale,Mistvale Labs,mistvale.dev,opportunity,SaaS,Maya Chen,2026-11-15,salesforce_sync
+HSCO-00220,nightwatch,Nightwatch,nightwatch.co,customer,Healthcare SaaS,Owen Blake,2026-10-01,salesforce_sync
+HSCO-00221,openlane,Openlane Financial,openlane.co,lead,SaaS,Sofia Patel,2026-12-11,hubspot_user
+HSCO-00222,paperkite,Paperkite,paperkite.co,lead,Healthcare SaaS,Sofia Patel,2026-10-27,hubspot_user
+HSCO-00223,quickbeam,Quickbeam Financial,quickbeam.dev,opportunity,Healthcare SaaS,Maya Chen,2026-09-08,hubspot_user
+HSCO-00224,rainier,Rainier HQ,rainier.net,opportunity,Healthcare SaaS,Sofia Patel,2026-09-09,hubspot_user
+HSCO-00225,snowline,Snowline Health,snowline.net,customer,Healthcare SaaS,Owen Blake,2026-09-08,salesforce_sync
+HSCO-00226,thunderbay,Thunderbay Cloud,thunderbay.co,opportunity,,Sofia Patel,2026-09-08,hubspot_user
+HSCO-00227,ultraviolet,Ultraviolet Financial,ultraviolet.co,SQL,Insurance Tech,Owen Blake,2026-09-13,salesforce_sync
+HSCO-00228,voltara,Voltara Cloud,voltara.com,MQL,SaaS,Sofia Patel,2026-11-19,hubspot_user
+HSCO-00229,whitecliff,Whitecliff Health,whitecliff.com,opportunity,Fintech,Owen Blake,2026-12-22,hubspot_user
+HSCO-00230,yonder,Yonder Labs,yonder.io,customer,Developer Tools,Sofia Patel,2026-12-10,hubspot_user
+HSCO-00231,zincworks,Zincworks,zincworks.net,opportunity,Fintech,Sofia Patel,2026-09-25,hubspot_user
+HSCO-00232,aeroledger,Aeroledger Financial,aeroledger.com,lead,,Sofia Patel,2026-09-09,hubspot_user
+HSCO-00233,bankwell,Bankwell HQ,bankwell.co,MQL,Fintech,Owen Blake,2026-10-16,salesforce_sync
+HSCO-00234,cardinalpay,Cardinalpay Financial,cardinalpay.net,opportunity,Insurance Tech,Owen Blake,2026-09-24,hubspot_user
+HSCO-00235,dollarhive,Dollarhive Financial,dollarhive.io,customer,Payments,Maya Chen,2026-09-17,salesforce_sync
+HSCO-00236,equitylane,Equitylane Health,equitylane.com,opportunity,Insurance Tech,Sofia Patel,2026-12-06,salesforce_sync
+HSCO-00237,fundora,Fundora HQ,fundora.co,SQL,HR Tech,Sofia Patel,2026-12-09,hubspot_user
+HSCO-00238,gridmint,Gridmint Cloud,gridmint.io,MQL,HR Tech,Sofia Patel,2026-10-14,salesforce_sync
+HSCO-00239,helixpay,Helixpay Pay,helixpay.com,SQL,Fintech,Sofia Patel,2026-11-15,hubspot_user
+HSCO-00240,invoicely,Invoicely,invoicely.co,customer,Payments,Sofia Patel,2026-12-19,hubspot_user
+HSCO-00241,jetledger,Jetledger Health,jetledger.net,opportunity,SaaS,Maya Chen,2026-11-21,hubspot_user
+HSCO-00242,kitebank,Kitebank Financial,kitebank.net,lead,Insurance Tech,Sofia Patel,2026-10-31,salesforce_sync
+HSCO-00243,lendora,Lendora HQ,lendora.com,SQL,Insurance Tech,Sofia Patel,2026-10-13,salesforce_sync
+HSCO-00244,mintpath,Mintpath Health,mintpath.io,opportunity,Insurance Tech,Maya Chen,2026-10-29,hubspot_user
+HSCO-00245,novapay,Novapay Health,novapay.co,customer,Fintech,Maya Chen,2026-11-21,hubspot_user
+HSCO-00246,openledger,Openledger HQ,openledger.net,MQL,Healthcare SaaS,Maya Chen,2026-10-01,salesforce_sync
+HSCO-00247,paynest,Paynest Cloud,paynest.io,SQL,HR Tech,Owen Blake,2026-09-27,salesforce_sync
+HSCO-00248,quickclear,Quickclear Health,quickclear.net,MQL,Payments,Maya Chen,2026-10-17,hubspot_user
+HSCO-00249,riskora,Riskora HQ,riskora.net,lead,SaaS,Sofia Patel,2026-09-15,hubspot_user
+HSCO-00250,spendwise,Spendwise Cloud,spendwise.io,customer,Developer Tools,Sofia Patel,2026-11-14,salesforce_sync
+HSCO-00251,trustlyx,Trustlyx,trustlyx.dev,lead,HR Tech,Maya Chen,2026-09-26,salesforce_sync
+HSCO-00252,upliftpay,Upliftpay Financial,upliftpay.io,MQL,Developer Tools,Owen Blake,2026-12-02,hubspot_user
+HSCO-00253,vaultly,Vaultly Labs,vaultly.com,SQL,Fintech,Maya Chen,2026-09-23,hubspot_user
+HSCO-00254,wiremint,Wiremint Pay,wiremint.co,lead,,Owen Blake,2026-09-13,hubspot_user
+HSCO-00255,yieldly,Yieldly HQ,yieldly.co,customer,Insurance Tech,Maya Chen,2026-10-14,hubspot_user
+HSCO-00256,apploy,Apploy Labs,apploy.co,SQL,Fintech,Owen Blake,2026-12-13,salesforce_sync
+HSCO-00257,buildora,Buildora Pay,buildora.io,MQL,SaaS,Sofia Patel,2026-12-22,salesforce_sync
+HSCO-00258,cloudnest,Cloudnest Systems,cloudnest.io,lead,,Maya Chen,2026-12-11,hubspot_user
+HSCO-00259,deployly,Deployly HQ,deployly.io,MQL,Developer Tools,Sofia Patel,2026-10-18,salesforce_sync
+HSCO-00260,edgekit,Edgekit Financial,edgekit.co,customer,Insurance Tech,Maya Chen,2026-09-06,hubspot_user

@@ -1,0 +1,77 @@
+stripe_customer_id,company_key,email,name,domain
+cus_WL00001,helio-cloud,billing@heliocloud.com,Helio Cloud,heliocloud.com
+cus_WL00002,cobalt,billing@cobaltsaas.com,Cobalt,cobaltsaas.com
+cus_WL00003,nimbus-hr,billing@nimbushr.com,Nimbus HR,nimbushr.com
+cus_WL00004,harborpay,billing@harborpay.com,HarborPay,harborpay.com
+cus_WL00005,quillstack,billing@quillstack.com,Quillstack,quillstack.com
+cus_WL00006,vividops,billing@vividops.com,VividOps,vividops.com
+cus_WL00007,truewire,billing@truewire.com,Truewire,truewire.com
+cus_WL00008,bluepeak,billing@bluepeak.dev,Bluepeak Labs,bluepeak.dev
+cus_WL00009,cinder,billing@cinder.com,Cinder Labs,cinder.com
+cus_WL00010,elmstreet,billing@elmstreet.com,Elmstreet Labs,elmstreet.com
+cus_WL00011,fairwind,billing@fairwind.io,Fairwind Financial,fairwind.io
+cus_WL00012,goldleaf,billing@goldleaf.dev,Goldleaf Cloud,goldleaf.dev
+cus_WL00013,highline,billing@highline.io,Highline Financial,highline.io
+cus_WL00014,ironwood,billing@ironwood.co,Ironwood,ironwood.co
+cus_WL00015,juniper,billing@juniper.com,Juniper Health,juniper.com
+cus_WL00016,keel,billing@keel.dev,Keel Pay,keel.dev
+cus_WL00017,lumen,billing@lumen.net,Lumen Systems,lumen.net
+cus_WL00018,maple,billing@maple.io,Maple Systems,maple.io
+cus_WL00019,northwind,billing@northwind.com,Northwind Labs,northwind.com
+cus_WL00020,orchard,billing@orchard.co,Orchard Pay,orchard.co
+cus_WL00021,pinnacle,billing@pinnacle.net,Pinnacle,pinnacle.net
+cus_WL00022,quartz,billing@quartz.co,Quartz Health,quartz.co
+cus_WL00023,redwood,billing@redwood.net,Redwood Cloud,redwood.net
+cus_WL00024,tidepool,billing@tidepool.net,Tidepool Systems,tidepool.net
+cus_WL00025,umbra,billing@umbra.net,Umbra HQ,umbra.net
+cus_WL00026,valley,billing@valley.co,Valley,valley.co
+cus_WL00027,westbridge,billing@westbridge.net,Westbridge Systems,westbridge.net
+cus_WL00028,yellowfin,billing@yellowfin.co,Yellowfin Health,yellowfin.co
+cus_WL00029,zephyr,billing@zephyr.dev,Zephyr Labs,zephyr.dev
+cus_WL00030,amberly,billing@amberly.co,Amberly HQ,amberly.co
+cus_WL00031,clearwater,billing@clearwater.com,Clearwater HQ,clearwater.com
+cus_WL00032,daybreak,billing@daybreak.co,Daybreak Systems,daybreak.co
+cus_WL00033,evergreen,billing@evergreen.co,Evergreen Pay,evergreen.co
+cus_WL00034,foxglove,billing@foxglove.co,Foxglove Pay,foxglove.co
+cus_WL00035,ivory,billing@ivory.co,Ivory,ivory.co
+cus_WL00036,jade,billing@jade.dev,Jade Financial,jade.dev
+cus_WL00037,larkspur,billing@larkspur.com,Larkspur Health,larkspur.com
+cus_WL00038,opal,billing@opal.io,Opal Financial,opal.io
+cus_WL00039,parkside,billing@parkside.net,Parkside Financial,parkside.net
+cus_WL00040,quarry,billing@quarry.dev,Quarry Financial,quarry.dev
+cus_WL00041,ridgeway,billing@ridgeway.co,Ridgeway Pay,ridgeway.co
+cus_WL00042,silverline,billing@silverline.net,Silverline HQ,silverline.net
+cus_WL00043,violet,billing@violet.dev,Violet Cloud,violet.dev
+cus_WL00044,anchor,billing@anchor.co,Anchor Systems,anchor.co
+cus_WL00045,beacon,billing@beacon.com,Beacon Cloud,beacon.com
+cus_WL00046,dune,billing@dune.io,Dune Pay,dune.io
+cus_WL00047,ember,billing@ember.io,Ember HQ,ember.io
+cus_WL00048,keystone,billing@keystone.dev,Keystone Health,keystone.dev
+cus_WL00049,mariner,billing@mariner.co,Mariner Systems,mariner.co
+cus_WL00050,trailhead,billing@trailhead.io,Trailhead Health,trailhead.io
+cus_WL00051,vista,billing@vista.net,Vista,vista.net
+cus_WL00052,yield,billing@yield.io,Yield HQ,yield.io
+cus_WL00053,alpine,billing@alpine.net,Alpine Labs,alpine.net
+cus_WL00054,crest,billing@crest.dev,Crest Systems,crest.dev
+cus_WL00055,fieldstone,billing@fieldstone.net,Fieldstone Financial,fieldstone.net
+cus_WL00056,jetty,billing@jetty.co,Jetty Systems,jetty.co
+cus_WL00057,lakefront,billing@lakefront.net,Lakefront Cloud,lakefront.net
+cus_WL00058,narrows,billing@narrows.com,Narrows HQ,narrows.com
+cus_WL00059,stonegate,billing@stonegate.dev,Stonegate Financial,stonegate.dev
+cus_WL00060,upton,billing@upton.dev,Upton Health,upton.dev
+cus_WL00061,birch,billing@birch.net,Birch HQ,birch.net
+cus_WL00062,canyon,billing@canyon.io,Canyon Systems,canyon.io
+cus_WL00063,hampton,billing@hampton.net,Hampton,hampton.net
+cus_WL00064,kingsley,billing@kingsley.com,Kingsley HQ,kingsley.com
+cus_WL00065,monroe,billing@monroe.dev,Monroe Pay,monroe.dev
+cus_WL00066,osprey,billing@osprey.co,Osprey Financial,osprey.co
+cus_WL00067,trenton,billing@trenton.net,Trenton Pay,trenton.net
+cus_WL00068,ulster,billing@ulster.dev,Ulster Cloud,ulster.dev
+cus_WL00069,hadley,billing@hadley.com,Hadley Financial,hadley.com
+cus_WL00070,iverson,billing@iverson.io,Iverson HQ,iverson.io
+cus_WL00071,jasper,billing@jasper.co,Jasper Pay,jasper.co
+cus_WL00072,kendall,billing@kendall.net,Kendall Health,kendall.net
+cus_WL00073,rowan,billing@rowan.net,Rowan Labs,rowan.net
+cus_WL00074,vaughn,billing@vaughn.com,Vaughn HQ,vaughn.com
+cus_WL00075,yorke,billing@yorke.co,Yorke Labs,yorke.co
+cus_WL00076,hollis,billing@hollis.net,Hollis Financial,hollis.net

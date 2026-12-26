@@ -1,0 +1,421 @@
+hs_contact_id,company_key,email,first_name,last_name,job_title,lead_status,lifecycle_stage,created_date,original_source
+HSC-00001,riverbank,omar.andersen@riverbank.com,Omar,Andersen,Head of Cloud Infrastructure,Qualified,SQL,2026-11-26,Apollo
+HSC-00002,oakline,avery.patel@oakline.com,Avery,Patel,,Qualified,SQL,2026-11-21,Apollo
+HSC-00003,stackwell,morgan.walsh@stackwell.dev,Morgan,Walsh,IT Support Associate,Qualified,SQL,2026-11-07,Paid Search
+HSC-00004,mintclear,skyler.garcia@mintclear.com,Skyler,Garcia,Facilities Coordinator,Qualified,SQL,2026-11-06,Webinar
+HSC-00005,jensen,priya.novak@jensen.dev,Priya,Novak,Facilities Coordinator,Qualified,SQL,2026-11-16,Webinar
+HSC-00006,kowalski,casey.silva@kowalski.net,Casey,Silva,IT Helpdesk Technician,Qualified,SQL,2026-11-23,Direct
+HSC-00007,lennox,aisha.walsh@lennox.dev,Aisha,Walsh,Office Manager,Qualified,SQL,2026-11-23,Webinar
+HSC-00008,maddox,quinn.berg@maddox.net,Quinn,Berg,,Qualified,SQL,2026-11-21,Direct
+HSC-00009,navarro,priya.patel@navarro.dev,Priya,Patel,Director of Information Security,Qualified,SQL,2026-11-07,Organic
+HSC-00010,ortega,hayden.khan@ortega.co,Hayden,Khan,Director of Information Security,Qualified,SQL,2026-11-13,Apollo
+HSC-00011,paredes,parker.berg@paredes.net,Parker,Berg,Head of Cloud Infrastructure,Qualified,SQL,2026-11-19,Apollo
+HSC-00012,quintero,quinn.garcia@quintero.co,Quinn,Garcia,,Qualified,SQL,2026-11-05,Paid Search
+HSC-00013,ramos,jamie.ibrahim@ramos.net,Jamie,Ibrahim,IT Helpdesk Technician,Qualified,SQL,2026-11-17,Organic
+HSC-00014,salazar,leah.patel@salazar.io,Leah,Patel,Facilities Coordinator,Qualified,SQL,2026-11-15,Direct
+HSC-00015,torres,cameron.costa@torres.com,Cameron,Costa,Office Manager,Qualified,SQL,2026-11-15,Webinar
+HSC-00016,ueda,parker.novak@ueda.net,Parker,Novak,Office Manager,Qualified,SQL,2026-11-26,Apollo
+HSC-00017,valdez,quinn.berg@valdez.io,Quinn,Berg,Head of Cloud Infrastructure,Qualified,SQL,2026-11-01,Webinar
+HSC-00018,walsh,avery.rossi@walsh.co,Avery,Rossi,VP of Security,Qualified,SQL,2026-11-21,Apollo
+HSC-00019,xu,sam.andersen@xu.dev,Sam,Andersen,Facilities Coordinator,Qualified,SQL,2026-11-27,Direct
+HSC-00020,youngblood,omar.garcia@youngblood.com,Omar,Garcia,VP of Infrastructure,Qualified,SQL,2026-11-26,Organic
+HSC-00021,zimmerman,taylor.kim@zimmerman.dev,Taylor,Kim,IT Helpdesk Technician,Qualified,SQL,2026-11-03,Paid Search
+HSC-00022,arcadia,omar.murphy@arcadia.net,Omar,Murphy,Director of Information Security,Qualified,SQL,2026-11-11,Apollo
+HSC-00023,bellwether,quinn.andersen@bellwether.net,Quinn,Andersen,,Qualified,SQL,2026-11-24,Apollo
+HSC-00024,crosswind,riley.brooks@crosswind.dev,Riley,Brooks,,Qualified,SQL,2026-11-28,Direct
+HSC-00025,dawnstar,quinn.nguyen@dawnstar.co,Quinn,Nguyen,VP of Infrastructure,Qualified,SQL,2026-11-25,Apollo
+HSC-00026,eastwind,drew.berg@eastwind.co,Drew,Berg,Technical Recruiter,Qualified,SQL,2026-11-13,Paid Search
+HSC-00027,foxfire,skyler.brooks@foxfire.co,Skyler,Brooks,Desktop Support Specialist,Qualified,SQL,2026-11-28,Organic
+HSC-00028,greyhaven,avery.murphy@greyhaven.com,Avery,Murphy,Director of Information Security,Qualified,SQL,2026-11-16,Direct
+HSC-00029,hartwell,leah.ibrahim@hartwell.io,Leah,Ibrahim,Office Manager,Qualified,SQL,2026-11-24,Apollo
+HSC-00030,ironclad,sam.silva@ironclad.co,Sam,Silva,Director of Information Security,Qualified,SQL,2026-11-28,Webinar
+HSC-00031,jadeite,aisha.costa@jadeite.net,Aisha,Costa,Office Manager,Qualified,SQL,2026-11-07,Webinar
+HSC-00032,kindling,omar.nguyen@kindling.co,Omar,Nguyen,Head of Cloud Infrastructure,Qualified,SQL,2026-11-12,Direct
+HSC-00033,lowell,morgan.andersen@lowell.com,Morgan,Andersen,CISO,Qualified,SQL,2026-11-24,Webinar
+HSC-00034,moonridge,jonah.novak@moonridge.co,Jonah,Novak,Director of Information Security,Qualified,SQL,2026-11-11,Webinar
+HSC-00035,northstarx,parker.berg@northstarx.io,Parker,Berg,,Qualified,SQL,2026-11-25,Direct
+HSC-00036,oakenshield,jamie.silva@oakenshield.com,Jamie,Silva,CISO,Qualified,SQL,2026-11-19,Direct
+HSC-00037,peregrine,jordan.brooks@peregrine.dev,Jordan,Brooks,IT Helpdesk Technician,Qualified,SQL,2026-11-05,Direct
+HSC-00038,quietwater,priya.berg@quietwater.co,Priya,Berg,Director of Information Security,Qualified,SQL,2026-11-13,Webinar
+HSC-00039,rookery,sam.berg@rookery.net,Sam,Berg,Office Manager,Qualified,SQL,2026-11-07,Paid Search
+HSC-00040,starling,cameron.ibrahim@starling.co,Cameron,Ibrahim,VP of Infrastructure,Qualified,SQL,2026-11-21,Paid Search
+HSC-00041,twinleaf,casey.kim@twinleaf.net,Casey,Kim,Facilities Coordinator,Qualified,SQL,2026-11-22,Organic
+HSC-00042,umbrella,jordan.walsh@umbrella.dev,Jordan,Walsh,Head of Cloud Infrastructure,Qualified,SQL,2026-11-01,Organic
+HSC-00043,vanguard,sam.berg@vanguard.co,Sam,Berg,Director of Information Security,Qualified,SQL,2026-11-10,Organic
+HSC-00044,windermere,jamie.garcia@windermere.io,Jamie,Garcia,CISO,Qualified,SQL,2026-11-15,Apollo
+HSC-00045,yellowstone,nina.nguyen@yellowstone.com,Nina,Nguyen,IT Helpdesk Technician,Qualified,SQL,2026-11-06,Webinar
+HSC-00046,zenith,reese.singh@zenith.com,Reese,Singh,Head of Cloud Infrastructure,Qualified,SQL,2026-11-04,Direct
+HSC-00047,afterglow,parker.walsh@afterglow.dev,Parker,Walsh,VP of Security,Qualified,SQL,2026-11-24,Webinar
+HSC-00048,bricklane,riley.brooks@bricklane.io,Riley,Brooks,Director of Information Security,Qualified,SQL,2026-11-28,Apollo
+HSC-00049,cloudmere,parker.walsh@cloudmere.co,Parker,Walsh,Technical Recruiter,Qualified,SQL,2026-11-06,Direct
+HSC-00050,deepwell,jamie.murphy@deepwell.net,Jamie,Murphy,IT Support Associate,Qualified,SQL,2026-11-17,Webinar
+HSC-00051,eastbrook,quinn.murphy@eastbrook.net,Quinn,Murphy,Head of Cloud Infrastructure,Qualified,SQL,2026-11-01,Webinar
+HSC-00052,foxhollow,sam.berg@foxhollow.net,Sam,Berg,,Qualified,SQL,2026-11-20,Organic
+HSC-00053,glasswing,nina.silva@glasswing.net,Nina,Silva,Technical Recruiter,Qualified,SQL,2026-11-30,Webinar
+HSC-00054,honeywellx,hayden.ibrahim@honeywellx.dev,Hayden,Ibrahim,CISO,Qualified,SQL,2026-11-19,Paid Search
+HSC-00055,inkblot,jamie.ibrahim@inkblot.co,Jamie,Ibrahim,IT Support Associate,Qualified,SQL,2026-11-12,Apollo
+HSC-00056,jollyroger,reese.singh@jollyroger.io,Reese,Singh,Director of Information Security,Qualified,SQL,2026-11-14,Organic
+HSC-00057,kingfisher,mateo.costa@kingfisher.io,Mateo,Costa,Desktop Support Specialist,Qualified,SQL,2026-11-15,Organic
+HSC-00058,longbow,aisha.kim@longbow.dev,Aisha,Kim,IT Support Associate,Qualified,SQL,2026-11-13,Paid Search
+HSC-00059,mistvale,avery.singh@mistvale.dev,Avery,Singh,Help Desk Analyst,Qualified,SQL,2026-11-09,Direct
+HSC-00060,nightwatch,jamie.garcia@nightwatch.co,Jamie,Garcia,IT Support Associate,Qualified,SQL,2026-11-23,Organic
+HSC-00061,openlane,skyler.costa@openlane.co,Skyler,Costa,Facilities Coordinator,Qualified,SQL,2026-11-25,Paid Search
+HSC-00062,paperkite,drew.garcia@paperkite.co,Drew,Garcia,VP of Security,Qualified,SQL,2026-11-25,Direct
+HSC-00063,quickbeam,cameron.costa@quickbeam.dev,Cameron,Costa,Head of Cloud Infrastructure,Qualified,SQL,2026-11-15,Apollo
+HSC-00064,rainier,riley.patel@rainier.net,Riley,Patel,CISO,Qualified,SQL,2026-11-15,Paid Search
+HSC-00065,snowline,priya.ibrahim@snowline.net,Priya,Ibrahim,IT Helpdesk Technician,Qualified,SQL,2026-11-13,Webinar
+HSC-00066,thunderbay,riley.berg@thunderbay.co,Riley,Berg,CISO,Qualified,SQL,2026-11-02,Apollo
+HSC-00067,ultraviolet,taylor.brooks@ultraviolet.co,Taylor,Brooks,Help Desk Analyst,Qualified,SQL,2026-11-11,Webinar
+HSC-00068,voltara,skyler.ibrahim@voltara.com,Skyler,Ibrahim,VP of Security,Qualified,SQL,2026-11-03,Direct
+HSC-00069,whitecliff,jonah.khan@whitecliff.com,Jonah,Khan,Office Manager,Qualified,SQL,2026-11-23,Organic
+HSC-00070,yonder,skyler.rossi@yonder.io,Skyler,Rossi,Head of Cloud Infrastructure,Qualified,SQL,2026-11-27,Organic
+HSC-00071,zincworks,alex.kim@zincworks.net,Alex,Kim,VP of Infrastructure,Qualified,SQL,2026-11-06,Paid Search
+HSC-00072,aeroledger,omar.berg@aeroledger.com,Omar,Berg,VP of Security,Qualified,SQL,2026-11-06,Paid Search
+HSC-00073,bankwell,jonah.rossi@bankwell.co,Jonah,Rossi,Office Manager,Qualified,SQL,2026-11-05,Apollo
+HSC-00074,cardinalpay,casey.murphy@cardinalpay.net,Casey,Murphy,CISO,Qualified,SQL,2026-11-23,Direct
+HSC-00075,dollarhive,riley.ibrahim@dollarhive.io,Riley,Ibrahim,CISO,Qualified,SQL,2026-11-23,Direct
+HSC-00076,equitylane,priya.kim@equitylane.com,Priya,Kim,IT Support Associate,Qualified,SQL,2026-11-13,Apollo
+HSC-00077,fundora,hayden.patel@fundora.co,Hayden,Patel,CISO,Qualified,SQL,2026-11-20,Paid Search
+HSC-00078,gridmint,reese.murphy@gridmint.io,Reese,Murphy,Director of Information Security,Qualified,SQL,2026-11-30,Apollo
+HSC-00079,helixpay,avery.murphy@helixpay.com,Avery,Murphy,CISO,Qualified,SQL,2026-11-03,Webinar
+HSC-00080,invoicely,alex.nguyen@invoicely.co,Alex,Nguyen,Director of Information Security,Qualified,SQL,2026-11-11,Paid Search
+HSC-00081,jetledger,avery.kim@jetledger.net,Avery,Kim,Help Desk Analyst,Qualified,SQL,2026-11-26,Organic
+HSC-00082,kitebank,diego.singh@kitebank.net,Diego,Singh,Desktop Support Specialist,Qualified,SQL,2026-11-02,Direct
+HSC-00083,lendora,taylor.silva@lendora.com,Taylor,Silva,Facilities Coordinator,Qualified,SQL,2026-11-11,Organic
+HSC-00084,mintpath,mateo.murphy@mintpath.io,Mateo,Murphy,Facilities Coordinator,Qualified,SQL,2026-11-30,Webinar
+HSC-00085,novapay,parker.kim@novapay.co,Parker,Kim,Director of Information Security,Qualified,SQL,2026-11-08,Paid Search
+HSC-00086,openledger,drew.silva@openledger.net,Drew,Silva,CISO,Qualified,SQL,2026-11-06,Webinar
+HSC-00087,paynest,priya.silva@paynest.io,Priya,Silva,Desktop Support Specialist,Qualified,SQL,2026-11-01,Organic
+HSC-00088,quickclear,hayden.khan@quickclear.net,Hayden,Khan,Help Desk Analyst,Qualified,SQL,2026-11-03,Apollo
+HSC-00089,riskora,priya.novak@riskora.net,Priya,Novak,VP of Security,Qualified,SQL,2026-11-02,Organic
+HSC-00090,spendwise,parker.andersen@spendwise.io,Parker,Andersen,Technical Recruiter,Qualified,SQL,2026-11-25,Webinar
+HSC-00091,trustlyx,taylor.singh@trustlyx.dev,Taylor,Singh,VP of Security,Qualified,SQL,2026-11-09,Direct
+HSC-00092,upliftpay,cameron.berg@upliftpay.io,Cameron,Berg,,Qualified,SQL,2026-11-22,Organic
+HSC-00093,vaultly,cameron.singh@vaultly.com,Cameron,Singh,,Qualified,SQL,2026-11-21,Apollo
+HSC-00094,wiremint,jonah.walsh@wiremint.co,Jonah,Walsh,IT Helpdesk Technician,Qualified,SQL,2026-11-03,Paid Search
+HSC-00095,yieldly,mateo.ibrahim@yieldly.co,Mateo,Ibrahim,Facilities Coordinator,Qualified,SQL,2026-11-13,Organic
+HSC-00096,apploy,nina.nguyen@apploy.co,Nina,Nguyen,CISO,Qualified,SQL,2026-11-08,Direct
+HSC-00097,buildora,taylor.andersen@buildora.io,Taylor,Andersen,IT Support Associate,Qualified,SQL,2026-11-08,Webinar
+HSC-00098,cloudnest,avery.garcia@cloudnest.io,Avery,Garcia,Head of Cloud Infrastructure,Qualified,SQL,2026-11-02,Apollo
+HSC-00099,deployly,skyler.andersen@deployly.io,Skyler,Andersen,Head of Cloud Infrastructure,Qualified,SQL,2026-11-07,Webinar
+HSC-00100,edgekit,riley.patel@edgekit.co,Riley,Patel,IT Support Associate,Qualified,SQL,2026-11-08,Direct
+HSC-00101,riverbank,hayden.silva@riverbank.com,Hayden,Silva,VP of Infrastructure,Qualified,SQL,2026-11-05,Apollo
+HSC-00102,oakline,priya.patel@oakline.com,Priya,Patel,,Qualified,SQL,2026-11-17,Webinar
+HSC-00103,stackwell,priya.andersen@stackwell.dev,Priya,Andersen,CISO,Qualified,SQL,2026-11-25,Organic
+HSC-00104,mintclear,diego.silva@mintclear.com,Diego,Silva,Director of Information Security,Qualified,SQL,2026-11-11,Organic
+HSC-00105,jensen,omar.patel@jensen.dev,Omar,Patel,Help Desk Analyst,Qualified,SQL,2026-11-30,Organic
+HSC-00106,kowalski,jonah.khan@kowalski.net,Jonah,Khan,Desktop Support Specialist,Qualified,SQL,2026-11-20,Direct
+HSC-00107,lennox,cameron.singh@lennox.dev,Cameron,Singh,Help Desk Analyst,Qualified,SQL,2026-11-15,Paid Search
+HSC-00108,maddox,sam.walsh@maddox.net,Sam,Walsh,Director of Information Security,Qualified,SQL,2026-11-03,Paid Search
+HSC-00109,navarro,priya.brooks@navarro.dev,Priya,Brooks,Head of Cloud Infrastructure,Qualified,SQL,2026-11-07,Paid Search
+HSC-00110,ortega,casey.murphy@ortega.co,Casey,Murphy,Facilities Coordinator,Qualified,SQL,2026-11-08,Paid Search
+HSC-00111,paredes,parker.ibrahim@paredes.net,Parker,Ibrahim,Head of Cloud Infrastructure,Qualified,SQL,2026-11-10,Organic
+HSC-00112,quintero,avery.costa@quintero.co,Avery,Costa,Technical Recruiter,Qualified,SQL,2026-11-06,Organic
+HSC-00113,ramos,jamie.andersen@ramos.net,Jamie,Andersen,Office Manager,Qualified,SQL,2026-11-19,Organic
+HSC-00114,salazar,quinn.walsh@salazar.io,Quinn,Walsh,IT Helpdesk Technician,Qualified,SQL,2026-11-03,Webinar
+HSC-00115,torres,reese.singh@torres.com,Reese,Singh,Office Manager,Qualified,SQL,2026-11-16,Webinar
+HSC-00116,ueda,nina.costa@ueda.net,Nina,Costa,Head of Cloud Infrastructure,Qualified,SQL,2026-11-25,Webinar
+HSC-00117,valdez,alex.berg@valdez.io,Alex,Berg,VP of Security,Qualified,SQL,2026-11-14,Apollo
+HSC-00118,walsh,mateo.brooks@walsh.co,Mateo,Brooks,IT Support Associate,Qualified,SQL,2026-11-18,Organic
+HSC-00119,xu,quinn.berg@xu.dev,Quinn,Berg,VP of Infrastructure,Qualified,SQL,2026-11-15,Webinar
+HSC-00120,youngblood,jamie.berg@youngblood.com,Jamie,Berg,Technical Recruiter,Qualified,SQL,2026-11-18,Webinar
+HSC-00121,zimmerman,sam.silva@zimmerman.dev,Sam,Silva,IT Support Associate,Qualified,SQL,2026-11-05,Webinar
+HSC-00122,arcadia,riley.brooks@arcadia.net,Riley,Brooks,Director of Information Security,Qualified,SQL,2026-11-30,Paid Search
+HSC-00123,bellwether,alex.novak@bellwether.net,Alex,Novak,Desktop Support Specialist,Qualified,SQL,2026-11-16,Webinar
+HSC-00124,crosswind,reese.novak@crosswind.dev,Reese,Novak,Office Manager,Qualified,SQL,2026-11-13,Apollo
+HSC-00125,dawnstar,priya.garcia@dawnstar.co,Priya,Garcia,CISO,Qualified,SQL,2026-11-14,Paid Search
+HSC-00126,eastwind,reese.singh@eastwind.co,Reese,Singh,,Qualified,SQL,2026-11-07,Webinar
+HSC-00127,foxfire,quinn.novak@foxfire.co,Quinn,Novak,IT Support Associate,Qualified,SQL,2026-11-17,Webinar
+HSC-00128,greyhaven,priya.novak@greyhaven.com,Priya,Novak,CISO,Qualified,SQL,2026-11-23,Webinar
+HSC-00129,hartwell,parker.khan@hartwell.io,Parker,Khan,Office Manager,Qualified,SQL,2026-11-08,Paid Search
+HSC-00130,ironclad,drew.nguyen@ironclad.co,Drew,Nguyen,Help Desk Analyst,Qualified,SQL,2026-11-23,Organic
+HSC-00131,jadeite,quinn.ibrahim@jadeite.net,Quinn,Ibrahim,Head of Cloud Infrastructure,Qualified,SQL,2026-11-22,Apollo
+HSC-00132,kindling,avery.singh@kindling.co,Avery,Singh,VP of Security,Qualified,SQL,2026-11-01,Paid Search
+HSC-00133,lowell,priya.berg@lowell.com,Priya,Berg,IT Support Associate,Qualified,SQL,2026-11-13,Direct
+HSC-00134,moonridge,sam.murphy@moonridge.co,Sam,Murphy,Desktop Support Specialist,Qualified,SQL,2026-11-29,Organic
+HSC-00135,northstarx,parker.rossi@northstarx.io,Parker,Rossi,VP of Infrastructure,Qualified,SQL,2026-11-23,Direct
+HSC-00136,oakenshield,omar.berg@oakenshield.com,Omar,Berg,VP of Infrastructure,Qualified,SQL,2026-11-19,Webinar
+HSC-00137,peregrine,diego.garcia@peregrine.dev,Diego,Garcia,Help Desk Analyst,Qualified,SQL,2026-11-04,Direct
+HSC-00138,quietwater,drew.brooks@quietwater.co,Drew,Brooks,IT Support Associate,Qualified,SQL,2026-11-09,Organic
+HSC-00139,rookery,diego.berg@rookery.net,Diego,Berg,VP of Infrastructure,Qualified,SQL,2026-11-23,Paid Search
+HSC-00140,starling,casey.walsh@starling.co,Casey,Walsh,VP of Security,Qualified,SQL,2026-11-01,Paid Search
+HSC-00141,twinleaf,aisha.costa@twinleaf.net,Aisha,Costa,Desktop Support Specialist,Qualified,SQL,2026-11-17,Apollo
+HSC-00142,umbrella,diego.costa@umbrella.dev,Diego,Costa,Head of Cloud Infrastructure,Qualified,SQL,2026-11-06,Apollo
+HSC-00143,vanguard,casey.brooks@vanguard.co,Casey,Brooks,Office Manager,Qualified,SQL,2026-11-07,Organic
+HSC-00144,windermere,nina.kim@windermere.io,Nina,Kim,Technical Recruiter,Qualified,SQL,2026-11-15,Organic
+HSC-00145,yellowstone,casey.murphy@yellowstone.com,Casey,Murphy,IT Support Associate,Qualified,SQL,2026-11-02,Organic
+HSC-00146,zenith,riley.rossi@zenith.com,Riley,Rossi,Desktop Support Specialist,Qualified,SQL,2026-11-29,Webinar
+HSC-00147,afterglow,priya.kim@afterglow.dev,Priya,Kim,Help Desk Analyst,Qualified,SQL,2026-11-28,Organic
+HSC-00148,bricklane,sam.andersen@bricklane.io,Sam,Andersen,Desktop Support Specialist,Qualified,SQL,2026-11-03,Paid Search
+HSC-00149,cloudmere,quinn.garcia@cloudmere.co,Quinn,Garcia,CISO,Qualified,SQL,2026-11-11,Direct
+HSC-00150,deepwell,avery.walsh@deepwell.net,Avery,Walsh,Help Desk Analyst,Qualified,SQL,2026-11-16,Paid Search
+HSC-00151,eastbrook,alex.patel@eastbrook.net,Alex,Patel,,Qualified,SQL,2026-11-09,Paid Search
+HSC-00152,foxhollow,jonah.patel@foxhollow.net,Jonah,Patel,Director of Information Security,Qualified,SQL,2026-11-04,Direct
+HSC-00153,glasswing,alex.berg@glasswing.net,Alex,Berg,Facilities Coordinator,Qualified,SQL,2026-11-20,Apollo
+HSC-00154,honeywellx,skyler.walsh@honeywellx.dev,Skyler,Walsh,IT Helpdesk Technician,Qualified,SQL,2026-11-25,Direct
+HSC-00155,inkblot,parker.silva@inkblot.co,Parker,Silva,Help Desk Analyst,Qualified,SQL,2026-11-12,Apollo
+HSC-00156,jollyroger,cameron.khan@jollyroger.io,Cameron,Khan,Help Desk Analyst,Qualified,SQL,2026-11-12,Webinar
+HSC-00157,kingfisher,reese.patel@kingfisher.io,Reese,Patel,IT Helpdesk Technician,Qualified,SQL,2026-11-12,Paid Search
+HSC-00158,longbow,alex.ibrahim@longbow.dev,Alex,Ibrahim,IT Support Associate,Qualified,SQL,2026-11-28,Webinar
+HSC-00159,mistvale,diego.brooks@mistvale.dev,Diego,Brooks,Technical Recruiter,Qualified,SQL,2026-11-01,Paid Search
+HSC-00160,nightwatch,nina.rossi@nightwatch.co,Nina,Rossi,,Qualified,SQL,2026-11-23,Organic
+HSC-00161,openlane,drew.ibrahim@openlane.co,Drew,Ibrahim,Help Desk Analyst,Qualified,SQL,2026-11-20,Webinar
+HSC-00162,paperkite,nina.costa@paperkite.co,Nina,Costa,Director of Information Security,Qualified,SQL,2026-11-22,Paid Search
+HSC-00163,quickbeam,priya.silva@quickbeam.dev,Priya,Silva,Help Desk Analyst,Qualified,SQL,2026-11-01,Apollo
+HSC-00164,rainier,jordan.silva@rainier.net,Jordan,Silva,Office Manager,Qualified,SQL,2026-11-22,Organic
+HSC-00165,snowline,mateo.walsh@snowline.net,Mateo,Walsh,IT Support Associate,Qualified,SQL,2026-11-13,Direct
+HSC-00166,thunderbay,sam.novak@thunderbay.co,Sam,Novak,Office Manager,Qualified,SQL,2026-11-14,Paid Search
+HSC-00167,ultraviolet,diego.berg@ultraviolet.co,Diego,Berg,Technical Recruiter,Qualified,SQL,2026-11-10,Organic
+HSC-00168,voltara,aisha.brooks@voltara.com,Aisha,Brooks,Facilities Coordinator,Qualified,SQL,2026-11-28,Direct
+HSC-00169,whitecliff,aisha.patel@whitecliff.com,Aisha,Patel,Office Manager,Qualified,SQL,2026-11-05,Paid Search
+HSC-00170,yonder,jamie.ibrahim@yonder.io,Jamie,Ibrahim,Office Manager,Qualified,SQL,2026-11-06,Paid Search
+HSC-00171,zincworks,skyler.khan@zincworks.net,Skyler,Khan,Director of Information Security,Qualified,SQL,2026-11-08,Organic
+HSC-00172,aeroledger,jonah.garcia@aeroledger.com,Jonah,Garcia,Desktop Support Specialist,Qualified,SQL,2026-11-04,Paid Search
+HSC-00173,bankwell,casey.silva@bankwell.co,Casey,Silva,Desktop Support Specialist,Qualified,SQL,2026-11-29,Apollo
+HSC-00174,cardinalpay,avery.rossi@cardinalpay.net,Avery,Rossi,Office Manager,Qualified,SQL,2026-11-22,Paid Search
+HSC-00175,dollarhive,jonah.brooks@dollarhive.io,Jonah,Brooks,Facilities Coordinator,Qualified,SQL,2026-11-30,Webinar
+HSC-00176,equitylane,sam.silva@equitylane.com,Sam,Silva,Director of Information Security,Qualified,SQL,2026-11-28,Direct
+HSC-00177,fundora,mateo.garcia@fundora.co,Mateo,Garcia,IT Helpdesk Technician,Qualified,SQL,2026-11-21,Webinar
+HSC-00178,gridmint,aisha.berg@gridmint.io,Aisha,Berg,Help Desk Analyst,Qualified,SQL,2026-11-21,Direct
+HSC-00179,helixpay,parker.khan@helixpay.com,Parker,Khan,VP of Infrastructure,Qualified,SQL,2026-11-08,Paid Search
+HSC-00180,invoicely,jamie.garcia@invoicely.co,Jamie,Garcia,VP of Security,Qualified,SQL,2026-11-04,Apollo
+HSC-00181,jetledger,diego.murphy@jetledger.net,Diego,Murphy,VP of Security,Qualified,SQL,2026-11-24,Direct
+HSC-00182,kitebank,drew.brooks@kitebank.net,Drew,Brooks,IT Helpdesk Technician,Qualified,SQL,2026-11-28,Webinar
+HSC-00183,lendora,leah.nguyen@lendora.com,Leah,Nguyen,CISO,Qualified,SQL,2026-11-10,Direct
+HSC-00184,mintpath,omar.murphy@mintpath.io,Omar,Murphy,Desktop Support Specialist,Qualified,SQL,2026-11-28,Webinar
+HSC-00185,novapay,cameron.novak@novapay.co,Cameron,Novak,Help Desk Analyst,Qualified,SQL,2026-11-26,Organic
+HSC-00186,openledger,nina.khan@openledger.net,Nina,Khan,Desktop Support Specialist,Qualified,SQL,2026-11-04,Paid Search
+HSC-00187,paynest,omar.ibrahim@paynest.io,Omar,Ibrahim,Head of Cloud Infrastructure,Qualified,SQL,2026-11-11,Apollo
+HSC-00188,quickclear,avery.walsh@quickclear.net,Avery,Walsh,Office Manager,Qualified,SQL,2026-11-22,Organic
+HSC-00189,riskora,mateo.andersen@riskora.net,Mateo,Andersen,IT Support Associate,Qualified,SQL,2026-11-05,Paid Search
+HSC-00190,spendwise,mateo.silva@spendwise.io,Mateo,Silva,Facilities Coordinator,Qualified,SQL,2026-11-10,Paid Search
+HSC-00191,trustlyx,quinn.walsh@trustlyx.dev,Quinn,Walsh,Director of Information Security,Qualified,SQL,2026-11-21,Webinar
+HSC-00192,upliftpay,jamie.berg@upliftpay.io,Jamie,Berg,,Qualified,SQL,2026-11-02,Apollo
+HSC-00193,vaultly,morgan.murphy@vaultly.com,Morgan,Murphy,IT Support Associate,Qualified,SQL,2026-11-28,Organic
+HSC-00194,wiremint,aisha.patel@wiremint.co,Aisha,Patel,,Qualified,SQL,2026-11-30,Organic
+HSC-00195,yieldly,skyler.berg@yieldly.co,Skyler,Berg,Help Desk Analyst,Qualified,SQL,2026-11-10,Organic
+HSC-00196,apploy,alex.berg@apploy.co,Alex,Berg,Desktop Support Specialist,Qualified,SQL,2026-11-11,Webinar
+HSC-00197,buildora,drew.berg@buildora.io,Drew,Berg,VP of Security,Qualified,SQL,2026-11-13,Direct
+HSC-00198,cloudnest,diego.andersen@cloudnest.io,Diego,Andersen,IT Support Associate,Qualified,SQL,2026-11-10,Organic
+HSC-00199,deployly,aisha.berg@deployly.io,Aisha,Berg,Head of Cloud Infrastructure,Qualified,SQL,2026-11-04,Apollo
+HSC-00200,edgekit,leah.patel@edgekit.co,Leah,Patel,IT Support Associate,Qualified,SQL,2026-11-28,Apollo
+HSC-00201,riverbank,hayden.singh@riverbank.com,Hayden,Singh,Head of Cloud Infrastructure,Qualified,SQL,2026-11-19,Webinar
+HSC-00202,oakline,aisha.walsh@oakline.com,Aisha,Walsh,Head of Cloud Infrastructure,Qualified,SQL,2026-11-10,Organic
+HSC-00203,stackwell,riley.murphy@stackwell.dev,Riley,Murphy,Help Desk Analyst,Qualified,SQL,2026-11-24,Paid Search
+HSC-00204,mintclear,drew.kim@mintclear.com,Drew,Kim,,Qualified,SQL,2026-11-22,Organic
+HSC-00205,jensen,reese.costa@jensen.dev,Reese,Costa,Head of Cloud Infrastructure,Qualified,SQL,2026-11-22,Paid Search
+HSC-00206,kowalski,taylor.novak@kowalski.net,Taylor,Novak,Head of Cloud Infrastructure,Qualified,SQL,2026-11-16,Paid Search
+HSC-00207,lennox,taylor.silva@lennox.dev,Taylor,Silva,Desktop Support Specialist,Qualified,SQL,2026-11-19,Organic
+HSC-00208,maddox,priya.berg@maddox.net,Priya,Berg,CISO,Qualified,SQL,2026-11-08,Paid Search
+HSC-00209,navarro,avery.berg@navarro.dev,Avery,Berg,VP of Infrastructure,Qualified,SQL,2026-11-16,Direct
+HSC-00210,ortega,casey.berg@ortega.co,Casey,Berg,IT Support Associate,Qualified,SQL,2026-11-25,Paid Search
+HSC-00211,paredes,hayden.berg@paredes.net,Hayden,Berg,Help Desk Analyst,Qualified,SQL,2026-11-09,Webinar
+HSC-00212,quintero,drew.nguyen@quintero.co,Drew,Nguyen,VP of Security,Qualified,SQL,2026-11-04,Paid Search
+HSC-00213,ramos,taylor.walsh@ramos.net,Taylor,Walsh,Help Desk Analyst,Qualified,SQL,2026-11-21,Direct
+HSC-00214,salazar,avery.nguyen@salazar.io,Avery,Nguyen,Technical Recruiter,Qualified,SQL,2026-11-19,Direct
+HSC-00215,torres,skyler.rossi@torres.com,Skyler,Rossi,IT Support Associate,Qualified,SQL,2026-11-23,Paid Search
+HSC-00216,ueda,leah.singh@ueda.net,Leah,Singh,Office Manager,Qualified,SQL,2026-11-13,Webinar
+HSC-00217,valdez,jamie.brooks@valdez.io,Jamie,Brooks,IT Helpdesk Technician,Qualified,SQL,2026-11-04,Paid Search
+HSC-00218,walsh,aisha.singh@walsh.co,Aisha,Singh,IT Support Associate,Qualified,SQL,2026-11-13,Paid Search
+HSC-00219,xu,reese.walsh@xu.dev,Reese,Walsh,Facilities Coordinator,Qualified,SQL,2026-11-03,Direct
+HSC-00220,youngblood,omar.kim@youngblood.com,Omar,Kim,,Qualified,SQL,2026-11-25,Organic
+HSC-00221,zimmerman,jonah.kim@zimmerman.dev,Jonah,Kim,Technical Recruiter,Qualified,SQL,2026-11-06,Organic
+HSC-00222,arcadia,alex.ibrahim@arcadia.net,Alex,Ibrahim,IT Helpdesk Technician,Qualified,SQL,2026-11-26,Paid Search
+HSC-00223,bellwether,jordan.brooks@bellwether.net,Jordan,Brooks,Director of Information Security,Qualified,SQL,2026-11-19,Organic
+HSC-00224,crosswind,sam.rossi@crosswind.dev,Sam,Rossi,,Qualified,SQL,2026-11-28,Paid Search
+HSC-00225,dawnstar,sam.kim@dawnstar.co,Sam,Kim,VP of Infrastructure,Qualified,SQL,2026-11-17,Apollo
+HSC-00226,eastwind,omar.singh@eastwind.co,Omar,Singh,Help Desk Analyst,Qualified,SQL,2026-11-14,Paid Search
+HSC-00227,foxfire,avery.andersen@foxfire.co,Avery,Andersen,Facilities Coordinator,Qualified,SQL,2026-11-02,Apollo
+HSC-00228,greyhaven,jonah.ibrahim@greyhaven.com,Jonah,Ibrahim,Technical Recruiter,Qualified,SQL,2026-11-05,Webinar
+HSC-00229,hartwell,aisha.silva@hartwell.io,Aisha,Silva,IT Helpdesk Technician,Qualified,SQL,2026-11-17,Direct
+HSC-00230,ironclad,omar.murphy@ironclad.co,Omar,Murphy,VP of Security,Qualified,SQL,2026-11-23,Paid Search
+HSC-00231,jadeite,avery.patel@jadeite.net,Avery,Patel,Head of Cloud Infrastructure,Qualified,SQL,2026-11-07,Apollo
+HSC-00232,kindling,riley.brooks@kindling.co,Riley,Brooks,Facilities Coordinator,Qualified,SQL,2026-11-20,Organic
+HSC-00233,lowell,leah.novak@lowell.com,Leah,Novak,Head of Cloud Infrastructure,Qualified,SQL,2026-11-09,Direct
+HSC-00234,moonridge,parker.garcia@moonridge.co,Parker,Garcia,VP of Infrastructure,Qualified,SQL,2026-11-18,Apollo
+HSC-00235,northstarx,reese.singh@northstarx.io,Reese,Singh,Office Manager,Qualified,SQL,2026-11-13,Paid Search
+HSC-00236,oakenshield,quinn.costa@oakenshield.com,Quinn,Costa,Head of Cloud Infrastructure,Qualified,SQL,2026-11-23,Direct
+HSC-00237,peregrine,riley.garcia@peregrine.dev,Riley,Garcia,IT Support Associate,Qualified,SQL,2026-11-21,Apollo
+HSC-00238,quietwater,priya.murphy@quietwater.co,Priya,Murphy,IT Helpdesk Technician,Qualified,SQL,2026-11-23,Direct
+HSC-00239,rookery,jonah.singh@rookery.net,Jonah,Singh,Head of Cloud Infrastructure,Qualified,SQL,2026-11-14,Apollo
+HSC-00240,starling,parker.berg@starling.co,Parker,Berg,Technical Recruiter,Qualified,SQL,2026-11-01,Organic
+HSC-00241,twinleaf,sam.rossi@twinleaf.net,Sam,Rossi,Facilities Coordinator,Qualified,SQL,2026-11-04,Paid Search
+HSC-00242,umbrella,jonah.costa@umbrella.dev,Jonah,Costa,IT Helpdesk Technician,Qualified,SQL,2026-11-03,Paid Search
+HSC-00243,vanguard,drew.silva@vanguard.co,Drew,Silva,VP of Infrastructure,Qualified,SQL,2026-11-25,Organic
+HSC-00244,windermere,avery.rossi@windermere.io,Avery,Rossi,VP of Security,Qualified,SQL,2026-11-01,Webinar
+HSC-00245,yellowstone,avery.berg@yellowstone.com,Avery,Berg,,Qualified,SQL,2026-11-04,Paid Search
+HSC-00246,zenith,casey.andersen@zenith.com,Casey,Andersen,,Qualified,SQL,2026-11-19,Webinar
+HSC-00247,afterglow,taylor.novak@afterglow.dev,Taylor,Novak,Technical Recruiter,Qualified,SQL,2026-11-23,Apollo
+HSC-00248,bricklane,omar.rossi@bricklane.io,Omar,Rossi,VP of Security,Qualified,SQL,2026-11-20,Paid Search
+HSC-00249,cloudmere,casey.silva@cloudmere.co,Casey,Silva,Desktop Support Specialist,Qualified,SQL,2026-11-25,Organic
+HSC-00250,deepwell,drew.berg@deepwell.net,Drew,Berg,Technical Recruiter,Qualified,SQL,2026-11-16,Organic
+HSC-00251,eastbrook,quinn.nguyen@eastbrook.net,Quinn,Nguyen,Facilities Coordinator,Qualified,SQL,2026-11-22,Organic
+HSC-00252,foxhollow,jonah.brooks@foxhollow.net,Jonah,Brooks,Desktop Support Specialist,Qualified,SQL,2026-11-05,Direct
+HSC-00253,glasswing,diego.rossi@glasswing.net,Diego,Rossi,IT Support Associate,Qualified,SQL,2026-11-02,Apollo
+HSC-00254,honeywellx,aisha.khan@honeywellx.dev,Aisha,Khan,Technical Recruiter,Qualified,SQL,2026-11-22,Webinar
+HSC-00255,inkblot,aisha.ibrahim@inkblot.co,Aisha,Ibrahim,Office Manager,Qualified,SQL,2026-11-06,Apollo
+HSC-00256,jollyroger,hayden.andersen@jollyroger.io,Hayden,Andersen,Desktop Support Specialist,Qualified,SQL,2026-11-09,Direct
+HSC-00257,kingfisher,aisha.khan@kingfisher.io,Aisha,Khan,Help Desk Analyst,Qualified,SQL,2026-11-10,Paid Search
+HSC-00258,longbow,jamie.costa@longbow.dev,Jamie,Costa,IT Helpdesk Technician,Qualified,SQL,2026-11-25,Paid Search
+HSC-00259,mistvale,priya.garcia@mistvale.dev,Priya,Garcia,IT Support Associate,Qualified,SQL,2026-11-03,Organic
+HSC-00260,nightwatch,sam.singh@nightwatch.co,Sam,Singh,CISO,Qualified,SQL,2026-11-19,Paid Search
+HSC-00261,openlane,diego.andersen@openlane.co,Diego,Andersen,Office Manager,Qualified,SQL,2026-11-18,Paid Search
+HSC-00262,paperkite,parker.brooks@paperkite.co,Parker,Brooks,Office Manager,Qualified,SQL,2026-11-16,Direct
+HSC-00263,quickbeam,jonah.kim@quickbeam.dev,Jonah,Kim,CISO,Qualified,SQL,2026-11-13,Direct
+HSC-00264,rainier,riley.nguyen@rainier.net,Riley,Nguyen,Desktop Support Specialist,Qualified,SQL,2026-11-23,Direct
+HSC-00265,snowline,diego.novak@snowline.net,Diego,Novak,IT Support Associate,Qualified,SQL,2026-11-08,Direct
+HSC-00266,thunderbay,jonah.patel@thunderbay.co,Jonah,Patel,Office Manager,Qualified,SQL,2026-11-20,Organic
+HSC-00267,ultraviolet,jonah.khan@ultraviolet.co,Jonah,Khan,VP of Security,Qualified,SQL,2026-11-06,Apollo
+HSC-00268,voltara,morgan.novak@voltara.com,Morgan,Novak,Desktop Support Specialist,Qualified,SQL,2026-11-02,Webinar
+HSC-00269,whitecliff,reese.singh@whitecliff.com,Reese,Singh,VP of Security,Qualified,SQL,2026-11-12,Apollo
+HSC-00270,yonder,jonah.khan@yonder.io,Jonah,Khan,Facilities Coordinator,Qualified,SQL,2026-11-27,Paid Search
+HSC-00271,zincworks,jamie.andersen@zincworks.net,Jamie,Andersen,VP of Infrastructure,Qualified,SQL,2026-11-16,Apollo
+HSC-00272,aeroledger,riley.nguyen@aeroledger.com,Riley,Nguyen,Help Desk Analyst,Qualified,SQL,2026-11-24,Direct
+HSC-00273,bankwell,reese.murphy@bankwell.co,Reese,Murphy,VP of Infrastructure,Qualified,SQL,2026-11-30,Direct
+HSC-00274,cardinalpay,jordan.ibrahim@cardinalpay.net,Jordan,Ibrahim,Technical Recruiter,Qualified,SQL,2026-11-29,Webinar
+HSC-00275,dollarhive,jordan.novak@dollarhive.io,Jordan,Novak,Technical Recruiter,Qualified,SQL,2026-11-01,Webinar
+HSC-00276,equitylane,cameron.andersen@equitylane.com,Cameron,Andersen,VP of Security,Qualified,SQL,2026-11-12,Paid Search
+HSC-00277,fundora,drew.singh@fundora.co,Drew,Singh,IT Helpdesk Technician,Qualified,SQL,2026-11-13,Paid Search
+HSC-00278,gridmint,taylor.costa@gridmint.io,Taylor,Costa,Director of Information Security,Qualified,SQL,2026-11-16,Paid Search
+HSC-00279,helixpay,nina.brooks@helixpay.com,Nina,Brooks,VP of Security,Qualified,SQL,2026-11-14,Webinar
+HSC-00280,invoicely,alex.brooks@invoicely.co,Alex,Brooks,Help Desk Analyst,Qualified,SQL,2026-11-25,Apollo
+HSC-00281,jetledger,avery.walsh@jetledger.net,Avery,Walsh,IT Helpdesk Technician,Qualified,SQL,2026-11-13,Apollo
+HSC-00282,kitebank,drew.costa@kitebank.net,Drew,Costa,Head of Cloud Infrastructure,Qualified,SQL,2026-11-29,Direct
+HSC-00283,lendora,quinn.kim@lendora.com,Quinn,Kim,Help Desk Analyst,Qualified,SQL,2026-11-15,Webinar
+HSC-00284,mintpath,casey.brooks@mintpath.io,Casey,Brooks,IT Support Associate,Qualified,SQL,2026-11-12,Webinar
+HSC-00285,novapay,alex.novak@novapay.co,Alex,Novak,IT Support Associate,Qualified,SQL,2026-11-29,Organic
+HSC-00286,openledger,taylor.murphy@openledger.net,Taylor,Murphy,CISO,Qualified,SQL,2026-11-10,Organic
+HSC-00287,paynest,reese.costa@paynest.io,Reese,Costa,IT Helpdesk Technician,Qualified,SQL,2026-11-24,Paid Search
+HSC-00288,quickclear,casey.murphy@quickclear.net,Casey,Murphy,Help Desk Analyst,Qualified,SQL,2026-11-16,Apollo
+HSC-00289,riskora,taylor.costa@riskora.net,Taylor,Costa,Facilities Coordinator,Qualified,SQL,2026-11-16,Webinar
+HSC-00290,spendwise,jonah.brooks@spendwise.io,Jonah,Brooks,,Qualified,SQL,2026-11-11,Webinar
+HSC-00291,trustlyx,nina.berg@trustlyx.dev,Nina,Berg,VP of Security,Qualified,SQL,2026-11-05,Paid Search
+HSC-00292,upliftpay,alex.brooks@upliftpay.io,Alex,Brooks,IT Helpdesk Technician,Qualified,SQL,2026-11-05,Direct
+HSC-00293,vaultly,alex.khan@vaultly.com,Alex,Khan,Help Desk Analyst,Qualified,SQL,2026-11-02,Apollo
+HSC-00294,wiremint,parker.nguyen@wiremint.co,Parker,Nguyen,Office Manager,Qualified,SQL,2026-11-14,Apollo
+HSC-00295,yieldly,jamie.walsh@yieldly.co,Jamie,Walsh,,Qualified,SQL,2026-11-03,Webinar
+HSC-00296,apploy,avery.brooks@apploy.co,Avery,Brooks,Facilities Coordinator,Qualified,SQL,2026-11-24,Organic
+HSC-00297,buildora,avery.rossi@buildora.io,Avery,Rossi,VP of Security,Qualified,SQL,2026-11-25,Apollo
+HSC-00298,cloudnest,aisha.khan@cloudnest.io,Aisha,Khan,Desktop Support Specialist,Qualified,SQL,2026-11-22,Organic
+HSC-00299,deployly,skyler.kim@deployly.io,Skyler,Kim,IT Support Associate,Qualified,SQL,2026-11-23,Direct
+HSC-00300,edgekit,mateo.singh@edgekit.co,Mateo,Singh,Technical Recruiter,Qualified,SQL,2026-11-07,Organic
+HSC-00301,riverbank,avery.kim@riverbank.com,Avery,Kim,Desktop Support Specialist,Qualified,SQL,2026-11-05,Paid Search
+HSC-00302,oakline,quinn.murphy@oakline.com,Quinn,Murphy,Head of Cloud Infrastructure,Qualified,SQL,2026-11-30,Webinar
+HSC-00303,stackwell,alex.murphy@stackwell.dev,Alex,Murphy,CISO,Qualified,SQL,2026-11-03,Webinar
+HSC-00304,mintclear,parker.andersen@mintclear.com,Parker,Andersen,Help Desk Analyst,Qualified,SQL,2026-11-23,Organic
+HSC-00305,jensen,avery.silva@jensen.dev,Avery,Silva,Office Manager,Qualified,SQL,2026-11-14,Paid Search
+HSC-00306,kowalski,nina.costa@kowalski.net,Nina,Costa,CISO,Qualified,SQL,2026-11-21,Apollo
+HSC-00307,lennox,taylor.rossi@lennox.dev,Taylor,Rossi,VP of Infrastructure,Qualified,SQL,2026-11-12,Apollo
+HSC-00308,maddox,aisha.costa@maddox.net,Aisha,Costa,IT Helpdesk Technician,Qualified,SQL,2026-11-08,Paid Search
+HSC-00309,navarro,casey.patel@navarro.dev,Casey,Patel,CISO,Qualified,SQL,2026-11-01,Apollo
+HSC-00310,ortega,riley.andersen@ortega.co,Riley,Andersen,VP of Infrastructure,Qualified,SQL,2026-11-16,Direct
+HSC-00311,paredes,taylor.costa@paredes.net,Taylor,Costa,VP of Infrastructure,Qualified,SQL,2026-11-06,Webinar
+HSC-00312,quintero,drew.silva@quintero.co,Drew,Silva,VP of Security,Qualified,SQL,2026-11-10,Paid Search
+HSC-00313,ramos,jonah.nguyen@ramos.net,Jonah,Nguyen,Facilities Coordinator,Qualified,SQL,2026-11-22,Organic
+HSC-00314,salazar,cameron.novak@salazar.io,Cameron,Novak,,Qualified,SQL,2026-11-24,Apollo
+HSC-00315,torres,diego.novak@torres.com,Diego,Novak,Help Desk Analyst,Qualified,SQL,2026-11-08,Apollo
+HSC-00316,ueda,riley.berg@ueda.net,Riley,Berg,VP of Security,Qualified,SQL,2026-11-03,Organic
+HSC-00317,valdez,priya.kim@valdez.io,Priya,Kim,Technical Recruiter,Qualified,SQL,2026-11-02,Organic
+HSC-00318,walsh,riley.ibrahim@walsh.co,Riley,Ibrahim,VP of Security,Qualified,SQL,2026-11-30,Paid Search
+HSC-00319,xu,omar.silva@xu.dev,Omar,Silva,IT Support Associate,Qualified,SQL,2026-11-10,Webinar
+HSC-00320,youngblood,riley.brooks@youngblood.com,Riley,Brooks,Head of Cloud Infrastructure,Qualified,SQL,2026-11-02,Organic
+HSC-00321,zimmerman,parker.rossi@zimmerman.dev,Parker,Rossi,,Qualified,SQL,2026-11-29,Direct
+HSC-00322,arcadia,drew.novak@arcadia.net,Drew,Novak,Help Desk Analyst,Qualified,SQL,2026-11-15,Paid Search
+HSC-00323,bellwether,parker.garcia@bellwether.net,Parker,Garcia,Desktop Support Specialist,Qualified,SQL,2026-11-16,Direct
+HSC-00324,crosswind,nina.nguyen@crosswind.dev,Nina,Nguyen,Technical Recruiter,Qualified,SQL,2026-11-06,Apollo
+HSC-00325,dawnstar,aisha.brooks@dawnstar.co,Aisha,Brooks,CISO,Qualified,SQL,2026-11-10,Direct
+HSC-00326,eastwind,jordan.murphy@eastwind.co,Jordan,Murphy,Desktop Support Specialist,Qualified,SQL,2026-11-24,Webinar
+HSC-00327,foxfire,jonah.garcia@foxfire.co,Jonah,Garcia,Office Manager,Qualified,SQL,2026-11-06,Direct
+HSC-00328,greyhaven,reese.berg@greyhaven.com,Reese,Berg,Technical Recruiter,Qualified,SQL,2026-11-13,Apollo
+HSC-00329,hartwell,riley.singh@hartwell.io,Riley,Singh,Head of Cloud Infrastructure,Qualified,SQL,2026-11-01,Direct
+HSC-00330,ironclad,riley.nguyen@ironclad.co,Riley,Nguyen,,Qualified,SQL,2026-11-29,Direct
+HSC-00331,jadeite,hayden.rossi@jadeite.net,Hayden,Rossi,Director of Information Security,Qualified,SQL,2026-11-10,Apollo
+HSC-00332,kindling,aisha.rossi@kindling.co,Aisha,Rossi,VP of Security,Qualified,SQL,2026-11-18,Organic
+HSC-00333,lowell,avery.patel@lowell.com,Avery,Patel,Director of Information Security,Qualified,SQL,2026-11-18,Apollo
+HSC-00334,moonridge,jordan.brooks@moonridge.co,Jordan,Brooks,VP of Infrastructure,Qualified,SQL,2026-11-29,Organic
+HSC-00335,northstarx,quinn.patel@northstarx.io,Quinn,Patel,Director of Information Security,Qualified,SQL,2026-11-21,Organic
+HSC-00336,oakenshield,omar.kim@oakenshield.com,Omar,Kim,Help Desk Analyst,Qualified,SQL,2026-11-01,Apollo
+HSC-00337,peregrine,priya.novak@peregrine.dev,Priya,Novak,VP of Security,Qualified,SQL,2026-11-11,Direct
+HSC-00338,quietwater,quinn.brooks@quietwater.co,Quinn,Brooks,Technical Recruiter,Qualified,SQL,2026-11-14,Apollo
+HSC-00339,rookery,cameron.patel@rookery.net,Cameron,Patel,CISO,Qualified,SQL,2026-11-21,Apollo
+HSC-00340,starling,avery.rossi@starling.co,Avery,Rossi,VP of Infrastructure,Qualified,SQL,2026-11-06,Paid Search
+HSC-00341,riverbank,omar.kim@riverbank.com,Omar,Kim,,In Progress,customer,2026-11-06,Referral
+HSC-00342,oakline,mateo.murphy@oakline.com,Mateo,Murphy,VP of Security,In Progress,MQL,2026-11-22,Paid Search
+HSC-00343,stackwell,leah.berg@stackwell.dev,Leah,Berg,Director of Information Security,Open,customer,2026-09-09,Referral
+HSC-00344,mintclear,parker.novak@mintclear.com,Parker,Novak,Director of Information Security,New,MQL,2026-09-07,Paid Search
+HSC-00345,jensen,hayden.singh@jensen.dev,Hayden,Singh,VP of Security,Unqualified,customer,2026-09-15,Paid Search
+HSC-00346,kowalski,priya.andersen@kowalski.net,Priya,Andersen,Head of Cloud Infrastructure,Open,lead,2026-08-06,Organic
+HSC-00347,lennox,jonah.murphy@lennox.dev,Jonah,Murphy,VP of Security,New,MQL,2026-08-18,Paid Search
+HSC-00348,maddox,hayden.berg@maddox.net,Hayden,Berg,,Open,customer,2026-08-26,Paid Search
+HSC-00349,navarro,mateo.kim@navarro.dev,Mateo,Kim,Director of Information Security,New,lead,2026-11-05,Paid Search
+HSC-00350,ortega,priya.patel@ortega.co,Priya,Patel,VP of Security,New,MQL,2026-09-03,Paid Search
+HSC-00351,paredes,priya.nguyen@paredes.net,Priya,Nguyen,CISO,In Progress,customer,2026-08-03,Paid Search
+HSC-00352,quintero,riley.brooks@quintero.co,Riley,Brooks,VP of Infrastructure,Unqualified,lead,2026-12-01,Organic
+HSC-00353,ramos,cameron.walsh@ramos.net,Cameron,Walsh,VP of Security,New,customer,2026-09-09,Referral
+HSC-00354,salazar,quinn.kim@salazar.io,Quinn,Kim,CISO,New,customer,2026-08-06,Organic
+HSC-00355,torres,taylor.costa@torres.com,Taylor,Costa,CISO,Open,lead,2026-09-06,Paid Search
+HSC-00356,ueda,parker.berg@ueda.net,Parker,Berg,Head of Cloud Infrastructure,In Progress,lead,2026-09-07,Referral
+HSC-00357,valdez,reese.kim@valdez.io,Reese,Kim,VP of Security,New,lead,2026-12-04,Paid Search
+HSC-00358,walsh,jamie.novak@walsh.co,Jamie,Novak,VP of Infrastructure,In Progress,lead,2026-08-20,Organic
+HSC-00359,xu,sam.patel@xu.dev,Sam,Patel,VP of Security,Unqualified,customer,2026-09-08,Organic
+HSC-00360,youngblood,mateo.singh@youngblood.com,Mateo,Singh,VP of Security,In Progress,customer,2026-11-17,Organic
+HSC-00361,zimmerman,drew.kim@zimmerman.dev,Drew,Kim,Director of Information Security,In Progress,MQL,2026-10-09,Referral
+HSC-00362,arcadia,sam.nguyen@arcadia.net,Sam,Nguyen,,Open,MQL,2026-09-08,Paid Search
+HSC-00363,bellwether,reese.ibrahim@bellwether.net,Reese,Ibrahim,CISO,New,customer,2026-12-01,Organic
+HSC-00364,crosswind,diego.rossi@crosswind.dev,Diego,Rossi,CISO,In Progress,lead,2026-09-07,Paid Search
+HSC-00365,dawnstar,reese.novak@dawnstar.co,Reese,Novak,Director of Information Security,Unqualified,MQL,2026-10-21,Referral
+HSC-00366,eastwind,parker.silva@eastwind.co,Parker,Silva,,Open,MQL,2026-09-05,Organic
+HSC-00367,foxfire,omar.walsh@foxfire.co,Omar,Walsh,VP of Infrastructure,Unqualified,customer,2026-12-16,Referral
+HSC-00368,greyhaven,avery.berg@greyhaven.com,Avery,Berg,VP of Infrastructure,Unqualified,customer,2026-08-22,Referral
+HSC-00369,hartwell,aisha.khan@hartwell.io,Aisha,Khan,VP of Security,In Progress,lead,2026-08-23,Paid Search
+HSC-00370,ironclad,alex.novak@ironclad.co,Alex,Novak,Director of Information Security,Open,lead,2026-12-21,Paid Search
+HSC-00371,jadeite,drew.novak@jadeite.net,Drew,Novak,Head of Cloud Infrastructure,Unqualified,lead,2026-09-05,Referral
+HSC-00372,kindling,parker.khan@kindling.co,Parker,Khan,VP of Security,New,customer,2026-09-23,Paid Search
+HSC-00373,lowell,taylor.brooks@lowell.com,Taylor,Brooks,,New,customer,2026-11-05,Organic
+HSC-00374,moonridge,drew.patel@moonridge.co,Drew,Patel,,New,MQL,2026-08-28,Referral
+HSC-00375,northstarx,casey.nguyen@northstarx.io,Casey,Nguyen,Head of Cloud Infrastructure,Open,lead,2026-09-07,Paid Search
+HSC-00376,oakenshield,sam.nguyen@oakenshield.com,Sam,Nguyen,VP of Security,Open,MQL,2026-11-15,Referral
+HSC-00377,peregrine,morgan.andersen@peregrine.dev,Morgan,Andersen,Director of Information Security,In Progress,MQL,2026-11-29,Referral
+HSC-00378,quietwater,aisha.nguyen@quietwater.co,Aisha,Nguyen,CISO,Open,lead,2026-10-13,Referral
+HSC-00379,rookery,jordan.singh@rookery.net,Jordan,Singh,VP of Security,New,MQL,2026-12-07,Organic
+HSC-00380,starling,jonah.ibrahim@starling.co,Jonah,Ibrahim,,In Progress,customer,2026-12-20,Referral
+HSC-00381,twinleaf,jamie.khan@twinleaf.net,Jamie,Khan,VP of Security,In Progress,lead,2026-11-17,Referral
+HSC-00382,umbrella,reese.brooks@umbrella.dev,Reese,Brooks,Director of Information Security,New,lead,2026-09-24,Organic
+HSC-00383,vanguard,casey.garcia@vanguard.co,Casey,Garcia,Director of Information Security,In Progress,customer,2026-11-28,Referral
+HSC-00384,windermere,reese.berg@windermere.io,Reese,Berg,CISO,In Progress,customer,2026-09-12,Organic
+HSC-00385,yellowstone,riley.rossi@yellowstone.com,Riley,Rossi,CISO,New,MQL,2026-08-28,Referral
+HSC-00386,zenith,cameron.nguyen@zenith.com,Cameron,Nguyen,Head of Cloud Infrastructure,Open,customer,2026-10-01,Paid Search
+HSC-00387,afterglow,sam.murphy@afterglow.dev,Sam,Murphy,Head of Cloud Infrastructure,Open,customer,2026-08-03,Paid Search
+HSC-00388,bricklane,priya.patel@bricklane.io,Priya,Patel,Head of Cloud Infrastructure,New,customer,2026-10-01,Referral
+HSC-00389,cloudmere,jordan.walsh@cloudmere.co,Jordan,Walsh,CISO,In Progress,lead,2026-08-12,Organic
+HSC-00390,deepwell,alex.novak@deepwell.net,Alex,Novak,Director of Information Security,Open,MQL,2026-10-12,Organic
+HSC-00391,eastbrook,diego.novak@eastbrook.net,Diego,Novak,,New,MQL,2026-09-03,Organic
+HSC-00392,foxhollow,diego.kim@foxhollow.net,Diego,Kim,VP of Security,New,customer,2026-12-07,Organic
+HSC-00393,glasswing,skyler.patel@glasswing.net,Skyler,Patel,VP of Security,Open,customer,2026-10-14,Organic
+HSC-00394,honeywellx,sam.garcia@honeywellx.dev,Sam,Garcia,VP of Security,Open,customer,2026-09-29,Paid Search
+HSC-00395,inkblot,nina.silva@inkblot.co,Nina,Silva,VP of Security,In Progress,MQL,2026-11-23,Organic
+HSC-00396,jollyroger,mateo.costa@jollyroger.io,Mateo,Costa,,Unqualified,lead,2026-08-11,Paid Search
+HSC-00397,kingfisher,mateo.garcia@kingfisher.io,Mateo,Garcia,VP of Infrastructure,Unqualified,lead,2026-09-09,Paid Search
+HSC-00398,longbow,morgan.andersen@longbow.dev,Morgan,Andersen,CISO,Unqualified,lead,2026-12-19,Organic
+HSC-00399,mistvale,cameron.singh@mistvale.dev,Cameron,Singh,VP of Security,New,MQL,2026-10-15,Referral
+HSC-00400,nightwatch,drew.novak@nightwatch.co,Drew,Novak,CISO,Open,customer,2026-08-23,Organic
+HSC-00401,openlane,quinn.walsh@openlane.co,Quinn,Walsh,Director of Information Security,Open,lead,2026-10-05,Referral
+HSC-00402,paperkite,skyler.patel@paperkite.co,Skyler,Patel,Head of Cloud Infrastructure,Unqualified,MQL,2026-11-02,Referral
+HSC-00403,quickbeam,jonah.brooks@quickbeam.dev,Jonah,Brooks,Head of Cloud Infrastructure,In Progress,MQL,2026-11-21,Paid Search
+HSC-00404,rainier,jonah.costa@rainier.net,Jonah,Costa,Director of Information Security,In Progress,customer,2026-12-08,Paid Search
+HSC-00405,snowline,mateo.patel@snowline.net,Mateo,Patel,,New,lead,2026-10-02,Paid Search
+HSC-00406,thunderbay,jamie.berg@thunderbay.co,Jamie,Berg,VP of Infrastructure,Unqualified,lead,2026-09-10,Paid Search
+HSC-00407,ultraviolet,reese.ibrahim@ultraviolet.co,Reese,Ibrahim,Head of Cloud Infrastructure,Unqualified,MQL,2026-08-24,Referral
+HSC-00408,voltara,omar.ibrahim@voltara.com,Omar,Ibrahim,CISO,Open,customer,2026-08-28,Paid Search
+HSC-00409,whitecliff,reese.costa@whitecliff.com,Reese,Costa,Director of Information Security,In Progress,lead,2026-09-21,Organic
+HSC-00410,yonder,cameron.walsh@yonder.io,Cameron,Walsh,,Unqualified,lead,2026-09-24,Organic
+HSC-00411,zincworks,hayden.patel@zincworks.net,Hayden,Patel,VP of Security,Unqualified,lead,2026-12-18,Referral
+HSC-00412,aeroledger,riley.silva@aeroledger.com,Riley,Silva,VP of Infrastructure,Unqualified,lead,2026-08-09,Organic
+HSC-00413,bankwell,parker.walsh@bankwell.co,Parker,Walsh,CISO,Open,lead,2026-09-24,Referral
+HSC-00414,cardinalpay,parker.rossi@cardinalpay.net,Parker,Rossi,,Open,lead,2026-10-04,Paid Search
+HSC-00415,dollarhive,sam.rossi@dollarhive.io,Sam,Rossi,CISO,In Progress,customer,2026-11-12,Organic
+HSC-00416,equitylane,parker.murphy@equitylane.com,Parker,Murphy,VP of Security,New,lead,2026-10-06,Organic
+HSC-00417,fundora,cameron.andersen@fundora.co,Cameron,Andersen,VP of Security,In Progress,MQL,2026-09-12,Organic
+HSC-00418,gridmint,skyler.singh@gridmint.io,Skyler,Singh,Head of Cloud Infrastructure,Unqualified,lead,2026-11-20,Referral
+HSC-00419,helixpay,mateo.murphy@helixpay.com,Mateo,Murphy,,Open,MQL,2026-08-20,Referral
+HSC-00420,invoicely,diego.silva@invoicely.co,Diego,Silva,VP of Security,Unqualified,lead,2026-08-04,Organic

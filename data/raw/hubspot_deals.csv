@@ -1,0 +1,41 @@
+hs_deal_id,company_key,deal_name,deal_stage,amount,close_date
+HSD-00001,riverbank,Riverbank - Wardline,decisionmakerboughtin,18000,2027-02-25
+HSD-00002,oakline,Oakline - Wardline,closedlost,42000,2027-02-05
+HSD-00003,stackwell,Stackwell - Wardline,qualifiedtobuy,42000,2026-12-17
+HSD-00004,mintclear,Mintclear - Wardline,closedlost,85000,2027-02-13
+HSD-00005,jensen,Jensen - Wardline,qualifiedtobuy,18000,2026-12-28
+HSD-00006,kowalski,Kowalski Pay - Wardline,presentationscheduled,42000,2027-02-28
+HSD-00007,lennox,Lennox - Wardline,presentationscheduled,85000,2027-01-18
+HSD-00008,maddox,Maddox Systems - Wardline,presentationscheduled,42000,2026-12-27
+HSD-00009,navarro,Navarro Labs - Wardline,presentationscheduled,85000,2027-02-12
+HSD-00010,ortega,Ortega Financial - Wardline,qualifiedtobuy,42000,2027-01-16
+HSD-00011,paredes,Paredes Systems - Wardline,qualifiedtobuy,42000,2027-01-09
+HSD-00012,quintero,Quintero Pay - Wardline,qualifiedtobuy,85000,2027-02-02
+HSD-00013,ramos,Ramos Labs - Wardline,closedlost,42000,2027-01-22
+HSD-00014,salazar,Salazar Health - Wardline,decisionmakerboughtin,42000,2027-02-08
+HSD-00015,torres,Torres Health - Wardline,closedlost,85000,2027-01-12
+HSD-00016,ueda,Ueda Financial - Wardline,qualifiedtobuy,18000,2027-01-28
+HSD-00017,valdez,Valdez HQ - Wardline,closedlost,42000,2026-12-23
+HSD-00018,walsh,Walsh Cloud - Wardline,presentationscheduled,85000,2027-01-25
+HSD-00019,xu,Xu Cloud - Wardline,closedlost,42000,2027-02-23
+HSD-00020,youngblood,Youngblood Labs - Wardline,closedlost,85000,2027-01-06
+HSD-00021,zimmerman,Zimmerman - Wardline,qualifiedtobuy,18000,2026-12-14
+HSD-00022,arcadia,Arcadia Financial - Wardline,qualifiedtobuy,85000,2026-12-03
+HSD-00023,bellwether,Bellwether Labs - Wardline,closedlost,18000,2027-02-02
+HSD-00024,crosswind,Crosswind Financial - Wardline,qualifiedtobuy,85000,2027-01-26
+HSD-00025,dawnstar,Dawnstar HQ - Wardline,qualifiedtobuy,85000,2027-01-07
+HSD-00026,eastwind,Eastwind - Wardline,closedlost,18000,2026-12-29
+HSD-00027,foxfire,Foxfire Systems - Wardline,closedlost,85000,2027-01-18
+HSD-00028,greyhaven,Greyhaven HQ - Wardline,qualifiedtobuy,18000,2027-01-30
+HSD-00029,hartwell,Hartwell Systems - Wardline,qualifiedtobuy,42000,2027-01-29
+HSD-00030,ironclad,Ironclad Systems - Wardline,closedlost,85000,2027-03-01
+HSD-00031,jadeite,Jadeite Systems - Wardline,closedlost,18000,2027-01-17
+HSD-00032,kindling,Kindling Pay - Wardline,presentationscheduled,85000,2027-01-06
+HSD-00033,lowell,Lowell Health - Wardline,decisionmakerboughtin,85000,2027-01-03
+HSD-00034,moonridge,Moonridge - Wardline,decisionmakerboughtin,42000,2027-02-25
+HSD-00035,northstarx,Northstarx Health - Wardline,presentationscheduled,18000,2027-01-23
+HSD-00036,oakenshield,Oakenshield Financial - Wardline,qualifiedtobuy,18000,2026-12-04
+HSD-00037,peregrine,Peregrine Cloud - Wardline,presentationscheduled,42000,2027-02-05
+HSD-00038,quietwater,Quietwater Pay - Wardline,decisionmakerboughtin,42000,2026-12-22
+HSD-00039,rookery,Rookery Systems - Wardline,closedlost,18000,2027-02-10
+HSD-00040,starling,Starling Health - Wardline,closedlost,18000,2027-02-17

@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "as_of_date": "2026-12-22",
+  "row_counts": {
+    "salesforce_accounts.csv": 276,
+    "salesforce_opportunities.csv": 100,
+    "salesforce_billing.csv": 160,
+    "inbound_signups.csv": 160,
+    "crm_sync_conflicts.csv": 202,
+    "snowflake_usage_daily.csv": 19200,
+    "zendesk_tickets.csv": 727,
+    "apollo_export_maya.csv": 120,
+    "apollo_export_owen.csv": 120,
+    "apollo_export_sofia.csv": 120,
+    "hubspot_companies.csv": 260,
+    "hubspot_contacts.csv": 420,
+    "hubspot_deals.csv": 40,
+    "stripe_customers.csv": 76,
+    "stripe_subscriptions.csv": 76,
+    "stripe_invoices.csv": 76,
+    "marcus_implementation_tracker.xlsx": 14,
+    "marcus_implementation_tracker.csv": 23,
+    "partner_risk_weekly_2026-12-21.csv": 40,
+    "_canonical_companies.csv": 260
+  },
+  "notes": "Synthetic messy Wardline GTM data pack. Do not clean these source files."
+}

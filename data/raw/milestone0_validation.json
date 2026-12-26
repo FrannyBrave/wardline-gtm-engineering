@@ -1,0 +1,139 @@
+{
+  "row_counts": {
+    "_canonical_companies.csv": 260,
+    "apollo_export_maya.csv": 120,
+    "apollo_export_owen.csv": 120,
+    "apollo_export_sofia.csv": 120,
+    "crm_sync_conflicts.csv": 202,
+    "hubspot_companies.csv": 260,
+    "hubspot_contacts.csv": 420,
+    "hubspot_deals.csv": 40,
+    "inbound_signups.csv": 160,
+    "marcus_implementation_tracker.csv": 27,
+    "marcus_implementation_tracker.xlsx": 14,
+    "partner_risk_weekly_2026-12-21.csv": 48,
+    "salesforce_accounts.csv": 276,
+    "salesforce_billing.csv": 160,
+    "salesforce_opportunities.csv": 100,
+    "snowflake_usage_daily.csv": 19200,
+    "stripe_customers.csv": 76,
+    "stripe_invoices.csv": 76,
+    "stripe_subscriptions.csv": 76,
+    "zendesk_tickets.csv": 727
+  },
+  "flaws": {
+    "salesforce_missing_fields": {
+      "ok": true,
+      "detail": {
+        "accounts": 276,
+        "customer_rows": 172,
+        "prospect_rows": 104,
+        "missing_any_share": 0.333,
+        "missing_cloud": 37,
+        "missing_tech_team_size": 38,
+        "missing_industry": 36
+      }
+    },
+    "salesforce_duplicate_accounts": {
+      "ok": true,
+      "detail": {
+        "acmehealth.com": true,
+        "acme-labs.io": true,
+        "duplicate_rows": 16
+      }
+    },
+    "apollo_and_inbound_messiness": {
+      "ok": true,
+      "detail": {
+        "apollo_rows": 360,
+        "apollo_dirty_share": 0.25,
+        "inbound_rows": 160,
+        "inbound_dirty_share": 0.25,
+        "apollo_wrong_personas": true,
+        "inbound_wrong_personas": true,
+        "apollo_real_buyers": true,
+        "inbound_real_buyers": true,
+        "apollo_existing_customer_rows": 21,
+        "inbound_existing_customer_rows": 10
+      }
+    },
+    "hubspot_salesforce_conflicts": {
+      "ok": true,
+      "detail": {
+        "hubspot_qualified_leads_last_month": 340,
+        "salesforce_demos_last_month": 65,
+        "status_conflict_rows": 202
+      }
+    },
+    "stripe_salesforce_drift": {
+      "ok": true,
+      "detail": {
+        "paying_accounts": 160,
+        "accounts_in_stripe": 76,
+        "plan_or_acv_disagreements": 32,
+        "disagreement_share_of_paying_accounts": 0.2,
+        "enterprise_accounts": 30,
+        "enterprise_accounts_in_stripe": 0
+      }
+    },
+    "snowflake_usage_signals": {
+      "ok": true,
+      "detail": {
+        "usage_rows": 19200,
+        "at_risk_accounts": 8,
+        "scan_drop_examples": [
+          {
+            "company_key": "acme-health",
+            "early_avg_scans": 175.5,
+            "late_avg_scans": 87.9
+          },
+          {
+            "company_key": "brightledger",
+            "early_avg_scans": 167.8,
+            "late_avg_scans": 84.2
+          },
+          {
+            "company_key": "cobalt",
+            "early_avg_scans": 125.0,
+            "late_avg_scans": 62.1
+          }
+        ],
+        "team_expansion_max_servers": {
+          "cinder": 6,
+          "quillstack": 6,
+          "truewire": 6
+        }
+      }
+    },
+    "zendesk_setup_backlog": {
+      "ok": true,
+      "detail": {
+        "ticket_rows": 727,
+        "setup_tickets": 413,
+        "support_tickets": 314,
+        "accounts_with_20plus_open_setup": 8,
+        "max_open_setup_on_one_account": 24
+      }
+    },
+    "marcus_implementation_tracker": {
+      "ok": true,
+      "detail": {
+        "xlsx_tabs": 14,
+        "blank_rows": 68,
+        "distinct_header_rows": 14,
+        "messy_dates_present": true,
+        "health_notes_present": true
+      }
+    },
+    "partner_weekly_risk_csv": {
+      "ok": true,
+      "detail": {
+        "file": "partner_risk_weekly_2026-12-21.csv",
+        "lines": 48,
+        "has_clean_account_id_schema": false,
+        "messy_headers": true
+      }
+    }
+  },
+  "all_flaws_present": true
+}

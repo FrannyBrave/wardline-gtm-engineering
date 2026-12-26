@@ -1,0 +1,261 @@
+company_key,canonical_name,canonical_domain,alias_name,alias_domain,is_customer,plan,at_risk,expansion_trigger,stripe_upgrade_unsynced
+acme-health,Acme Health,acmehealth.com,Acme Labs,acme-labs.io,True,Growth,True,False,False
+northstar-pay,Northstar Payments,northstarpay.com,Northstar Fin,northstar-fin.io,True,Enterprise,True,False,False
+helio-cloud,Helio Cloud,heliocloud.com,Helio Systems,gethelio.io,True,Team,True,False,False
+brightledger,Brightledger,brightledger.com,Bright Ledger Inc,bright-ledger.co,True,Growth,True,False,False
+riverbank,Riverbank,riverbank.com,River Bank Financial,riverbankfinancial.com,False,,False,False,False
+cobalt,Cobalt,cobaltsaas.com,Cobalt HQ,cobalt-hq.io,True,Team,True,False,False
+pinecrest,Pinecrest Health,pinecresthealth.com,Pine Crest Labs,pinecrest-labs.io,True,Growth,True,False,False
+oakline,Oakline,oakline.com,Oak Line Payments,oaklinepay.com,False,,False,False,False
+nimbus-hr,Nimbus HR,nimbushr.com,Nimbus People,nimbuspeople.io,True,Team,True,False,False
+ledgerly,Ledgerly,ledgerly.com,Ledgerly Finance,ledgerly-finance.com,True,Enterprise,True,False,False
+stackwell,Stackwell,stackwell.dev,Stackwell Cloud,stackwellcloud.com,False,,False,False,False
+harborpay,HarborPay,harborpay.com,Harbor Payments Co,harbor-payments.net,True,Growth,False,False,True
+quillstack,Quillstack,quillstack.com,Quill Stack Inc,quill-stack.io,True,Team,False,True,True
+mintclear,Mintclear,mintclear.com,Mint Clear Insurance,mintclear-ins.com,False,,False,False,False
+vividops,VividOps,vividops.com,Vivid Operations,vivid-ops.io,True,Growth,False,False,True
+truewire,Truewire,truewire.com,True Wire Security,truewiresec.com,True,Team,False,True,True
+aperture,Aperture Pay,aperture.net,,,True,Enterprise,False,False,False
+bluepeak,Bluepeak Labs,bluepeak.dev,,,True,Growth,False,False,True
+cinder,Cinder Labs,cinder.com,,,True,Team,False,True,True
+driftwood,Driftwood Financial,driftwood.io,,,True,Enterprise,False,False,False
+elmstreet,Elmstreet Labs,elmstreet.com,,,True,Growth,False,False,True
+fairwind,Fairwind Financial,fairwind.io,,,True,Growth,False,False,True
+goldleaf,Goldleaf Cloud,goldleaf.dev,,,True,Growth,False,False,True
+highline,Highline Financial,highline.io,,,True,Growth,False,False,True
+ironwood,Ironwood,ironwood.co,,,True,Team,False,False,True
+juniper,Juniper Health,juniper.com,,,True,Team,False,False,True
+keel,Keel Pay,keel.dev,,,True,Growth,False,False,True
+lumen,Lumen Systems,lumen.net,,,True,Team,False,False,True
+maple,Maple Systems,maple.io,,,True,Growth,False,False,True
+northwind,Northwind Labs,northwind.com,,,True,Growth,False,False,True
+orchard,Orchard Pay,orchard.co,,,True,Growth,False,False,True
+pinnacle,Pinnacle,pinnacle.net,,,True,Team,False,False,True
+quartz,Quartz Health,quartz.co,,,True,Growth,False,False,True
+redwood,Redwood Cloud,redwood.net,,,True,Growth,False,False,True
+summit,Summit,summit.com,,,True,Enterprise,False,False,False
+tidepool,Tidepool Systems,tidepool.net,,,True,Growth,False,False,True
+umbra,Umbra HQ,umbra.net,,,True,Team,False,False,True
+valley,Valley,valley.co,,,True,Team,False,False,True
+westbridge,Westbridge Systems,westbridge.net,,,True,Growth,False,False,True
+yellowfin,Yellowfin Health,yellowfin.co,,,True,Growth,False,False,True
+zephyr,Zephyr Labs,zephyr.dev,,,True,Growth,False,False,True
+amberly,Amberly HQ,amberly.co,,,True,Growth,False,False,True
+brookside,Brookside HQ,brookside.co,,,True,Enterprise,False,False,False
+clearwater,Clearwater HQ,clearwater.com,,,True,Growth,False,False,True
+daybreak,Daybreak Systems,daybreak.co,,,True,Growth,False,False,True
+evergreen,Evergreen Pay,evergreen.co,,,True,Growth,False,False,True
+foxglove,Foxglove Pay,foxglove.co,,,True,Team,False,False,True
+granite,Granite Labs,granite.co,,,True,Enterprise,False,False,False
+horizon,Horizon Pay,horizon.dev,,,True,Enterprise,False,False,False
+ivory,Ivory,ivory.co,,,True,Team,False,False,True
+jade,Jade Financial,jade.dev,,,True,Team,False,False,False
+kestrel,Kestrel Cloud,kestrel.net,,,True,Growth,False,False,False
+larkspur,Larkspur Health,larkspur.com,,,True,Team,False,False,False
+meadow,Meadow Pay,meadow.dev,,,True,Growth,False,False,False
+nightingale,Nightingale Labs,nightingale.dev,,,True,Enterprise,False,False,False
+opal,Opal Financial,opal.io,,,True,Team,False,False,False
+parkside,Parkside Financial,parkside.net,,,True,Team,False,False,False
+quarry,Quarry Financial,quarry.dev,,,True,Team,False,False,False
+ridgeway,Ridgeway Pay,ridgeway.co,,,True,Team,False,False,False
+silverline,Silverline HQ,silverline.net,,,True,Team,False,False,False
+thornfield,Thornfield Pay,thornfield.com,,,True,Enterprise,False,False,False
+upland,Upland Systems,upland.dev,,,True,Growth,False,False,False
+violet,Violet Cloud,violet.dev,,,True,Team,False,False,False
+willow,Willow Pay,willow.dev,,,True,Enterprise,False,False,False
+xenon,Xenon Systems,xenon.io,,,True,Growth,False,False,False
+yarrow,Yarrow,yarrow.com,,,True,Growth,False,False,False
+anchor,Anchor Systems,anchor.co,,,True,Team,False,False,False
+beacon,Beacon Cloud,beacon.com,,,True,Team,False,False,False
+copper,Copper Labs,copper.com,,,True,Growth,False,False,False
+dune,Dune Pay,dune.io,,,True,Team,False,False,False
+ember,Ember HQ,ember.io,,,True,Team,False,False,False
+flint,Flint Cloud,flint.net,,,True,Growth,False,False,False
+grove,Grove Pay,grove.com,,,True,Growth,False,False,False
+harborlight,Harborlight,harborlight.co,,,True,Growth,False,False,False
+inlet,Inlet HQ,inlet.com,,,True,Enterprise,False,False,False
+keystone,Keystone Health,keystone.dev,,,True,Team,False,False,False
+lighthouse,Lighthouse Cloud,lighthouse.co,,,True,Growth,False,False,False
+mariner,Mariner Systems,mariner.co,,,True,Team,False,False,False
+nexus,Nexus Cloud,nexus.co,,,True,Growth,False,False,False
+overlook,Overlook Pay,overlook.dev,,,True,Enterprise,False,False,False
+prairie,Prairie Financial,prairie.com,,,True,Enterprise,False,False,False
+quest,Quest HQ,quest.dev,,,True,Growth,False,False,False
+sable,Sable Financial,sable.co,,,True,Growth,False,False,False
+trailhead,Trailhead Health,trailhead.io,,,True,Team,False,False,False
+union,Union Cloud,union.com,,,True,Growth,False,False,False
+vista,Vista,vista.net,,,True,Team,False,False,False
+wharf,Wharf Health,wharf.dev,,,True,Growth,False,False,False
+yield,Yield HQ,yield.io,,,True,Team,False,False,False
+alpine,Alpine Labs,alpine.net,,,True,Team,False,False,False
+bayside,Bayside Pay,bayside.com,,,True,Growth,False,False,False
+crest,Crest Systems,crest.dev,,,True,Team,False,False,False
+delta,Delta,delta.net,,,True,Growth,False,False,False
+eastgate,Eastgate Labs,eastgate.io,,,True,Growth,False,False,False
+fieldstone,Fieldstone Financial,fieldstone.net,,,True,Team,False,False,False
+glen,Glen Financial,glen.com,,,True,Enterprise,False,False,False
+hillcrest,Hillcrest Systems,hillcrest.com,,,True,Enterprise,False,False,False
+isle,Isle Cloud,isle.net,,,True,Growth,False,False,False
+jetty,Jetty Systems,jetty.co,,,True,Team,False,False,False
+knoll,Knoll HQ,knoll.net,,,True,Growth,False,False,False
+lakefront,Lakefront Cloud,lakefront.net,,,True,Team,False,False,False
+millstone,Millstone Health,millstone.net,,,True,Growth,False,False,False
+narrows,Narrows HQ,narrows.com,,,True,Team,False,False,False
+oakmont,Oakmont Systems,oakmont.net,,,True,Enterprise,False,False,False
+pier,Pier,pier.net,,,True,Growth,False,False,False
+riverside,Riverside Financial,riverside.dev,,,True,Growth,False,False,False
+stonegate,Stonegate Financial,stonegate.dev,,,True,Team,False,False,False
+terrace,Terrace Cloud,terrace.net,,,True,Growth,False,False,False
+upton,Upton Health,upton.dev,,,True,Team,False,False,False
+vale,Vale Financial,vale.io,,,True,Growth,False,False,False
+woodland,Woodland Health,woodland.com,,,True,Growth,False,False,False
+ashford,Ashford Cloud,ashford.co,,,True,Growth,False,False,False
+birch,Birch HQ,birch.net,,,True,Team,False,False,False
+canyon,Canyon Systems,canyon.io,,,True,Team,False,False,False
+dover,Dover Systems,dover.io,,,True,Enterprise,False,False,False
+essex,Essex Financial,essex.com,,,True,Growth,False,False,False
+fairfax,Fairfax Health,fairfax.com,,,True,Growth,False,False,False
+gibson,Gibson HQ,gibson.net,,,True,Growth,False,False,False
+hampton,Hampton,hampton.net,,,True,Team,False,False,False
+ingram,Ingram Labs,ingram.dev,,,True,Enterprise,False,False,False
+kingsley,Kingsley HQ,kingsley.com,,,True,Team,False,False,False
+langley,Langley Systems,langley.net,,,True,Enterprise,False,False,False
+monroe,Monroe Pay,monroe.dev,,,True,Team,False,False,False
+newbury,Newbury Cloud,newbury.com,,,True,Growth,False,False,False
+osprey,Osprey Financial,osprey.co,,,True,Team,False,False,False
+prescott,Prescott Pay,prescott.dev,,,True,Growth,False,False,False
+radcliffe,Radcliffe Cloud,radcliffe.co,,,True,Growth,False,False,False
+sutton,Sutton,sutton.net,,,True,Enterprise,False,False,False
+trenton,Trenton Pay,trenton.net,,,True,Team,False,False,False
+ulster,Ulster Cloud,ulster.dev,,,True,Team,False,False,False
+vernon,Vernon Systems,vernon.io,,,True,Growth,False,False,False
+waverly,Waverly Health,waverly.co,,,True,Enterprise,False,False,False
+yorktown,Yorktown Health,yorktown.io,,,True,Growth,False,False,False
+alder,Alder,alder.co,,,True,Enterprise,False,False,False
+bramble,Bramble HQ,bramble.com,,,True,Growth,False,False,False
+cedar,Cedar Pay,cedar.com,,,True,Enterprise,False,False,False
+dunbar,Dunbar,dunbar.co,,,True,Enterprise,False,False,False
+ellison,Ellison HQ,ellison.net,,,True,Enterprise,False,False,False
+fulton,Fulton Systems,fulton.co,,,True,Growth,False,False,False
+garrison,Garrison Labs,garrison.co,,,True,Growth,False,False,False
+hadley,Hadley Financial,hadley.com,,,True,Team,False,False,False
+iverson,Iverson HQ,iverson.io,,,True,Team,False,False,False
+jasper,Jasper Pay,jasper.co,,,True,Team,False,False,False
+kendall,Kendall Health,kendall.net,,,True,Team,False,False,False
+lockhart,Lockhart HQ,lockhart.io,,,True,Growth,False,False,False
+merritt,Merritt Systems,merritt.net,,,True,Growth,False,False,False
+nolan,Nolan Labs,nolan.dev,,,True,Enterprise,False,False,False
+osborne,Osborne,osborne.com,,,True,Enterprise,False,False,False
+pemberly,Pemberly Labs,pemberly.com,,,True,Enterprise,False,False,False
+quincy,Quincy HQ,quincy.dev,,,True,Growth,False,False,False
+rowan,Rowan Labs,rowan.net,,,True,Team,False,False,False
+sheffield,Sheffield Financial,sheffield.dev,,,True,Growth,False,False,False
+talbot,Talbot HQ,talbot.io,,,True,Growth,False,False,False
+underwood,Underwood Labs,underwood.co,,,True,Growth,False,False,False
+vaughn,Vaughn HQ,vaughn.com,,,True,Team,False,False,False
+whitaker,Whitaker Cloud,whitaker.co,,,True,Growth,False,False,False
+yorke,Yorke Labs,yorke.co,,,True,Team,False,False,False
+adler,Adler,adler.net,,,True,Growth,False,False,False
+barrett,Barrett HQ,barrett.co,,,True,Growth,False,False,False
+callahan,Callahan Health,callahan.com,,,True,Enterprise,False,False,False
+donovan,Donovan HQ,donovan.co,,,True,Growth,False,False,False
+farrell,Farrell,farrell.com,,,True,Growth,False,False,False
+gallagher,Gallagher Systems,gallagher.co,,,True,Growth,False,False,False
+hollis,Hollis Financial,hollis.net,,,True,Team,False,False,False
+ibarra,Ibarra,ibarra.io,,,True,Growth,False,False,False
+jensen,Jensen,jensen.dev,,,False,,False,False,False
+kowalski,Kowalski Pay,kowalski.net,,,False,,False,False,False
+lennox,Lennox,lennox.dev,,,False,,False,False,False
+maddox,Maddox Systems,maddox.net,,,False,,False,False,False
+navarro,Navarro Labs,navarro.dev,,,False,,False,False,False
+ortega,Ortega Financial,ortega.co,,,False,,False,False,False
+paredes,Paredes Systems,paredes.net,,,False,,False,False,False
+quintero,Quintero Pay,quintero.co,,,False,,False,False,False
+ramos,Ramos Labs,ramos.net,,,False,,False,False,False
+salazar,Salazar Health,salazar.io,,,False,,False,False,False
+torres,Torres Health,torres.com,,,False,,False,False,False
+ueda,Ueda Financial,ueda.net,,,False,,False,False,False
+valdez,Valdez HQ,valdez.io,,,False,,False,False,False
+walsh,Walsh Cloud,walsh.co,,,False,,False,False,False
+xu,Xu Cloud,xu.dev,,,False,,False,False,False
+youngblood,Youngblood Labs,youngblood.com,,,False,,False,False,False
+zimmerman,Zimmerman,zimmerman.dev,,,False,,False,False,False
+arcadia,Arcadia Financial,arcadia.net,,,False,,False,False,False
+bellwether,Bellwether Labs,bellwether.net,,,False,,False,False,False
+crosswind,Crosswind Financial,crosswind.dev,,,False,,False,False,False
+dawnstar,Dawnstar HQ,dawnstar.co,,,False,,False,False,False
+eastwind,Eastwind,eastwind.co,,,False,,False,False,False
+foxfire,Foxfire Systems,foxfire.co,,,False,,False,False,False
+greyhaven,Greyhaven HQ,greyhaven.com,,,False,,False,False,False
+hartwell,Hartwell Systems,hartwell.io,,,False,,False,False,False
+ironclad,Ironclad Systems,ironclad.co,,,False,,False,False,False
+jadeite,Jadeite Systems,jadeite.net,,,False,,False,False,False
+kindling,Kindling Pay,kindling.co,,,False,,False,False,False
+lowell,Lowell Health,lowell.com,,,False,,False,False,False
+moonridge,Moonridge,moonridge.co,,,False,,False,False,False
+northstarx,Northstarx Health,northstarx.io,,,False,,False,False,False
+oakenshield,Oakenshield Financial,oakenshield.com,,,False,,False,False,False
+peregrine,Peregrine Cloud,peregrine.dev,,,False,,False,False,False
+quietwater,Quietwater Pay,quietwater.co,,,False,,False,False,False
+rookery,Rookery Systems,rookery.net,,,False,,False,False,False
+starling,Starling Health,starling.co,,,False,,False,False,False
+twinleaf,Twinleaf Labs,twinleaf.net,,,False,,False,False,False
+umbrella,Umbrella Cloud,umbrella.dev,,,False,,False,False,False
+vanguard,Vanguard Financial,vanguard.co,,,False,,False,False,False
+windermere,Windermere HQ,windermere.io,,,False,,False,False,False
+yellowstone,Yellowstone HQ,yellowstone.com,,,False,,False,False,False
+zenith,Zenith Health,zenith.com,,,False,,False,False,False
+afterglow,Afterglow Financial,afterglow.dev,,,False,,False,False,False
+bricklane,Bricklane Pay,bricklane.io,,,False,,False,False,False
+cloudmere,Cloudmere Labs,cloudmere.co,,,False,,False,False,False
+deepwell,Deepwell Systems,deepwell.net,,,False,,False,False,False
+eastbrook,Eastbrook,eastbrook.net,,,False,,False,False,False
+foxhollow,Foxhollow,foxhollow.net,,,False,,False,False,False
+glasswing,Glasswing Labs,glasswing.net,,,False,,False,False,False
+honeywellx,Honeywellx,honeywellx.dev,,,False,,False,False,False
+inkblot,Inkblot HQ,inkblot.co,,,False,,False,False,False
+jollyroger,Jollyroger HQ,jollyroger.io,,,False,,False,False,False
+kingfisher,Kingfisher HQ,kingfisher.io,,,False,,False,False,False
+longbow,Longbow Health,longbow.dev,,,False,,False,False,False
+mistvale,Mistvale Labs,mistvale.dev,,,False,,False,False,False
+nightwatch,Nightwatch,nightwatch.co,,,False,,False,False,False
+openlane,Openlane Financial,openlane.co,,,False,,False,False,False
+paperkite,Paperkite,paperkite.co,,,False,,False,False,False
+quickbeam,Quickbeam Financial,quickbeam.dev,,,False,,False,False,False
+rainier,Rainier HQ,rainier.net,,,False,,False,False,False
+snowline,Snowline Health,snowline.net,,,False,,False,False,False
+thunderbay,Thunderbay Cloud,thunderbay.co,,,False,,False,False,False
+ultraviolet,Ultraviolet Financial,ultraviolet.co,,,False,,False,False,False
+voltara,Voltara Cloud,voltara.com,,,False,,False,False,False
+whitecliff,Whitecliff Health,whitecliff.com,,,False,,False,False,False
+yonder,Yonder Labs,yonder.io,,,False,,False,False,False
+zincworks,Zincworks,zincworks.net,,,False,,False,False,False
+aeroledger,Aeroledger Financial,aeroledger.com,,,False,,False,False,False
+bankwell,Bankwell HQ,bankwell.co,,,False,,False,False,False
+cardinalpay,Cardinalpay Financial,cardinalpay.net,,,False,,False,False,False
+dollarhive,Dollarhive Financial,dollarhive.io,,,False,,False,False,False
+equitylane,Equitylane Health,equitylane.com,,,False,,False,False,False
+fundora,Fundora HQ,fundora.co,,,False,,False,False,False
+gridmint,Gridmint Cloud,gridmint.io,,,False,,False,False,False
+helixpay,Helixpay Pay,helixpay.com,,,False,,False,False,False
+invoicely,Invoicely,invoicely.co,,,False,,False,False,False
+jetledger,Jetledger Health,jetledger.net,,,False,,False,False,False
+kitebank,Kitebank Financial,kitebank.net,,,False,,False,False,False
+lendora,Lendora HQ,lendora.com,,,False,,False,False,False
+mintpath,Mintpath Health,mintpath.io,,,False,,False,False,False
+novapay,Novapay Health,novapay.co,,,False,,False,False,False
+openledger,Openledger HQ,openledger.net,,,False,,False,False,False
+paynest,Paynest Cloud,paynest.io,,,False,,False,False,False
+quickclear,Quickclear Health,quickclear.net,,,False,,False,False,False
+riskora,Riskora HQ,riskora.net,,,False,,False,False,False
+spendwise,Spendwise Cloud,spendwise.io,,,False,,False,False,False
+trustlyx,Trustlyx,trustlyx.dev,,,False,,False,False,False
+upliftpay,Upliftpay Financial,upliftpay.io,,,False,,False,False,False
+vaultly,Vaultly Labs,vaultly.com,,,False,,False,False,False
+wiremint,Wiremint Pay,wiremint.co,,,False,,False,False,False
+yieldly,Yieldly HQ,yieldly.co,,,False,,False,False,False
+apploy,Apploy Labs,apploy.co,,,False,,False,False,False
+buildora,Buildora Pay,buildora.io,,,False,,False,False,False
+cloudnest,Cloudnest Systems,cloudnest.io,,,False,,False,False,False
+deployly,Deployly HQ,deployly.io,,,False,,False,False,False
+edgekit,Edgekit Financial,edgekit.co,,,False,,False,False,False

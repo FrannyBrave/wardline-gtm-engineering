@@ -1,0 +1,161 @@
+company_key,account_name,domain,sf_plan_tier,sf_contract_value,billing_source
+acme-health,Acme Health,acmehealth.com,Growth,42000,manual_invoice
+northstar-pay,Northstar Payments,northstarpay.com,Enterprise,90000,manual_invoice
+helio-cloud,Helio Cloud,heliocloud.com,Team,18000,stripe
+brightledger,Brightledger,brightledger.com,Growth,42000,manual_invoice
+cobalt,Cobalt,cobaltsaas.com,Team,18000,stripe
+pinecrest,Pinecrest Health,pinecresthealth.com,Growth,42000,manual_invoice
+nimbus-hr,Nimbus HR,nimbushr.com,Team,18000,stripe
+ledgerly,Ledgerly,ledgerly.com,Enterprise,110000,manual_invoice
+harborpay,HarborPay,harborpay.com,Growth,42000,manual_invoice
+quillstack,Quillstack,quillstack.com,Team,18000,stripe
+vividops,VividOps,vividops.com,Growth,42000,manual_invoice
+truewire,Truewire,truewire.com,Team,18000,stripe
+aperture,Aperture Pay,aperture.net,Enterprise,120000,manual_invoice
+bluepeak,Bluepeak Labs,bluepeak.dev,Growth,42000,manual_invoice
+cinder,Cinder Labs,cinder.com,Team,18000,stripe
+driftwood,Driftwood Financial,driftwood.io,Enterprise,88000,manual_invoice
+elmstreet,Elmstreet Labs,elmstreet.com,Growth,42000,manual_invoice
+fairwind,Fairwind Financial,fairwind.io,Growth,42000,manual_invoice
+goldleaf,Goldleaf Cloud,goldleaf.dev,Growth,42000,manual_invoice
+highline,Highline Financial,highline.io,Growth,42000,manual_invoice
+ironwood,Ironwood,ironwood.co,Team,18000,stripe
+juniper,Juniper Health,juniper.com,Team,18000,stripe
+keel,Keel Pay,keel.dev,Growth,42000,manual_invoice
+lumen,Lumen Systems,lumen.net,Team,18000,stripe
+maple,Maple Systems,maple.io,Growth,42000,manual_invoice
+northwind,Northwind Labs,northwind.com,Growth,42000,manual_invoice
+orchard,Orchard Pay,orchard.co,Growth,42000,manual_invoice
+pinnacle,Pinnacle,pinnacle.net,Team,18000,stripe
+quartz,Quartz Health,quartz.co,Growth,42000,manual_invoice
+redwood,Redwood Cloud,redwood.net,Growth,42000,manual_invoice
+summit,Summit,summit.com,Enterprise,88000,manual_invoice
+tidepool,Tidepool Systems,tidepool.net,Growth,42000,manual_invoice
+umbra,Umbra HQ,umbra.net,Team,18000,stripe
+valley,Valley,valley.co,Team,18000,stripe
+westbridge,Westbridge Systems,westbridge.net,Growth,42000,manual_invoice
+yellowfin,Yellowfin Health,yellowfin.co,Growth,42000,manual_invoice
+zephyr,Zephyr Labs,zephyr.dev,Growth,42000,manual_invoice
+amberly,Amberly HQ,amberly.co,Growth,42000,manual_invoice
+brookside,Brookside HQ,brookside.co,Enterprise,85000,manual_invoice
+clearwater,Clearwater HQ,clearwater.com,Growth,42000,manual_invoice
+daybreak,Daybreak Systems,daybreak.co,Growth,42000,manual_invoice
+evergreen,Evergreen Pay,evergreen.co,Growth,42000,manual_invoice
+foxglove,Foxglove Pay,foxglove.co,Team,18000,stripe
+granite,Granite Labs,granite.co,Enterprise,92000,manual_invoice
+horizon,Horizon Pay,horizon.dev,Enterprise,105000,manual_invoice
+ivory,Ivory,ivory.co,Team,18000,stripe
+jade,Jade Financial,jade.dev,Team,18000,stripe
+kestrel,Kestrel Cloud,kestrel.net,Growth,42000,manual_invoice
+larkspur,Larkspur Health,larkspur.com,Team,18000,stripe
+meadow,Meadow Pay,meadow.dev,Growth,42000,manual_invoice
+nightingale,Nightingale Labs,nightingale.dev,Enterprise,88000,manual_invoice
+opal,Opal Financial,opal.io,Team,18000,stripe
+parkside,Parkside Financial,parkside.net,Team,18000,stripe
+quarry,Quarry Financial,quarry.dev,Team,18000,stripe
+ridgeway,Ridgeway Pay,ridgeway.co,Team,18000,stripe
+silverline,Silverline HQ,silverline.net,Team,18000,stripe
+thornfield,Thornfield Pay,thornfield.com,Enterprise,105000,manual_invoice
+upland,Upland Systems,upland.dev,Growth,42000,manual_invoice
+violet,Violet Cloud,violet.dev,Team,18000,stripe
+willow,Willow Pay,willow.dev,Enterprise,92000,manual_invoice
+xenon,Xenon Systems,xenon.io,Growth,42000,manual_invoice
+yarrow,Yarrow,yarrow.com,Growth,42000,manual_invoice
+anchor,Anchor Systems,anchor.co,Team,18000,stripe
+beacon,Beacon Cloud,beacon.com,Team,18000,stripe
+copper,Copper Labs,copper.com,Growth,42000,manual_invoice
+dune,Dune Pay,dune.io,Team,18000,stripe
+ember,Ember HQ,ember.io,Team,18000,stripe
+flint,Flint Cloud,flint.net,Growth,42000,manual_invoice
+grove,Grove Pay,grove.com,Growth,42000,manual_invoice
+harborlight,Harborlight,harborlight.co,Growth,42000,manual_invoice
+inlet,Inlet HQ,inlet.com,Enterprise,105000,manual_invoice
+keystone,Keystone Health,keystone.dev,Team,18000,stripe
+lighthouse,Lighthouse Cloud,lighthouse.co,Growth,42000,manual_invoice
+mariner,Mariner Systems,mariner.co,Team,18000,stripe
+nexus,Nexus Cloud,nexus.co,Growth,42000,manual_invoice
+overlook,Overlook Pay,overlook.dev,Enterprise,120000,manual_invoice
+prairie,Prairie Financial,prairie.com,Enterprise,92000,manual_invoice
+quest,Quest HQ,quest.dev,Growth,42000,manual_invoice
+sable,Sable Financial,sable.co,Growth,42000,manual_invoice
+trailhead,Trailhead Health,trailhead.io,Team,18000,stripe
+union,Union Cloud,union.com,Growth,42000,manual_invoice
+vista,Vista,vista.net,Team,18000,stripe
+wharf,Wharf Health,wharf.dev,Growth,42000,manual_invoice
+yield,Yield HQ,yield.io,Team,18000,stripe
+alpine,Alpine Labs,alpine.net,Team,18000,stripe
+bayside,Bayside Pay,bayside.com,Growth,42000,manual_invoice
+crest,Crest Systems,crest.dev,Team,18000,stripe
+delta,Delta,delta.net,Growth,42000,manual_invoice
+eastgate,Eastgate Labs,eastgate.io,Growth,42000,manual_invoice
+fieldstone,Fieldstone Financial,fieldstone.net,Team,18000,stripe
+glen,Glen Financial,glen.com,Enterprise,88000,manual_invoice
+hillcrest,Hillcrest Systems,hillcrest.com,Enterprise,88000,manual_invoice
+isle,Isle Cloud,isle.net,Growth,42000,manual_invoice
+jetty,Jetty Systems,jetty.co,Team,18000,stripe
+knoll,Knoll HQ,knoll.net,Growth,42000,manual_invoice
+lakefront,Lakefront Cloud,lakefront.net,Team,18000,stripe
+millstone,Millstone Health,millstone.net,Growth,42000,manual_invoice
+narrows,Narrows HQ,narrows.com,Team,18000,stripe
+oakmont,Oakmont Systems,oakmont.net,Enterprise,105000,manual_invoice
+pier,Pier,pier.net,Growth,42000,manual_invoice
+riverside,Riverside Financial,riverside.dev,Growth,42000,manual_invoice
+stonegate,Stonegate Financial,stonegate.dev,Team,18000,stripe
+terrace,Terrace Cloud,terrace.net,Growth,42000,manual_invoice
+upton,Upton Health,upton.dev,Team,18000,stripe
+vale,Vale Financial,vale.io,Growth,42000,manual_invoice
+woodland,Woodland Health,woodland.com,Growth,42000,manual_invoice
+ashford,Ashford Cloud,ashford.co,Growth,42000,manual_invoice
+birch,Birch HQ,birch.net,Team,18000,stripe
+canyon,Canyon Systems,canyon.io,Team,18000,stripe
+dover,Dover Systems,dover.io,Enterprise,85000,manual_invoice
+essex,Essex Financial,essex.com,Growth,42000,manual_invoice
+fairfax,Fairfax Health,fairfax.com,Growth,42000,manual_invoice
+gibson,Gibson HQ,gibson.net,Growth,42000,manual_invoice
+hampton,Hampton,hampton.net,Team,18000,stripe
+ingram,Ingram Labs,ingram.dev,Enterprise,85000,manual_invoice
+kingsley,Kingsley HQ,kingsley.com,Team,18000,stripe
+langley,Langley Systems,langley.net,Enterprise,88000,manual_invoice
+monroe,Monroe Pay,monroe.dev,Team,18000,stripe
+newbury,Newbury Cloud,newbury.com,Growth,42000,manual_invoice
+osprey,Osprey Financial,osprey.co,Team,18000,stripe
+prescott,Prescott Pay,prescott.dev,Growth,42000,manual_invoice
+radcliffe,Radcliffe Cloud,radcliffe.co,Growth,42000,manual_invoice
+sutton,Sutton,sutton.net,Enterprise,105000,manual_invoice
+trenton,Trenton Pay,trenton.net,Team,18000,stripe
+ulster,Ulster Cloud,ulster.dev,Team,18000,stripe
+vernon,Vernon Systems,vernon.io,Growth,42000,manual_invoice
+waverly,Waverly Health,waverly.co,Enterprise,105000,manual_invoice
+yorktown,Yorktown Health,yorktown.io,Growth,42000,manual_invoice
+alder,Alder,alder.co,Enterprise,85000,manual_invoice
+bramble,Bramble HQ,bramble.com,Growth,42000,manual_invoice
+cedar,Cedar Pay,cedar.com,Enterprise,105000,manual_invoice
+dunbar,Dunbar,dunbar.co,Enterprise,85000,manual_invoice
+ellison,Ellison HQ,ellison.net,Enterprise,120000,manual_invoice
+fulton,Fulton Systems,fulton.co,Growth,42000,manual_invoice
+garrison,Garrison Labs,garrison.co,Growth,42000,manual_invoice
+hadley,Hadley Financial,hadley.com,Team,18000,stripe
+iverson,Iverson HQ,iverson.io,Team,18000,stripe
+jasper,Jasper Pay,jasper.co,Team,18000,stripe
+kendall,Kendall Health,kendall.net,Team,18000,stripe
+lockhart,Lockhart HQ,lockhart.io,Growth,42000,manual_invoice
+merritt,Merritt Systems,merritt.net,Growth,42000,manual_invoice
+nolan,Nolan Labs,nolan.dev,Enterprise,88000,manual_invoice
+osborne,Osborne,osborne.com,Enterprise,105000,manual_invoice
+pemberly,Pemberly Labs,pemberly.com,Enterprise,120000,manual_invoice
+quincy,Quincy HQ,quincy.dev,Growth,42000,manual_invoice
+rowan,Rowan Labs,rowan.net,Team,18000,stripe
+sheffield,Sheffield Financial,sheffield.dev,Growth,42000,manual_invoice
+talbot,Talbot HQ,talbot.io,Growth,42000,manual_invoice
+underwood,Underwood Labs,underwood.co,Growth,42000,manual_invoice
+vaughn,Vaughn HQ,vaughn.com,Team,18000,stripe
+whitaker,Whitaker Cloud,whitaker.co,Growth,42000,manual_invoice
+yorke,Yorke Labs,yorke.co,Team,18000,stripe
+adler,Adler,adler.net,Growth,42000,manual_invoice
+barrett,Barrett HQ,barrett.co,Growth,42000,manual_invoice
+callahan,Callahan Health,callahan.com,Enterprise,120000,manual_invoice
+donovan,Donovan HQ,donovan.co,Growth,42000,manual_invoice
+farrell,Farrell,farrell.com,Growth,42000,manual_invoice
+gallagher,Gallagher Systems,gallagher.co,Growth,42000,manual_invoice
+hollis,Hollis Financial,hollis.net,Team,18000,stripe
+ibarra,Ibarra,ibarra.io,Growth,42000,manual_invoice

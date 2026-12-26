@@ -1,0 +1,728 @@
+ticket_id,company_key,account_name,domain,ticket_type,status,priority,subject,created_at,requester_email
+10001,acme-health,Acme Health,acmehealth.com,setup,open,high,SSO setup blocked,2026-12-11,it@acmehealth.com
+10002,acme-health,Acme Health,acmehealth.com,setup,open,high,Jira integration waiting on admin,2026-11-24,it@acmehealth.com
+10003,acme-health,Acme Health,acmehealth.com,setup,open,high,SSO setup blocked,2026-12-13,it@acmehealth.com
+10004,acme-health,Acme Health,acmehealth.com,setup,open,high,SSO setup blocked,2026-12-09,it@acmehealth.com
+10005,acme-health,Acme Health,acmehealth.com,setup,open,high,Jira integration waiting on admin,2026-11-11,it@acmehealth.com
+10006,acme-health,Acme Health,acmehealth.com,setup,open,high,Need AWS IAM role for scanner,2026-10-17,it@acmehealth.com
+10007,acme-health,Acme Health,acmehealth.com,setup,open,high,Azure subscription not listing VMs,2026-12-13,it@acmehealth.com
+10008,acme-health,Acme Health,acmehealth.com,setup,open,high,SSO setup blocked,2026-10-19,it@acmehealth.com
+10009,acme-health,Acme Health,acmehealth.com,setup,open,high,GCP project connection failing,2026-12-21,it@acmehealth.com
+10010,acme-health,Acme Health,acmehealth.com,setup,open,high,GCP project connection failing,2026-11-08,it@acmehealth.com
+10011,acme-health,Acme Health,acmehealth.com,setup,open,high,GCP project connection failing,2026-12-14,it@acmehealth.com
+10012,acme-health,Acme Health,acmehealth.com,setup,open,high,Jira integration waiting on admin,2026-11-12,it@acmehealth.com
+10013,acme-health,Acme Health,acmehealth.com,setup,open,high,Azure subscription not listing VMs,2026-11-14,it@acmehealth.com
+10014,acme-health,Acme Health,acmehealth.com,setup,open,high,Azure subscription not listing VMs,2026-12-13,it@acmehealth.com
+10015,acme-health,Acme Health,acmehealth.com,setup,open,high,GCP project connection failing,2026-10-26,it@acmehealth.com
+10016,acme-health,Acme Health,acmehealth.com,setup,open,high,SSO setup blocked,2026-12-09,it@acmehealth.com
+10017,acme-health,Acme Health,acmehealth.com,setup,open,high,SSO setup blocked,2026-12-18,it@acmehealth.com
+10018,acme-health,Acme Health,acmehealth.com,setup,open,high,SSO setup blocked,2026-11-27,it@acmehealth.com
+10019,acme-health,Acme Health,acmehealth.com,setup,open,high,SSO setup blocked,2026-10-21,it@acmehealth.com
+10020,acme-health,Acme Health,acmehealth.com,setup,open,high,Jira integration waiting on admin,2026-11-15,it@acmehealth.com
+10021,acme-health,Acme Health,acmehealth.com,setup,open,high,Azure subscription not listing VMs,2026-12-01,it@acmehealth.com
+10022,acme-health,Acme Health,acmehealth.com,setup,open,high,Need AWS IAM role for scanner,2026-12-05,it@acmehealth.com
+10023,acme-health,Acme Health,acmehealth.com,setup,open,high,Need AWS IAM role for scanner,2026-11-30,it@acmehealth.com
+10024,acme-health,Acme Health,acmehealth.com,setup,open,high,GCP project connection failing,2026-12-12,it@acmehealth.com
+10025,acme-health,Acme Health,acmehealth.com,support,pending,low,False positive on public snapshot,2026-09-09,secops@acmehealth.com
+10026,acme-health,Acme Health,acmehealth.com,support,solved,high,Question about coverage,2026-11-21,secops@acmehealth.com
+10027,northstar-pay,Northstar Payments,northstarpay.com,setup,open,high,Jira integration waiting on admin,2026-11-05,it@northstarpay.com
+10028,northstar-pay,Northstar Payments,northstarpay.com,setup,open,high,Need AWS IAM role for scanner,2026-12-21,it@northstarpay.com
+10029,northstar-pay,Northstar Payments,northstarpay.com,setup,open,high,GCP project connection failing,2026-11-05,it@northstarpay.com
+10030,northstar-pay,Northstar Payments,northstarpay.com,setup,open,high,Azure subscription not listing VMs,2026-11-28,it@northstarpay.com
+10031,northstar-pay,Northstar Payments,northstarpay.com,setup,open,high,SSO setup blocked,2026-12-17,it@northstarpay.com
+10032,northstar-pay,Northstar Payments,northstarpay.com,setup,open,high,Need AWS IAM role for scanner,2026-11-11,it@northstarpay.com
+10033,northstar-pay,Northstar Payments,northstarpay.com,setup,open,high,Jira integration waiting on admin,2026-12-19,it@northstarpay.com
+10034,northstar-pay,Northstar Payments,northstarpay.com,setup,open,high,GCP project connection failing,2026-12-22,it@northstarpay.com
+10035,northstar-pay,Northstar Payments,northstarpay.com,setup,open,high,Need AWS IAM role for scanner,2026-12-17,it@northstarpay.com
+10036,northstar-pay,Northstar Payments,northstarpay.com,setup,open,high,Jira integration waiting on admin,2026-12-10,it@northstarpay.com
+10037,northstar-pay,Northstar Payments,northstarpay.com,setup,open,high,Jira integration waiting on admin,2026-10-23,it@northstarpay.com
+10038,northstar-pay,Northstar Payments,northstarpay.com,setup,open,high,SSO setup blocked,2026-10-16,it@northstarpay.com
+10039,northstar-pay,Northstar Payments,northstarpay.com,setup,open,high,GCP project connection failing,2026-10-31,it@northstarpay.com
+10040,northstar-pay,Northstar Payments,northstarpay.com,setup,open,high,Azure subscription not listing VMs,2026-10-25,it@northstarpay.com
+10041,northstar-pay,Northstar Payments,northstarpay.com,setup,open,high,GCP project connection failing,2026-11-20,it@northstarpay.com
+10042,northstar-pay,Northstar Payments,northstarpay.com,setup,open,high,Azure subscription not listing VMs,2026-11-23,it@northstarpay.com
+10043,northstar-pay,Northstar Payments,northstarpay.com,setup,open,high,Jira integration waiting on admin,2026-10-25,it@northstarpay.com
+10044,northstar-pay,Northstar Payments,northstarpay.com,setup,open,high,Azure subscription not listing VMs,2026-12-16,it@northstarpay.com
+10045,northstar-pay,Northstar Payments,northstarpay.com,setup,open,high,Need AWS IAM role for scanner,2026-12-12,it@northstarpay.com
+10046,northstar-pay,Northstar Payments,northstarpay.com,setup,open,high,Jira integration waiting on admin,2026-11-20,it@northstarpay.com
+10047,northstar-pay,Northstar Payments,northstarpay.com,setup,open,high,SSO setup blocked,2026-12-04,it@northstarpay.com
+10048,northstar-pay,Northstar Payments,northstarpay.com,setup,open,high,Need AWS IAM role for scanner,2026-10-30,it@northstarpay.com
+10049,northstar-pay,Northstar Payments,northstarpay.com,setup,open,high,Azure subscription not listing VMs,2026-12-10,it@northstarpay.com
+10050,northstar-pay,Northstar Payments,northstarpay.com,setup,pending,high,Jira integration waiting on admin,2026-12-21,it@northstarpay.com
+10051,northstar-pay,Northstar Payments,northstarpay.com,support,pending,normal,Slack alert not firing,2026-10-19,secops@northstarpay.com
+10052,northstar-pay,Northstar Payments,northstarpay.com,support,solved,high,False positive on public snapshot,2026-10-25,secops@northstarpay.com
+10053,northstar-pay,Northstar Payments,northstarpay.com,support,solved,low,Question about coverage,2026-11-18,secops@northstarpay.com
+10054,northstar-pay,Northstar Payments,northstarpay.com,support,closed,normal,Slack alert not firing,2026-09-19,secops@northstarpay.com
+10055,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,Jira integration waiting on admin,2026-10-16,it@heliocloud.com
+10056,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,GCP project connection failing,2026-12-02,it@heliocloud.com
+10057,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,Need AWS IAM role for scanner,2026-12-17,it@heliocloud.com
+10058,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,GCP project connection failing,2026-10-25,it@heliocloud.com
+10059,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,Need AWS IAM role for scanner,2026-11-02,it@heliocloud.com
+10060,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,SSO setup blocked,2026-12-01,it@heliocloud.com
+10061,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,SSO setup blocked,2026-12-08,it@heliocloud.com
+10062,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,Need AWS IAM role for scanner,2026-10-22,it@heliocloud.com
+10063,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,Jira integration waiting on admin,2026-10-24,it@heliocloud.com
+10064,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,Need AWS IAM role for scanner,2026-12-13,it@heliocloud.com
+10065,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,Need AWS IAM role for scanner,2026-12-13,it@heliocloud.com
+10066,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,Azure subscription not listing VMs,2026-10-15,it@heliocloud.com
+10067,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,Jira integration waiting on admin,2026-11-26,it@heliocloud.com
+10068,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,Need AWS IAM role for scanner,2026-11-04,it@heliocloud.com
+10069,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,Need AWS IAM role for scanner,2026-12-14,it@heliocloud.com
+10070,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,Jira integration waiting on admin,2026-12-20,it@heliocloud.com
+10071,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,GCP project connection failing,2026-10-17,it@heliocloud.com
+10072,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,Need AWS IAM role for scanner,2026-11-06,it@heliocloud.com
+10073,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,Need AWS IAM role for scanner,2026-11-15,it@heliocloud.com
+10074,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,Need AWS IAM role for scanner,2026-12-04,it@heliocloud.com
+10075,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,Need AWS IAM role for scanner,2026-11-24,it@heliocloud.com
+10076,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,Azure subscription not listing VMs,2026-11-08,it@heliocloud.com
+10077,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,Need AWS IAM role for scanner,2026-12-03,it@heliocloud.com
+10078,helio-cloud,Helio Cloud,heliocloud.com,setup,open,high,Azure subscription not listing VMs,2026-12-14,it@heliocloud.com
+10079,helio-cloud,Helio Cloud,heliocloud.com,support,closed,high,Need export of last scan,2026-09-12,secops@heliocloud.com
+10080,helio-cloud,Helio Cloud,heliocloud.com,support,solved,normal,Need export of last scan,2026-09-12,secops@heliocloud.com
+10081,brightledger,Brightledger,brightledger.com,setup,open,high,Azure subscription not listing VMs,2026-11-22,it@brightledger.com
+10082,brightledger,Brightledger,brightledger.com,setup,open,high,GCP project connection failing,2026-10-25,it@brightledger.com
+10083,brightledger,Brightledger,brightledger.com,setup,open,high,GCP project connection failing,2026-11-15,it@brightledger.com
+10084,brightledger,Brightledger,brightledger.com,setup,open,high,Azure subscription not listing VMs,2026-11-27,it@brightledger.com
+10085,brightledger,Brightledger,brightledger.com,setup,open,high,SSO setup blocked,2026-10-24,it@brightledger.com
+10086,brightledger,Brightledger,brightledger.com,setup,open,high,Jira integration waiting on admin,2026-11-22,it@brightledger.com
+10087,brightledger,Brightledger,brightledger.com,setup,open,high,Azure subscription not listing VMs,2026-10-26,it@brightledger.com
+10088,brightledger,Brightledger,brightledger.com,setup,open,high,SSO setup blocked,2026-12-06,it@brightledger.com
+10089,brightledger,Brightledger,brightledger.com,setup,open,high,Need AWS IAM role for scanner,2026-11-08,it@brightledger.com
+10090,brightledger,Brightledger,brightledger.com,setup,open,high,SSO setup blocked,2026-11-09,it@brightledger.com
+10091,brightledger,Brightledger,brightledger.com,setup,open,high,GCP project connection failing,2026-11-09,it@brightledger.com
+10092,brightledger,Brightledger,brightledger.com,setup,open,high,SSO setup blocked,2026-12-19,it@brightledger.com
+10093,brightledger,Brightledger,brightledger.com,setup,open,high,Jira integration waiting on admin,2026-11-23,it@brightledger.com
+10094,brightledger,Brightledger,brightledger.com,setup,open,high,Azure subscription not listing VMs,2026-12-05,it@brightledger.com
+10095,brightledger,Brightledger,brightledger.com,setup,open,high,Need AWS IAM role for scanner,2026-10-17,it@brightledger.com
+10096,brightledger,Brightledger,brightledger.com,setup,open,high,Azure subscription not listing VMs,2026-12-11,it@brightledger.com
+10097,brightledger,Brightledger,brightledger.com,setup,open,high,GCP project connection failing,2026-11-17,it@brightledger.com
+10098,brightledger,Brightledger,brightledger.com,setup,open,high,GCP project connection failing,2026-11-25,it@brightledger.com
+10099,brightledger,Brightledger,brightledger.com,setup,open,high,Need AWS IAM role for scanner,2026-11-24,it@brightledger.com
+10100,brightledger,Brightledger,brightledger.com,setup,open,high,Jira integration waiting on admin,2026-10-23,it@brightledger.com
+10101,brightledger,Brightledger,brightledger.com,setup,open,high,SSO setup blocked,2026-10-26,it@brightledger.com
+10102,brightledger,Brightledger,brightledger.com,setup,open,high,GCP project connection failing,2026-11-30,it@brightledger.com
+10103,brightledger,Brightledger,brightledger.com,setup,pending,high,SSO setup blocked,2026-12-04,it@brightledger.com
+10104,brightledger,Brightledger,brightledger.com,setup,pending,high,SSO setup blocked,2026-10-17,it@brightledger.com
+10105,brightledger,Brightledger,brightledger.com,support,closed,high,Question about coverage,2026-11-18,secops@brightledger.com
+10106,brightledger,Brightledger,brightledger.com,support,open,low,Need export of last scan,2026-11-02,secops@brightledger.com
+10107,cobalt,Cobalt,cobaltsaas.com,setup,open,high,Azure subscription not listing VMs,2026-11-23,it@cobaltsaas.com
+10108,cobalt,Cobalt,cobaltsaas.com,setup,open,high,Azure subscription not listing VMs,2026-11-03,it@cobaltsaas.com
+10109,cobalt,Cobalt,cobaltsaas.com,setup,open,high,Jira integration waiting on admin,2026-11-19,it@cobaltsaas.com
+10110,cobalt,Cobalt,cobaltsaas.com,setup,open,high,Azure subscription not listing VMs,2026-12-09,it@cobaltsaas.com
+10111,cobalt,Cobalt,cobaltsaas.com,setup,open,high,Azure subscription not listing VMs,2026-10-23,it@cobaltsaas.com
+10112,cobalt,Cobalt,cobaltsaas.com,setup,open,high,Azure subscription not listing VMs,2026-11-11,it@cobaltsaas.com
+10113,cobalt,Cobalt,cobaltsaas.com,setup,open,high,Jira integration waiting on admin,2026-10-18,it@cobaltsaas.com
+10114,cobalt,Cobalt,cobaltsaas.com,setup,open,high,Azure subscription not listing VMs,2026-10-17,it@cobaltsaas.com
+10115,cobalt,Cobalt,cobaltsaas.com,setup,open,high,Azure subscription not listing VMs,2026-11-09,it@cobaltsaas.com
+10116,cobalt,Cobalt,cobaltsaas.com,setup,open,high,Jira integration waiting on admin,2026-10-24,it@cobaltsaas.com
+10117,cobalt,Cobalt,cobaltsaas.com,setup,open,high,Need AWS IAM role for scanner,2026-11-19,it@cobaltsaas.com
+10118,cobalt,Cobalt,cobaltsaas.com,setup,open,high,GCP project connection failing,2026-12-02,it@cobaltsaas.com
+10119,cobalt,Cobalt,cobaltsaas.com,setup,open,high,Jira integration waiting on admin,2026-11-03,it@cobaltsaas.com
+10120,cobalt,Cobalt,cobaltsaas.com,setup,open,high,SSO setup blocked,2026-11-16,it@cobaltsaas.com
+10121,cobalt,Cobalt,cobaltsaas.com,setup,open,high,Need AWS IAM role for scanner,2026-11-30,it@cobaltsaas.com
+10122,cobalt,Cobalt,cobaltsaas.com,setup,open,high,GCP project connection failing,2026-11-10,it@cobaltsaas.com
+10123,cobalt,Cobalt,cobaltsaas.com,setup,open,high,Need AWS IAM role for scanner,2026-12-12,it@cobaltsaas.com
+10124,cobalt,Cobalt,cobaltsaas.com,setup,open,high,Need AWS IAM role for scanner,2026-10-21,it@cobaltsaas.com
+10125,cobalt,Cobalt,cobaltsaas.com,setup,open,high,Jira integration waiting on admin,2026-11-22,it@cobaltsaas.com
+10126,cobalt,Cobalt,cobaltsaas.com,setup,open,high,GCP project connection failing,2026-10-28,it@cobaltsaas.com
+10127,cobalt,Cobalt,cobaltsaas.com,setup,open,high,Azure subscription not listing VMs,2026-12-08,it@cobaltsaas.com
+10128,cobalt,Cobalt,cobaltsaas.com,setup,open,high,Jira integration waiting on admin,2026-11-14,it@cobaltsaas.com
+10129,cobalt,Cobalt,cobaltsaas.com,setup,pending,high,Need AWS IAM role for scanner,2026-11-17,it@cobaltsaas.com
+10130,cobalt,Cobalt,cobaltsaas.com,setup,open,high,Need AWS IAM role for scanner,2026-10-27,it@cobaltsaas.com
+10131,pinecrest,Pinecrest Health,pinecresthealth.com,setup,open,high,Jira integration waiting on admin,2026-10-21,it@pinecresthealth.com
+10132,pinecrest,Pinecrest Health,pinecresthealth.com,setup,open,high,SSO setup blocked,2026-10-27,it@pinecresthealth.com
+10133,pinecrest,Pinecrest Health,pinecresthealth.com,setup,open,high,GCP project connection failing,2026-11-11,it@pinecresthealth.com
+10134,pinecrest,Pinecrest Health,pinecresthealth.com,setup,open,high,GCP project connection failing,2026-11-03,it@pinecresthealth.com
+10135,pinecrest,Pinecrest Health,pinecresthealth.com,setup,open,high,GCP project connection failing,2026-12-04,it@pinecresthealth.com
+10136,pinecrest,Pinecrest Health,pinecresthealth.com,setup,open,high,Jira integration waiting on admin,2026-11-24,it@pinecresthealth.com
+10137,pinecrest,Pinecrest Health,pinecresthealth.com,setup,open,high,GCP project connection failing,2026-11-12,it@pinecresthealth.com
+10138,pinecrest,Pinecrest Health,pinecresthealth.com,setup,open,high,Azure subscription not listing VMs,2026-12-08,it@pinecresthealth.com
+10139,pinecrest,Pinecrest Health,pinecresthealth.com,setup,open,high,Need AWS IAM role for scanner,2026-12-16,it@pinecresthealth.com
+10140,pinecrest,Pinecrest Health,pinecresthealth.com,setup,open,high,Jira integration waiting on admin,2026-10-29,it@pinecresthealth.com
+10141,pinecrest,Pinecrest Health,pinecresthealth.com,setup,open,high,Azure subscription not listing VMs,2026-11-05,it@pinecresthealth.com
+10142,pinecrest,Pinecrest Health,pinecresthealth.com,setup,open,high,GCP project connection failing,2026-10-28,it@pinecresthealth.com
+10143,pinecrest,Pinecrest Health,pinecresthealth.com,setup,open,high,GCP project connection failing,2026-12-19,it@pinecresthealth.com
+10144,pinecrest,Pinecrest Health,pinecresthealth.com,setup,open,high,Need AWS IAM role for scanner,2026-10-15,it@pinecresthealth.com
+10145,pinecrest,Pinecrest Health,pinecresthealth.com,setup,open,high,GCP project connection failing,2026-12-08,it@pinecresthealth.com
+10146,pinecrest,Pinecrest Health,pinecresthealth.com,setup,open,high,Jira integration waiting on admin,2026-11-14,it@pinecresthealth.com
+10147,pinecrest,Pinecrest Health,pinecresthealth.com,setup,open,high,Jira integration waiting on admin,2026-10-29,it@pinecresthealth.com
+10148,pinecrest,Pinecrest Health,pinecresthealth.com,setup,open,high,Jira integration waiting on admin,2026-11-11,it@pinecresthealth.com
+10149,pinecrest,Pinecrest Health,pinecresthealth.com,setup,open,high,Azure subscription not listing VMs,2026-11-05,it@pinecresthealth.com
+10150,pinecrest,Pinecrest Health,pinecresthealth.com,setup,open,high,Need AWS IAM role for scanner,2026-11-30,it@pinecresthealth.com
+10151,pinecrest,Pinecrest Health,pinecresthealth.com,setup,open,high,SSO setup blocked,2026-12-07,it@pinecresthealth.com
+10152,pinecrest,Pinecrest Health,pinecresthealth.com,setup,open,high,SSO setup blocked,2026-10-26,it@pinecresthealth.com
+10153,pinecrest,Pinecrest Health,pinecresthealth.com,setup,pending,high,Need AWS IAM role for scanner,2026-12-11,it@pinecresthealth.com
+10154,pinecrest,Pinecrest Health,pinecresthealth.com,setup,open,high,SSO setup blocked,2026-12-09,it@pinecresthealth.com
+10155,pinecrest,Pinecrest Health,pinecresthealth.com,support,open,low,Question about coverage,2026-11-19,secops@pinecresthealth.com
+10156,pinecrest,Pinecrest Health,pinecresthealth.com,support,pending,low,Slack alert not firing,2026-09-19,secops@pinecresthealth.com
+10157,nimbus-hr,Nimbus HR,nimbushr.com,setup,open,high,GCP project connection failing,2026-10-30,it@nimbushr.com
+10158,nimbus-hr,Nimbus HR,nimbushr.com,setup,open,high,Azure subscription not listing VMs,2026-11-10,it@nimbushr.com
+10159,nimbus-hr,Nimbus HR,nimbushr.com,setup,open,high,Need AWS IAM role for scanner,2026-11-10,it@nimbushr.com
+10160,nimbus-hr,Nimbus HR,nimbushr.com,setup,open,high,GCP project connection failing,2026-12-01,it@nimbushr.com
+10161,nimbus-hr,Nimbus HR,nimbushr.com,setup,open,high,SSO setup blocked,2026-11-29,it@nimbushr.com
+10162,nimbus-hr,Nimbus HR,nimbushr.com,setup,open,high,Jira integration waiting on admin,2026-11-05,it@nimbushr.com
+10163,nimbus-hr,Nimbus HR,nimbushr.com,setup,open,high,GCP project connection failing,2026-12-12,it@nimbushr.com
+10164,nimbus-hr,Nimbus HR,nimbushr.com,setup,open,high,Azure subscription not listing VMs,2026-11-23,it@nimbushr.com
+10165,nimbus-hr,Nimbus HR,nimbushr.com,setup,open,high,Azure subscription not listing VMs,2026-10-17,it@nimbushr.com
+10166,nimbus-hr,Nimbus HR,nimbushr.com,setup,open,high,Jira integration waiting on admin,2026-10-18,it@nimbushr.com
+10167,nimbus-hr,Nimbus HR,nimbushr.com,setup,open,high,Need AWS IAM role for scanner,2026-11-16,it@nimbushr.com
+10168,nimbus-hr,Nimbus HR,nimbushr.com,setup,open,high,SSO setup blocked,2026-11-18,it@nimbushr.com
+10169,nimbus-hr,Nimbus HR,nimbushr.com,setup,open,high,Need AWS IAM role for scanner,2026-12-17,it@nimbushr.com
+10170,nimbus-hr,Nimbus HR,nimbushr.com,setup,open,high,Jira integration waiting on admin,2026-12-08,it@nimbushr.com
+10171,nimbus-hr,Nimbus HR,nimbushr.com,setup,open,high,Jira integration waiting on admin,2026-11-05,it@nimbushr.com
+10172,nimbus-hr,Nimbus HR,nimbushr.com,setup,open,high,GCP project connection failing,2026-12-22,it@nimbushr.com
+10173,nimbus-hr,Nimbus HR,nimbushr.com,setup,open,high,Jira integration waiting on admin,2026-10-24,it@nimbushr.com
+10174,nimbus-hr,Nimbus HR,nimbushr.com,setup,open,high,Azure subscription not listing VMs,2026-10-31,it@nimbushr.com
+10175,nimbus-hr,Nimbus HR,nimbushr.com,setup,open,high,SSO setup blocked,2026-11-20,it@nimbushr.com
+10176,nimbus-hr,Nimbus HR,nimbushr.com,setup,open,high,Need AWS IAM role for scanner,2026-11-04,it@nimbushr.com
+10177,nimbus-hr,Nimbus HR,nimbushr.com,setup,open,high,GCP project connection failing,2026-12-05,it@nimbushr.com
+10178,nimbus-hr,Nimbus HR,nimbushr.com,setup,open,high,GCP project connection failing,2026-12-02,it@nimbushr.com
+10179,nimbus-hr,Nimbus HR,nimbushr.com,setup,open,high,GCP project connection failing,2026-12-16,it@nimbushr.com
+10180,nimbus-hr,Nimbus HR,nimbushr.com,setup,pending,high,Azure subscription not listing VMs,2026-12-20,it@nimbushr.com
+10181,nimbus-hr,Nimbus HR,nimbushr.com,support,closed,low,Slack alert not firing,2026-11-22,secops@nimbushr.com
+10182,nimbus-hr,Nimbus HR,nimbushr.com,support,pending,low,Slack alert not firing,2026-12-01,secops@nimbushr.com
+10183,ledgerly,Ledgerly,ledgerly.com,setup,open,high,GCP project connection failing,2026-11-16,it@ledgerly.com
+10184,ledgerly,Ledgerly,ledgerly.com,setup,open,high,GCP project connection failing,2026-12-09,it@ledgerly.com
+10185,ledgerly,Ledgerly,ledgerly.com,setup,open,high,Jira integration waiting on admin,2026-12-11,it@ledgerly.com
+10186,ledgerly,Ledgerly,ledgerly.com,setup,open,high,SSO setup blocked,2026-11-11,it@ledgerly.com
+10187,ledgerly,Ledgerly,ledgerly.com,setup,open,high,Need AWS IAM role for scanner,2026-12-19,it@ledgerly.com
+10188,ledgerly,Ledgerly,ledgerly.com,setup,open,high,Azure subscription not listing VMs,2026-11-04,it@ledgerly.com
+10189,ledgerly,Ledgerly,ledgerly.com,setup,open,high,Need AWS IAM role for scanner,2026-11-16,it@ledgerly.com
+10190,ledgerly,Ledgerly,ledgerly.com,setup,open,high,Azure subscription not listing VMs,2026-11-21,it@ledgerly.com
+10191,ledgerly,Ledgerly,ledgerly.com,setup,open,high,Jira integration waiting on admin,2026-11-01,it@ledgerly.com
+10192,ledgerly,Ledgerly,ledgerly.com,setup,open,high,Jira integration waiting on admin,2026-12-16,it@ledgerly.com
+10193,ledgerly,Ledgerly,ledgerly.com,setup,open,high,SSO setup blocked,2026-11-19,it@ledgerly.com
+10194,ledgerly,Ledgerly,ledgerly.com,setup,open,high,Jira integration waiting on admin,2026-11-28,it@ledgerly.com
+10195,ledgerly,Ledgerly,ledgerly.com,setup,open,high,Azure subscription not listing VMs,2026-10-15,it@ledgerly.com
+10196,ledgerly,Ledgerly,ledgerly.com,setup,open,high,SSO setup blocked,2026-11-17,it@ledgerly.com
+10197,ledgerly,Ledgerly,ledgerly.com,setup,open,high,Need AWS IAM role for scanner,2026-11-20,it@ledgerly.com
+10198,ledgerly,Ledgerly,ledgerly.com,setup,open,high,SSO setup blocked,2026-12-10,it@ledgerly.com
+10199,ledgerly,Ledgerly,ledgerly.com,setup,open,high,GCP project connection failing,2026-11-23,it@ledgerly.com
+10200,ledgerly,Ledgerly,ledgerly.com,setup,open,high,Azure subscription not listing VMs,2026-11-18,it@ledgerly.com
+10201,ledgerly,Ledgerly,ledgerly.com,setup,open,high,Need AWS IAM role for scanner,2026-10-24,it@ledgerly.com
+10202,ledgerly,Ledgerly,ledgerly.com,setup,open,high,SSO setup blocked,2026-11-28,it@ledgerly.com
+10203,ledgerly,Ledgerly,ledgerly.com,setup,open,high,Need AWS IAM role for scanner,2026-11-22,it@ledgerly.com
+10204,ledgerly,Ledgerly,ledgerly.com,setup,open,high,Azure subscription not listing VMs,2026-12-03,it@ledgerly.com
+10205,ledgerly,Ledgerly,ledgerly.com,setup,pending,high,GCP project connection failing,2026-11-07,it@ledgerly.com
+10206,ledgerly,Ledgerly,ledgerly.com,setup,open,high,GCP project connection failing,2026-11-06,it@ledgerly.com
+10207,ledgerly,Ledgerly,ledgerly.com,support,solved,normal,Slack alert not firing,2026-10-05,secops@ledgerly.com
+10208,harborpay,HarborPay,harborpay.com,setup,open,high,Jira integration waiting on admin,2026-10-30,it@harborpay.com
+10209,harborpay,HarborPay,harborpay.com,setup,pending,low,Jira integration waiting on admin,2026-12-01,it@harborpay.com
+10210,harborpay,HarborPay,harborpay.com,support,closed,normal,Need export of last scan,2026-11-23,secops@harborpay.com
+10211,harborpay,HarborPay,harborpay.com,support,solved,normal,Slack alert not firing,2026-12-13,secops@harborpay.com
+10212,quillstack,Quillstack,quillstack.com,support,closed,low,Question about coverage,2026-11-25,secops@quillstack.com
+10213,quillstack,Quillstack,quillstack.com,support,pending,normal,False positive on public snapshot,2026-10-25,secops@quillstack.com
+10214,vividops,VividOps,vividops.com,support,pending,low,Need export of last scan,2026-09-23,secops@vividops.com
+10215,vividops,VividOps,vividops.com,support,closed,normal,False positive on public snapshot,2026-09-25,secops@vividops.com
+10216,vividops,VividOps,vividops.com,support,solved,high,Question about coverage,2026-10-04,secops@vividops.com
+10217,truewire,Truewire,truewire.com,setup,open,normal,Jira integration waiting on admin,2026-12-20,it@truewire.com
+10218,truewire,Truewire,truewire.com,support,closed,low,Need export of last scan,2026-09-17,secops@truewire.com
+10219,truewire,Truewire,truewire.com,support,pending,low,Need export of last scan,2026-09-23,secops@truewire.com
+10220,aperture,Aperture Pay,aperture.net,setup,open,high,Need AWS IAM role for scanner,2026-11-01,it@aperture.net
+10221,aperture,Aperture Pay,aperture.net,setup,solved,low,Need AWS IAM role for scanner,2026-10-21,it@aperture.net
+10222,aperture,Aperture Pay,aperture.net,setup,solved,high,Need AWS IAM role for scanner,2026-12-14,it@aperture.net
+10223,aperture,Aperture Pay,aperture.net,support,pending,low,False positive on public snapshot,2026-11-16,secops@aperture.net
+10224,aperture,Aperture Pay,aperture.net,support,pending,normal,Slack alert not firing,2026-11-14,secops@aperture.net
+10225,aperture,Aperture Pay,aperture.net,support,open,low,Need export of last scan,2026-11-20,secops@aperture.net
+10226,aperture,Aperture Pay,aperture.net,support,pending,low,Need export of last scan,2026-12-08,secops@aperture.net
+10227,bluepeak,Bluepeak Labs,bluepeak.dev,setup,open,low,Need AWS IAM role for scanner,2026-10-25,it@bluepeak.dev
+10228,bluepeak,Bluepeak Labs,bluepeak.dev,setup,pending,high,GCP project connection failing,2026-11-04,it@bluepeak.dev
+10229,bluepeak,Bluepeak Labs,bluepeak.dev,support,open,low,Need export of last scan,2026-11-15,secops@bluepeak.dev
+10230,bluepeak,Bluepeak Labs,bluepeak.dev,support,open,low,Slack alert not firing,2026-09-12,secops@bluepeak.dev
+10231,bluepeak,Bluepeak Labs,bluepeak.dev,support,closed,high,Slack alert not firing,2026-09-22,secops@bluepeak.dev
+10232,cinder,Cinder Labs,cinder.com,setup,open,high,GCP project connection failing,2026-12-19,it@cinder.com
+10233,cinder,Cinder Labs,cinder.com,setup,solved,high,Azure subscription not listing VMs,2026-11-26,it@cinder.com
+10234,cinder,Cinder Labs,cinder.com,support,pending,normal,False positive on public snapshot,2026-09-28,secops@cinder.com
+10235,cinder,Cinder Labs,cinder.com,support,pending,low,Need export of last scan,2026-09-30,secops@cinder.com
+10236,cinder,Cinder Labs,cinder.com,support,open,high,Question about coverage,2026-09-07,secops@cinder.com
+10237,driftwood,Driftwood Financial,driftwood.io,setup,open,low,SSO setup blocked,2026-10-16,it@driftwood.io
+10238,driftwood,Driftwood Financial,driftwood.io,setup,open,normal,Need AWS IAM role for scanner,2026-12-22,it@driftwood.io
+10239,driftwood,Driftwood Financial,driftwood.io,setup,open,normal,Jira integration waiting on admin,2026-11-28,it@driftwood.io
+10240,elmstreet,Elmstreet Labs,elmstreet.com,setup,open,normal,Need AWS IAM role for scanner,2026-11-21,it@elmstreet.com
+10241,elmstreet,Elmstreet Labs,elmstreet.com,setup,solved,high,Jira integration waiting on admin,2026-12-18,it@elmstreet.com
+10242,elmstreet,Elmstreet Labs,elmstreet.com,support,pending,high,False positive on public snapshot,2026-10-18,secops@elmstreet.com
+10243,fairwind,Fairwind Financial,fairwind.io,setup,open,low,GCP project connection failing,2026-11-29,it@fairwind.io
+10244,fairwind,Fairwind Financial,fairwind.io,setup,solved,high,SSO setup blocked,2026-11-01,it@fairwind.io
+10245,goldleaf,Goldleaf Cloud,goldleaf.dev,setup,open,high,Jira integration waiting on admin,2026-10-17,it@goldleaf.dev
+10246,goldleaf,Goldleaf Cloud,goldleaf.dev,setup,solved,normal,Jira integration waiting on admin,2026-12-12,it@goldleaf.dev
+10247,goldleaf,Goldleaf Cloud,goldleaf.dev,setup,open,low,SSO setup blocked,2026-11-19,it@goldleaf.dev
+10248,highline,Highline Financial,highline.io,support,open,low,Question about coverage,2026-11-14,secops@highline.io
+10249,highline,Highline Financial,highline.io,support,closed,low,Question about coverage,2026-10-08,secops@highline.io
+10250,ironwood,Ironwood,ironwood.co,setup,open,low,GCP project connection failing,2026-10-17,it@ironwood.co
+10251,ironwood,Ironwood,ironwood.co,support,closed,high,Need export of last scan,2026-10-11,secops@ironwood.co
+10252,ironwood,Ironwood,ironwood.co,support,pending,normal,Slack alert not firing,2026-11-06,secops@ironwood.co
+10253,juniper,Juniper Health,juniper.com,setup,open,high,SSO setup blocked,2026-12-10,it@juniper.com
+10254,juniper,Juniper Health,juniper.com,support,closed,low,Need export of last scan,2026-11-20,secops@juniper.com
+10255,juniper,Juniper Health,juniper.com,support,pending,high,Need export of last scan,2026-10-10,secops@juniper.com
+10256,juniper,Juniper Health,juniper.com,support,solved,normal,False positive on public snapshot,2026-11-26,secops@juniper.com
+10257,juniper,Juniper Health,juniper.com,support,solved,normal,Question about coverage,2026-12-10,secops@juniper.com
+10258,lumen,Lumen Systems,lumen.net,setup,open,high,Need AWS IAM role for scanner,2026-10-25,it@lumen.net
+10259,lumen,Lumen Systems,lumen.net,setup,pending,low,GCP project connection failing,2026-11-13,it@lumen.net
+10260,lumen,Lumen Systems,lumen.net,setup,open,normal,Jira integration waiting on admin,2026-12-05,it@lumen.net
+10261,maple,Maple Systems,maple.io,setup,open,low,GCP project connection failing,2026-12-14,it@maple.io
+10262,northwind,Northwind Labs,northwind.com,setup,open,high,Need AWS IAM role for scanner,2026-11-27,it@northwind.com
+10263,northwind,Northwind Labs,northwind.com,setup,pending,high,Jira integration waiting on admin,2026-12-01,it@northwind.com
+10264,orchard,Orchard Pay,orchard.co,setup,open,low,Azure subscription not listing VMs,2026-11-15,it@orchard.co
+10265,orchard,Orchard Pay,orchard.co,setup,solved,normal,Need AWS IAM role for scanner,2026-11-12,it@orchard.co
+10266,orchard,Orchard Pay,orchard.co,setup,open,low,Azure subscription not listing VMs,2026-12-02,it@orchard.co
+10267,orchard,Orchard Pay,orchard.co,support,pending,low,False positive on public snapshot,2026-10-09,secops@orchard.co
+10268,orchard,Orchard Pay,orchard.co,support,solved,high,Need export of last scan,2026-12-18,secops@orchard.co
+10269,orchard,Orchard Pay,orchard.co,support,open,high,Slack alert not firing,2026-11-16,secops@orchard.co
+10270,pinnacle,Pinnacle,pinnacle.net,setup,open,low,SSO setup blocked,2026-11-26,it@pinnacle.net
+10271,pinnacle,Pinnacle,pinnacle.net,setup,open,normal,SSO setup blocked,2026-11-10,it@pinnacle.net
+10272,pinnacle,Pinnacle,pinnacle.net,setup,pending,high,Need AWS IAM role for scanner,2026-12-08,it@pinnacle.net
+10273,pinnacle,Pinnacle,pinnacle.net,support,pending,low,Slack alert not firing,2026-10-06,secops@pinnacle.net
+10274,pinnacle,Pinnacle,pinnacle.net,support,closed,normal,False positive on public snapshot,2026-12-10,secops@pinnacle.net
+10275,tidepool,Tidepool Systems,tidepool.net,setup,open,low,Azure subscription not listing VMs,2026-11-05,it@tidepool.net
+10276,tidepool,Tidepool Systems,tidepool.net,setup,open,low,SSO setup blocked,2026-11-18,it@tidepool.net
+10277,tidepool,Tidepool Systems,tidepool.net,setup,pending,high,Azure subscription not listing VMs,2026-11-28,it@tidepool.net
+10278,tidepool,Tidepool Systems,tidepool.net,support,open,high,Question about coverage,2026-09-11,secops@tidepool.net
+10279,umbra,Umbra HQ,umbra.net,setup,open,normal,Jira integration waiting on admin,2026-10-23,it@umbra.net
+10280,umbra,Umbra HQ,umbra.net,setup,pending,normal,GCP project connection failing,2026-10-29,it@umbra.net
+10281,umbra,Umbra HQ,umbra.net,support,open,high,Slack alert not firing,2026-10-22,secops@umbra.net
+10282,umbra,Umbra HQ,umbra.net,support,solved,high,Need export of last scan,2026-10-05,secops@umbra.net
+10283,valley,Valley,valley.co,setup,open,high,Azure subscription not listing VMs,2026-11-20,it@valley.co
+10284,westbridge,Westbridge Systems,westbridge.net,support,open,low,False positive on public snapshot,2026-09-06,secops@westbridge.net
+10285,westbridge,Westbridge Systems,westbridge.net,support,solved,normal,False positive on public snapshot,2026-10-24,secops@westbridge.net
+10286,westbridge,Westbridge Systems,westbridge.net,support,pending,low,Slack alert not firing,2026-11-17,secops@westbridge.net
+10287,westbridge,Westbridge Systems,westbridge.net,support,closed,normal,Slack alert not firing,2026-09-11,secops@westbridge.net
+10288,yellowfin,Yellowfin Health,yellowfin.co,setup,open,low,GCP project connection failing,2026-11-20,it@yellowfin.co
+10289,yellowfin,Yellowfin Health,yellowfin.co,setup,pending,normal,Need AWS IAM role for scanner,2026-10-21,it@yellowfin.co
+10290,yellowfin,Yellowfin Health,yellowfin.co,setup,solved,high,Jira integration waiting on admin,2026-11-27,it@yellowfin.co
+10291,yellowfin,Yellowfin Health,yellowfin.co,support,closed,normal,False positive on public snapshot,2026-09-04,secops@yellowfin.co
+10292,yellowfin,Yellowfin Health,yellowfin.co,support,open,low,Question about coverage,2026-11-06,secops@yellowfin.co
+10293,yellowfin,Yellowfin Health,yellowfin.co,support,open,low,False positive on public snapshot,2026-10-28,secops@yellowfin.co
+10294,zephyr,Zephyr Labs,zephyr.dev,setup,open,normal,Need AWS IAM role for scanner,2026-12-02,it@zephyr.dev
+10295,zephyr,Zephyr Labs,zephyr.dev,setup,pending,high,GCP project connection failing,2026-10-17,it@zephyr.dev
+10296,zephyr,Zephyr Labs,zephyr.dev,setup,solved,normal,Azure subscription not listing VMs,2026-10-18,it@zephyr.dev
+10297,zephyr,Zephyr Labs,zephyr.dev,support,closed,normal,Need export of last scan,2026-09-28,secops@zephyr.dev
+10298,zephyr,Zephyr Labs,zephyr.dev,support,solved,high,Slack alert not firing,2026-10-16,secops@zephyr.dev
+10299,zephyr,Zephyr Labs,zephyr.dev,support,pending,low,Need export of last scan,2026-11-16,secops@zephyr.dev
+10300,zephyr,Zephyr Labs,zephyr.dev,support,closed,normal,Need export of last scan,2026-12-21,secops@zephyr.dev
+10301,amberly,Amberly HQ,amberly.co,setup,open,normal,SSO setup blocked,2026-11-15,it@amberly.co
+10302,amberly,Amberly HQ,amberly.co,setup,open,low,SSO setup blocked,2026-12-19,it@amberly.co
+10303,amberly,Amberly HQ,amberly.co,support,open,low,Question about coverage,2026-11-06,secops@amberly.co
+10304,amberly,Amberly HQ,amberly.co,support,closed,high,Slack alert not firing,2026-11-20,secops@amberly.co
+10305,amberly,Amberly HQ,amberly.co,support,open,low,Question about coverage,2026-09-23,secops@amberly.co
+10306,amberly,Amberly HQ,amberly.co,support,pending,low,Question about coverage,2026-09-06,secops@amberly.co
+10307,brookside,Brookside HQ,brookside.co,support,closed,low,Slack alert not firing,2026-12-04,secops@brookside.co
+10308,brookside,Brookside HQ,brookside.co,support,pending,normal,Need export of last scan,2026-12-01,secops@brookside.co
+10309,brookside,Brookside HQ,brookside.co,support,open,low,False positive on public snapshot,2026-11-07,secops@brookside.co
+10310,clearwater,Clearwater HQ,clearwater.com,setup,open,normal,Need AWS IAM role for scanner,2026-12-13,it@clearwater.com
+10311,clearwater,Clearwater HQ,clearwater.com,support,solved,low,False positive on public snapshot,2026-12-22,secops@clearwater.com
+10312,clearwater,Clearwater HQ,clearwater.com,support,solved,normal,Slack alert not firing,2026-10-28,secops@clearwater.com
+10313,clearwater,Clearwater HQ,clearwater.com,support,closed,normal,Question about coverage,2026-10-04,secops@clearwater.com
+10314,evergreen,Evergreen Pay,evergreen.co,setup,open,high,SSO setup blocked,2026-11-28,it@evergreen.co
+10315,evergreen,Evergreen Pay,evergreen.co,setup,pending,normal,Need AWS IAM role for scanner,2026-12-06,it@evergreen.co
+10316,evergreen,Evergreen Pay,evergreen.co,support,solved,normal,Need export of last scan,2026-09-24,secops@evergreen.co
+10317,foxglove,Foxglove Pay,foxglove.co,setup,open,normal,Jira integration waiting on admin,2026-11-22,it@foxglove.co
+10318,foxglove,Foxglove Pay,foxglove.co,setup,open,high,SSO setup blocked,2026-11-29,it@foxglove.co
+10319,foxglove,Foxglove Pay,foxglove.co,support,solved,high,False positive on public snapshot,2026-09-09,secops@foxglove.co
+10320,foxglove,Foxglove Pay,foxglove.co,support,open,high,Need export of last scan,2026-12-18,secops@foxglove.co
+10321,foxglove,Foxglove Pay,foxglove.co,support,open,normal,Need export of last scan,2026-09-04,secops@foxglove.co
+10322,foxglove,Foxglove Pay,foxglove.co,support,solved,normal,Question about coverage,2026-11-22,secops@foxglove.co
+10323,granite,Granite Labs,granite.co,setup,open,low,SSO setup blocked,2026-11-02,it@granite.co
+10324,granite,Granite Labs,granite.co,support,pending,high,Question about coverage,2026-10-15,secops@granite.co
+10325,granite,Granite Labs,granite.co,support,pending,high,False positive on public snapshot,2026-12-14,secops@granite.co
+10326,horizon,Horizon Pay,horizon.dev,setup,open,high,SSO setup blocked,2026-12-03,it@horizon.dev
+10327,horizon,Horizon Pay,horizon.dev,setup,pending,high,GCP project connection failing,2026-12-16,it@horizon.dev
+10328,horizon,Horizon Pay,horizon.dev,setup,solved,normal,GCP project connection failing,2026-11-16,it@horizon.dev
+10329,horizon,Horizon Pay,horizon.dev,support,pending,low,Need export of last scan,2026-09-02,secops@horizon.dev
+10330,horizon,Horizon Pay,horizon.dev,support,closed,low,Question about coverage,2026-11-01,secops@horizon.dev
+10331,horizon,Horizon Pay,horizon.dev,support,open,low,Slack alert not firing,2026-10-15,secops@horizon.dev
+10332,ivory,Ivory,ivory.co,setup,open,normal,SSO setup blocked,2026-10-22,it@ivory.co
+10333,ivory,Ivory,ivory.co,setup,pending,low,Azure subscription not listing VMs,2026-11-13,it@ivory.co
+10334,ivory,Ivory,ivory.co,support,closed,high,False positive on public snapshot,2026-09-06,secops@ivory.co
+10335,ivory,Ivory,ivory.co,support,open,high,Slack alert not firing,2026-12-21,secops@ivory.co
+10336,jade,Jade Financial,jade.dev,setup,open,normal,SSO setup blocked,2026-10-30,it@jade.dev
+10337,jade,Jade Financial,jade.dev,support,pending,high,Slack alert not firing,2026-09-22,secops@jade.dev
+10338,jade,Jade Financial,jade.dev,support,pending,normal,False positive on public snapshot,2026-10-16,secops@jade.dev
+10339,jade,Jade Financial,jade.dev,support,closed,high,Question about coverage,2026-09-11,secops@jade.dev
+10340,kestrel,Kestrel Cloud,kestrel.net,setup,open,normal,Jira integration waiting on admin,2026-11-27,it@kestrel.net
+10341,kestrel,Kestrel Cloud,kestrel.net,support,pending,low,Question about coverage,2026-09-09,secops@kestrel.net
+10342,kestrel,Kestrel Cloud,kestrel.net,support,pending,normal,Need export of last scan,2026-09-13,secops@kestrel.net
+10343,kestrel,Kestrel Cloud,kestrel.net,support,closed,low,False positive on public snapshot,2026-09-18,secops@kestrel.net
+10344,larkspur,Larkspur Health,larkspur.com,setup,open,high,GCP project connection failing,2026-11-09,it@larkspur.com
+10345,larkspur,Larkspur Health,larkspur.com,support,open,low,Slack alert not firing,2026-11-22,secops@larkspur.com
+10346,meadow,Meadow Pay,meadow.dev,setup,open,normal,SSO setup blocked,2026-10-20,it@meadow.dev
+10347,meadow,Meadow Pay,meadow.dev,setup,solved,normal,Need AWS IAM role for scanner,2026-12-14,it@meadow.dev
+10348,meadow,Meadow Pay,meadow.dev,support,closed,low,Need export of last scan,2026-12-09,secops@meadow.dev
+10349,nightingale,Nightingale Labs,nightingale.dev,setup,open,low,Azure subscription not listing VMs,2026-10-29,it@nightingale.dev
+10350,nightingale,Nightingale Labs,nightingale.dev,support,solved,high,Slack alert not firing,2026-10-22,secops@nightingale.dev
+10351,opal,Opal Financial,opal.io,setup,open,high,Jira integration waiting on admin,2026-11-06,it@opal.io
+10352,opal,Opal Financial,opal.io,setup,pending,low,Need AWS IAM role for scanner,2026-12-12,it@opal.io
+10353,opal,Opal Financial,opal.io,support,solved,high,Slack alert not firing,2026-12-09,secops@opal.io
+10354,opal,Opal Financial,opal.io,support,closed,normal,Slack alert not firing,2026-10-01,secops@opal.io
+10355,opal,Opal Financial,opal.io,support,solved,low,Question about coverage,2026-09-15,secops@opal.io
+10356,parkside,Parkside Financial,parkside.net,setup,open,normal,Need AWS IAM role for scanner,2026-12-20,it@parkside.net
+10357,parkside,Parkside Financial,parkside.net,setup,pending,low,Jira integration waiting on admin,2026-12-02,it@parkside.net
+10358,parkside,Parkside Financial,parkside.net,support,open,low,Slack alert not firing,2026-09-27,secops@parkside.net
+10359,parkside,Parkside Financial,parkside.net,support,open,normal,False positive on public snapshot,2026-09-21,secops@parkside.net
+10360,quarry,Quarry Financial,quarry.dev,setup,open,high,GCP project connection failing,2026-10-27,it@quarry.dev
+10361,quarry,Quarry Financial,quarry.dev,setup,solved,normal,Azure subscription not listing VMs,2026-10-25,it@quarry.dev
+10362,quarry,Quarry Financial,quarry.dev,setup,pending,high,Need AWS IAM role for scanner,2026-12-16,it@quarry.dev
+10363,ridgeway,Ridgeway Pay,ridgeway.co,setup,open,low,Need AWS IAM role for scanner,2026-10-27,it@ridgeway.co
+10364,ridgeway,Ridgeway Pay,ridgeway.co,support,pending,high,Slack alert not firing,2026-11-09,secops@ridgeway.co
+10365,ridgeway,Ridgeway Pay,ridgeway.co,support,open,high,False positive on public snapshot,2026-10-08,secops@ridgeway.co
+10366,silverline,Silverline HQ,silverline.net,setup,open,high,Azure subscription not listing VMs,2026-10-24,it@silverline.net
+10367,silverline,Silverline HQ,silverline.net,setup,solved,high,Azure subscription not listing VMs,2026-11-18,it@silverline.net
+10368,silverline,Silverline HQ,silverline.net,setup,pending,normal,SSO setup blocked,2026-11-30,it@silverline.net
+10369,silverline,Silverline HQ,silverline.net,support,closed,low,Need export of last scan,2026-11-14,secops@silverline.net
+10370,silverline,Silverline HQ,silverline.net,support,closed,normal,False positive on public snapshot,2026-09-26,secops@silverline.net
+10371,silverline,Silverline HQ,silverline.net,support,closed,low,Slack alert not firing,2026-09-14,secops@silverline.net
+10372,silverline,Silverline HQ,silverline.net,support,pending,normal,Need export of last scan,2026-09-06,secops@silverline.net
+10373,thornfield,Thornfield Pay,thornfield.com,setup,open,high,SSO setup blocked,2026-10-30,it@thornfield.com
+10374,thornfield,Thornfield Pay,thornfield.com,setup,pending,normal,Jira integration waiting on admin,2026-11-27,it@thornfield.com
+10375,thornfield,Thornfield Pay,thornfield.com,setup,open,low,Need AWS IAM role for scanner,2026-11-06,it@thornfield.com
+10376,thornfield,Thornfield Pay,thornfield.com,support,pending,normal,Slack alert not firing,2026-09-17,secops@thornfield.com
+10377,thornfield,Thornfield Pay,thornfield.com,support,pending,normal,False positive on public snapshot,2026-09-17,secops@thornfield.com
+10378,upland,Upland Systems,upland.dev,setup,open,low,GCP project connection failing,2026-11-23,it@upland.dev
+10379,upland,Upland Systems,upland.dev,setup,solved,high,Azure subscription not listing VMs,2026-11-08,it@upland.dev
+10380,upland,Upland Systems,upland.dev,setup,solved,high,Jira integration waiting on admin,2026-10-25,it@upland.dev
+10381,upland,Upland Systems,upland.dev,support,pending,low,False positive on public snapshot,2026-10-28,secops@upland.dev
+10382,upland,Upland Systems,upland.dev,support,solved,low,Slack alert not firing,2026-09-09,secops@upland.dev
+10383,upland,Upland Systems,upland.dev,support,open,high,Slack alert not firing,2026-10-27,secops@upland.dev
+10384,violet,Violet Cloud,violet.dev,support,closed,normal,Need export of last scan,2026-12-13,secops@violet.dev
+10385,violet,Violet Cloud,violet.dev,support,open,high,False positive on public snapshot,2026-09-17,secops@violet.dev
+10386,violet,Violet Cloud,violet.dev,support,open,normal,Slack alert not firing,2026-12-03,secops@violet.dev
+10387,anchor,Anchor Systems,anchor.co,setup,open,low,Azure subscription not listing VMs,2026-10-19,it@anchor.co
+10388,anchor,Anchor Systems,anchor.co,setup,solved,low,Azure subscription not listing VMs,2026-11-07,it@anchor.co
+10389,anchor,Anchor Systems,anchor.co,support,solved,normal,Question about coverage,2026-11-14,secops@anchor.co
+10390,anchor,Anchor Systems,anchor.co,support,closed,high,Need export of last scan,2026-11-08,secops@anchor.co
+10391,anchor,Anchor Systems,anchor.co,support,open,low,Need export of last scan,2026-09-12,secops@anchor.co
+10392,beacon,Beacon Cloud,beacon.com,setup,open,low,SSO setup blocked,2026-11-07,it@beacon.com
+10393,beacon,Beacon Cloud,beacon.com,support,pending,high,Slack alert not firing,2026-12-08,secops@beacon.com
+10394,beacon,Beacon Cloud,beacon.com,support,open,low,Need export of last scan,2026-12-04,secops@beacon.com
+10395,beacon,Beacon Cloud,beacon.com,support,pending,low,Need export of last scan,2026-12-11,secops@beacon.com
+10396,copper,Copper Labs,copper.com,setup,open,normal,SSO setup blocked,2026-10-17,it@copper.com
+10397,copper,Copper Labs,copper.com,setup,pending,normal,SSO setup blocked,2026-12-09,it@copper.com
+10398,copper,Copper Labs,copper.com,support,closed,normal,Need export of last scan,2026-12-11,secops@copper.com
+10399,copper,Copper Labs,copper.com,support,solved,high,Slack alert not firing,2026-09-28,secops@copper.com
+10400,copper,Copper Labs,copper.com,support,open,normal,Question about coverage,2026-11-10,secops@copper.com
+10401,copper,Copper Labs,copper.com,support,open,low,Need export of last scan,2026-10-01,secops@copper.com
+10402,dune,Dune Pay,dune.io,setup,open,normal,Azure subscription not listing VMs,2026-11-17,it@dune.io
+10403,dune,Dune Pay,dune.io,setup,open,normal,Need AWS IAM role for scanner,2026-10-23,it@dune.io
+10404,dune,Dune Pay,dune.io,support,solved,high,Question about coverage,2026-12-03,secops@dune.io
+10405,ember,Ember HQ,ember.io,support,pending,low,Slack alert not firing,2026-09-21,secops@ember.io
+10406,ember,Ember HQ,ember.io,support,solved,high,Need export of last scan,2026-11-22,secops@ember.io
+10407,ember,Ember HQ,ember.io,support,solved,normal,Question about coverage,2026-11-21,secops@ember.io
+10408,ember,Ember HQ,ember.io,support,solved,high,Need export of last scan,2026-12-10,secops@ember.io
+10409,flint,Flint Cloud,flint.net,setup,open,normal,Azure subscription not listing VMs,2026-11-23,it@flint.net
+10410,flint,Flint Cloud,flint.net,setup,solved,normal,GCP project connection failing,2026-10-25,it@flint.net
+10411,flint,Flint Cloud,flint.net,support,solved,normal,Slack alert not firing,2026-09-16,secops@flint.net
+10412,flint,Flint Cloud,flint.net,support,open,normal,Slack alert not firing,2026-11-19,secops@flint.net
+10413,flint,Flint Cloud,flint.net,support,open,normal,False positive on public snapshot,2026-10-19,secops@flint.net
+10414,grove,Grove Pay,grove.com,setup,open,normal,GCP project connection failing,2026-10-25,it@grove.com
+10415,grove,Grove Pay,grove.com,support,pending,normal,Question about coverage,2026-11-08,secops@grove.com
+10416,harborlight,Harborlight,harborlight.co,setup,open,low,GCP project connection failing,2026-10-29,it@harborlight.co
+10417,harborlight,Harborlight,harborlight.co,setup,pending,normal,Azure subscription not listing VMs,2026-11-29,it@harborlight.co
+10418,harborlight,Harborlight,harborlight.co,support,pending,normal,False positive on public snapshot,2026-12-04,secops@harborlight.co
+10419,harborlight,Harborlight,harborlight.co,support,pending,normal,Slack alert not firing,2026-12-17,secops@harborlight.co
+10420,harborlight,Harborlight,harborlight.co,support,open,normal,Question about coverage,2026-12-17,secops@harborlight.co
+10421,inlet,Inlet HQ,inlet.com,setup,open,high,SSO setup blocked,2026-10-22,it@inlet.com
+10422,inlet,Inlet HQ,inlet.com,setup,open,high,Jira integration waiting on admin,2026-10-18,it@inlet.com
+10423,inlet,Inlet HQ,inlet.com,setup,pending,normal,Jira integration waiting on admin,2026-11-11,it@inlet.com
+10424,inlet,Inlet HQ,inlet.com,support,pending,low,Question about coverage,2026-10-21,secops@inlet.com
+10425,keystone,Keystone Health,keystone.dev,setup,open,high,Need AWS IAM role for scanner,2026-10-29,it@keystone.dev
+10426,keystone,Keystone Health,keystone.dev,setup,solved,low,Jira integration waiting on admin,2026-11-08,it@keystone.dev
+10427,keystone,Keystone Health,keystone.dev,support,open,high,Slack alert not firing,2026-11-27,secops@keystone.dev
+10428,lighthouse,Lighthouse Cloud,lighthouse.co,setup,open,low,Jira integration waiting on admin,2026-12-10,it@lighthouse.co
+10429,lighthouse,Lighthouse Cloud,lighthouse.co,setup,pending,high,Azure subscription not listing VMs,2026-12-18,it@lighthouse.co
+10430,mariner,Mariner Systems,mariner.co,setup,open,low,SSO setup blocked,2026-11-30,it@mariner.co
+10431,mariner,Mariner Systems,mariner.co,setup,open,normal,Need AWS IAM role for scanner,2026-12-19,it@mariner.co
+10432,nexus,Nexus Cloud,nexus.co,support,pending,normal,Need export of last scan,2026-10-24,secops@nexus.co
+10433,nexus,Nexus Cloud,nexus.co,support,closed,low,False positive on public snapshot,2026-10-21,secops@nexus.co
+10434,overlook,Overlook Pay,overlook.dev,setup,open,high,SSO setup blocked,2026-11-04,it@overlook.dev
+10435,overlook,Overlook Pay,overlook.dev,setup,pending,low,Jira integration waiting on admin,2026-11-06,it@overlook.dev
+10436,overlook,Overlook Pay,overlook.dev,setup,pending,normal,Azure subscription not listing VMs,2026-10-30,it@overlook.dev
+10437,overlook,Overlook Pay,overlook.dev,support,solved,low,Need export of last scan,2026-10-23,secops@overlook.dev
+10438,overlook,Overlook Pay,overlook.dev,support,closed,normal,Slack alert not firing,2026-11-15,secops@overlook.dev
+10439,overlook,Overlook Pay,overlook.dev,support,open,low,Need export of last scan,2026-11-23,secops@overlook.dev
+10440,prairie,Prairie Financial,prairie.com,setup,open,low,Jira integration waiting on admin,2026-11-11,it@prairie.com
+10441,prairie,Prairie Financial,prairie.com,setup,pending,normal,Azure subscription not listing VMs,2026-11-17,it@prairie.com
+10442,prairie,Prairie Financial,prairie.com,support,open,low,Slack alert not firing,2026-10-13,secops@prairie.com
+10443,prairie,Prairie Financial,prairie.com,support,pending,low,False positive on public snapshot,2026-11-23,secops@prairie.com
+10444,prairie,Prairie Financial,prairie.com,support,solved,high,False positive on public snapshot,2026-11-18,secops@prairie.com
+10445,quest,Quest HQ,quest.dev,setup,open,low,Azure subscription not listing VMs,2026-10-31,it@quest.dev
+10446,sable,Sable Financial,sable.co,setup,open,high,GCP project connection failing,2026-12-20,it@sable.co
+10447,trailhead,Trailhead Health,trailhead.io,support,pending,high,Slack alert not firing,2026-11-29,secops@trailhead.io
+10448,trailhead,Trailhead Health,trailhead.io,support,open,low,Need export of last scan,2026-09-20,secops@trailhead.io
+10449,trailhead,Trailhead Health,trailhead.io,support,open,normal,Question about coverage,2026-12-22,secops@trailhead.io
+10450,trailhead,Trailhead Health,trailhead.io,support,closed,low,Question about coverage,2026-10-23,secops@trailhead.io
+10451,union,Union Cloud,union.com,setup,open,high,GCP project connection failing,2026-11-04,it@union.com
+10452,union,Union Cloud,union.com,support,closed,normal,Need export of last scan,2026-10-19,secops@union.com
+10453,union,Union Cloud,union.com,support,open,high,False positive on public snapshot,2026-09-08,secops@union.com
+10454,union,Union Cloud,union.com,support,closed,normal,Slack alert not firing,2026-11-16,secops@union.com
+10455,union,Union Cloud,union.com,support,solved,high,Question about coverage,2026-10-12,secops@union.com
+10456,vista,Vista,vista.net,setup,open,high,Need AWS IAM role for scanner,2026-11-28,it@vista.net
+10457,vista,Vista,vista.net,support,open,low,False positive on public snapshot,2026-12-03,secops@vista.net
+10458,vista,Vista,vista.net,support,solved,normal,Slack alert not firing,2026-09-28,secops@vista.net
+10459,yield,Yield HQ,yield.io,setup,open,normal,GCP project connection failing,2026-11-12,it@yield.io
+10460,yield,Yield HQ,yield.io,support,solved,normal,Question about coverage,2026-10-26,secops@yield.io
+10461,yield,Yield HQ,yield.io,support,pending,normal,False positive on public snapshot,2026-11-14,secops@yield.io
+10462,alpine,Alpine Labs,alpine.net,setup,open,normal,Azure subscription not listing VMs,2026-11-26,it@alpine.net
+10463,alpine,Alpine Labs,alpine.net,setup,open,low,Need AWS IAM role for scanner,2026-11-21,it@alpine.net
+10464,alpine,Alpine Labs,alpine.net,setup,solved,low,GCP project connection failing,2026-11-18,it@alpine.net
+10465,alpine,Alpine Labs,alpine.net,support,open,high,Need export of last scan,2026-09-16,secops@alpine.net
+10466,alpine,Alpine Labs,alpine.net,support,solved,high,Question about coverage,2026-12-12,secops@alpine.net
+10467,alpine,Alpine Labs,alpine.net,support,open,normal,Need export of last scan,2026-09-24,secops@alpine.net
+10468,bayside,Bayside Pay,bayside.com,setup,open,low,SSO setup blocked,2026-11-04,it@bayside.com
+10469,bayside,Bayside Pay,bayside.com,setup,pending,normal,Need AWS IAM role for scanner,2026-11-25,it@bayside.com
+10470,bayside,Bayside Pay,bayside.com,support,closed,high,Need export of last scan,2026-09-20,secops@bayside.com
+10471,crest,Crest Systems,crest.dev,setup,open,high,GCP project connection failing,2026-11-29,it@crest.dev
+10472,crest,Crest Systems,crest.dev,setup,open,normal,GCP project connection failing,2026-12-04,it@crest.dev
+10473,delta,Delta,delta.net,setup,open,normal,Jira integration waiting on admin,2026-12-18,it@delta.net
+10474,delta,Delta,delta.net,support,pending,high,Slack alert not firing,2026-11-13,secops@delta.net
+10475,delta,Delta,delta.net,support,closed,normal,False positive on public snapshot,2026-12-11,secops@delta.net
+10476,delta,Delta,delta.net,support,open,normal,Need export of last scan,2026-09-13,secops@delta.net
+10477,delta,Delta,delta.net,support,pending,high,Need export of last scan,2026-12-08,secops@delta.net
+10478,eastgate,Eastgate Labs,eastgate.io,setup,open,low,Azure subscription not listing VMs,2026-11-09,it@eastgate.io
+10479,eastgate,Eastgate Labs,eastgate.io,setup,solved,low,SSO setup blocked,2026-11-06,it@eastgate.io
+10480,eastgate,Eastgate Labs,eastgate.io,support,solved,low,Question about coverage,2026-09-14,secops@eastgate.io
+10481,eastgate,Eastgate Labs,eastgate.io,support,pending,high,Question about coverage,2026-12-16,secops@eastgate.io
+10482,fieldstone,Fieldstone Financial,fieldstone.net,support,pending,normal,Need export of last scan,2026-11-21,secops@fieldstone.net
+10483,fieldstone,Fieldstone Financial,fieldstone.net,support,pending,low,False positive on public snapshot,2026-11-30,secops@fieldstone.net
+10484,fieldstone,Fieldstone Financial,fieldstone.net,support,solved,low,Slack alert not firing,2026-12-21,secops@fieldstone.net
+10485,glen,Glen Financial,glen.com,setup,open,high,Jira integration waiting on admin,2026-12-10,it@glen.com
+10486,glen,Glen Financial,glen.com,setup,solved,normal,SSO setup blocked,2026-11-13,it@glen.com
+10487,isle,Isle Cloud,isle.net,setup,open,high,Need AWS IAM role for scanner,2026-12-01,it@isle.net
+10488,isle,Isle Cloud,isle.net,setup,solved,low,Azure subscription not listing VMs,2026-11-28,it@isle.net
+10489,isle,Isle Cloud,isle.net,support,solved,low,Need export of last scan,2026-12-20,secops@isle.net
+10490,isle,Isle Cloud,isle.net,support,closed,high,Need export of last scan,2026-11-11,secops@isle.net
+10491,isle,Isle Cloud,isle.net,support,open,normal,False positive on public snapshot,2026-11-21,secops@isle.net
+10492,isle,Isle Cloud,isle.net,support,solved,normal,False positive on public snapshot,2026-12-08,secops@isle.net
+10493,jetty,Jetty Systems,jetty.co,setup,open,high,SSO setup blocked,2026-12-19,it@jetty.co
+10494,jetty,Jetty Systems,jetty.co,setup,solved,normal,Need AWS IAM role for scanner,2026-12-16,it@jetty.co
+10495,knoll,Knoll HQ,knoll.net,setup,open,low,Jira integration waiting on admin,2026-11-04,it@knoll.net
+10496,knoll,Knoll HQ,knoll.net,setup,solved,low,SSO setup blocked,2026-10-29,it@knoll.net
+10497,knoll,Knoll HQ,knoll.net,support,open,high,False positive on public snapshot,2026-11-20,secops@knoll.net
+10498,knoll,Knoll HQ,knoll.net,support,solved,high,False positive on public snapshot,2026-10-21,secops@knoll.net
+10499,knoll,Knoll HQ,knoll.net,support,closed,normal,Slack alert not firing,2026-10-10,secops@knoll.net
+10500,lakefront,Lakefront Cloud,lakefront.net,setup,open,normal,Jira integration waiting on admin,2026-11-23,it@lakefront.net
+10501,millstone,Millstone Health,millstone.net,support,solved,high,Slack alert not firing,2026-09-14,secops@millstone.net
+10502,millstone,Millstone Health,millstone.net,support,solved,low,Question about coverage,2026-12-08,secops@millstone.net
+10503,narrows,Narrows HQ,narrows.com,setup,open,normal,Need AWS IAM role for scanner,2026-12-12,it@narrows.com
+10504,narrows,Narrows HQ,narrows.com,setup,pending,low,SSO setup blocked,2026-12-09,it@narrows.com
+10505,narrows,Narrows HQ,narrows.com,setup,pending,high,SSO setup blocked,2026-11-19,it@narrows.com
+10506,narrows,Narrows HQ,narrows.com,support,closed,high,Need export of last scan,2026-12-07,secops@narrows.com
+10507,narrows,Narrows HQ,narrows.com,support,closed,low,Question about coverage,2026-12-15,secops@narrows.com
+10508,narrows,Narrows HQ,narrows.com,support,closed,normal,Slack alert not firing,2026-09-13,secops@narrows.com
+10509,oakmont,Oakmont Systems,oakmont.net,setup,open,low,SSO setup blocked,2026-10-29,it@oakmont.net
+10510,oakmont,Oakmont Systems,oakmont.net,setup,pending,high,Azure subscription not listing VMs,2026-12-20,it@oakmont.net
+10511,oakmont,Oakmont Systems,oakmont.net,setup,pending,low,SSO setup blocked,2026-11-01,it@oakmont.net
+10512,pier,Pier,pier.net,support,closed,normal,Question about coverage,2026-11-06,secops@pier.net
+10513,pier,Pier,pier.net,support,pending,normal,Question about coverage,2026-11-10,secops@pier.net
+10514,pier,Pier,pier.net,support,pending,normal,Slack alert not firing,2026-11-21,secops@pier.net
+10515,riverside,Riverside Financial,riverside.dev,setup,open,low,Need AWS IAM role for scanner,2026-10-26,it@riverside.dev
+10516,riverside,Riverside Financial,riverside.dev,support,open,low,Slack alert not firing,2026-12-19,secops@riverside.dev
+10517,riverside,Riverside Financial,riverside.dev,support,pending,high,False positive on public snapshot,2026-11-24,secops@riverside.dev
+10518,stonegate,Stonegate Financial,stonegate.dev,setup,open,normal,Need AWS IAM role for scanner,2026-10-23,it@stonegate.dev
+10519,stonegate,Stonegate Financial,stonegate.dev,setup,open,low,GCP project connection failing,2026-10-21,it@stonegate.dev
+10520,stonegate,Stonegate Financial,stonegate.dev,support,open,high,Question about coverage,2026-09-06,secops@stonegate.dev
+10521,stonegate,Stonegate Financial,stonegate.dev,support,solved,normal,Need export of last scan,2026-12-13,secops@stonegate.dev
+10522,stonegate,Stonegate Financial,stonegate.dev,support,open,normal,Question about coverage,2026-11-29,secops@stonegate.dev
+10523,stonegate,Stonegate Financial,stonegate.dev,support,closed,low,Need export of last scan,2026-11-12,secops@stonegate.dev
+10524,terrace,Terrace Cloud,terrace.net,setup,open,low,GCP project connection failing,2026-12-18,it@terrace.net
+10525,terrace,Terrace Cloud,terrace.net,support,open,low,Need export of last scan,2026-12-04,secops@terrace.net
+10526,upton,Upton Health,upton.dev,setup,open,normal,SSO setup blocked,2026-11-03,it@upton.dev
+10527,upton,Upton Health,upton.dev,setup,solved,low,SSO setup blocked,2026-10-16,it@upton.dev
+10528,upton,Upton Health,upton.dev,support,pending,normal,Need export of last scan,2026-09-06,secops@upton.dev
+10529,upton,Upton Health,upton.dev,support,solved,high,Slack alert not firing,2026-10-28,secops@upton.dev
+10530,upton,Upton Health,upton.dev,support,solved,low,Need export of last scan,2026-10-23,secops@upton.dev
+10531,upton,Upton Health,upton.dev,support,pending,high,Need export of last scan,2026-10-06,secops@upton.dev
+10532,vale,Vale Financial,vale.io,setup,open,normal,Jira integration waiting on admin,2026-11-06,it@vale.io
+10533,vale,Vale Financial,vale.io,setup,solved,normal,Azure subscription not listing VMs,2026-10-28,it@vale.io
+10534,vale,Vale Financial,vale.io,setup,pending,normal,Jira integration waiting on admin,2026-12-05,it@vale.io
+10535,woodland,Woodland Health,woodland.com,setup,open,high,GCP project connection failing,2026-12-15,it@woodland.com
+10536,ashford,Ashford Cloud,ashford.co,setup,open,low,Need AWS IAM role for scanner,2026-10-31,it@ashford.co
+10537,ashford,Ashford Cloud,ashford.co,setup,solved,normal,Need AWS IAM role for scanner,2026-12-20,it@ashford.co
+10538,ashford,Ashford Cloud,ashford.co,setup,pending,high,GCP project connection failing,2026-12-19,it@ashford.co
+10539,ashford,Ashford Cloud,ashford.co,support,solved,high,Need export of last scan,2026-09-27,secops@ashford.co
+10540,birch,Birch HQ,birch.net,setup,open,normal,Need AWS IAM role for scanner,2026-12-10,it@birch.net
+10541,birch,Birch HQ,birch.net,setup,solved,high,Need AWS IAM role for scanner,2026-11-06,it@birch.net
+10542,birch,Birch HQ,birch.net,support,pending,high,Need export of last scan,2026-11-28,secops@birch.net
+10543,canyon,Canyon Systems,canyon.io,setup,open,low,GCP project connection failing,2026-12-18,it@canyon.io
+10544,canyon,Canyon Systems,canyon.io,setup,pending,low,GCP project connection failing,2026-11-22,it@canyon.io
+10545,canyon,Canyon Systems,canyon.io,setup,solved,low,SSO setup blocked,2026-12-11,it@canyon.io
+10546,canyon,Canyon Systems,canyon.io,support,pending,high,Question about coverage,2026-11-28,secops@canyon.io
+10547,canyon,Canyon Systems,canyon.io,support,solved,high,Need export of last scan,2026-11-10,secops@canyon.io
+10548,canyon,Canyon Systems,canyon.io,support,solved,normal,False positive on public snapshot,2026-09-14,secops@canyon.io
+10549,canyon,Canyon Systems,canyon.io,support,solved,normal,Need export of last scan,2026-10-04,secops@canyon.io
+10550,dover,Dover Systems,dover.io,support,closed,high,Slack alert not firing,2026-10-01,secops@dover.io
+10551,dover,Dover Systems,dover.io,support,open,normal,False positive on public snapshot,2026-10-22,secops@dover.io
+10552,essex,Essex Financial,essex.com,setup,open,low,Need AWS IAM role for scanner,2026-12-20,it@essex.com
+10553,essex,Essex Financial,essex.com,support,open,low,Slack alert not firing,2026-11-27,secops@essex.com
+10554,fairfax,Fairfax Health,fairfax.com,setup,open,normal,SSO setup blocked,2026-10-16,it@fairfax.com
+10555,fairfax,Fairfax Health,fairfax.com,setup,solved,normal,SSO setup blocked,2026-11-01,it@fairfax.com
+10556,fairfax,Fairfax Health,fairfax.com,setup,solved,normal,GCP project connection failing,2026-11-24,it@fairfax.com
+10557,fairfax,Fairfax Health,fairfax.com,support,pending,low,Slack alert not firing,2026-09-01,secops@fairfax.com
+10558,fairfax,Fairfax Health,fairfax.com,support,open,low,False positive on public snapshot,2026-09-22,secops@fairfax.com
+10559,fairfax,Fairfax Health,fairfax.com,support,open,low,Need export of last scan,2026-10-22,secops@fairfax.com
+10560,fairfax,Fairfax Health,fairfax.com,support,pending,low,Slack alert not firing,2026-12-14,secops@fairfax.com
+10561,gibson,Gibson HQ,gibson.net,setup,open,low,GCP project connection failing,2026-12-17,it@gibson.net
+10562,gibson,Gibson HQ,gibson.net,support,solved,low,Need export of last scan,2026-10-10,secops@gibson.net
+10563,hampton,Hampton,hampton.net,support,open,high,Slack alert not firing,2026-12-18,secops@hampton.net
+10564,hampton,Hampton,hampton.net,support,open,normal,Need export of last scan,2026-11-11,secops@hampton.net
+10565,hampton,Hampton,hampton.net,support,pending,high,Slack alert not firing,2026-11-09,secops@hampton.net
+10566,ingram,Ingram Labs,ingram.dev,setup,open,low,Jira integration waiting on admin,2026-10-31,it@ingram.dev
+10567,ingram,Ingram Labs,ingram.dev,support,solved,normal,Question about coverage,2026-12-03,secops@ingram.dev
+10568,kingsley,Kingsley HQ,kingsley.com,support,closed,low,False positive on public snapshot,2026-11-14,secops@kingsley.com
+10569,kingsley,Kingsley HQ,kingsley.com,support,open,high,Question about coverage,2026-11-05,secops@kingsley.com
+10570,kingsley,Kingsley HQ,kingsley.com,support,pending,low,Slack alert not firing,2026-09-26,secops@kingsley.com
+10571,kingsley,Kingsley HQ,kingsley.com,support,pending,normal,Need export of last scan,2026-11-22,secops@kingsley.com
+10572,langley,Langley Systems,langley.net,setup,open,normal,Azure subscription not listing VMs,2026-11-17,it@langley.net
+10573,monroe,Monroe Pay,monroe.dev,setup,open,low,GCP project connection failing,2026-12-11,it@monroe.dev
+10574,monroe,Monroe Pay,monroe.dev,setup,open,high,Need AWS IAM role for scanner,2026-12-15,it@monroe.dev
+10575,monroe,Monroe Pay,monroe.dev,support,solved,high,Question about coverage,2026-12-21,secops@monroe.dev
+10576,monroe,Monroe Pay,monroe.dev,support,solved,normal,Slack alert not firing,2026-12-12,secops@monroe.dev
+10577,newbury,Newbury Cloud,newbury.com,setup,open,low,Need AWS IAM role for scanner,2026-12-11,it@newbury.com
+10578,newbury,Newbury Cloud,newbury.com,support,closed,normal,Need export of last scan,2026-09-28,secops@newbury.com
+10579,newbury,Newbury Cloud,newbury.com,support,open,high,Slack alert not firing,2026-11-22,secops@newbury.com
+10580,osprey,Osprey Financial,osprey.co,setup,open,low,Need AWS IAM role for scanner,2026-11-12,it@osprey.co
+10581,osprey,Osprey Financial,osprey.co,setup,pending,high,Need AWS IAM role for scanner,2026-10-21,it@osprey.co
+10582,osprey,Osprey Financial,osprey.co,setup,open,high,SSO setup blocked,2026-11-15,it@osprey.co
+10583,osprey,Osprey Financial,osprey.co,support,pending,normal,Question about coverage,2026-11-02,secops@osprey.co
+10584,osprey,Osprey Financial,osprey.co,support,solved,high,Need export of last scan,2026-11-01,secops@osprey.co
+10585,prescott,Prescott Pay,prescott.dev,setup,open,high,Azure subscription not listing VMs,2026-10-26,it@prescott.dev
+10586,prescott,Prescott Pay,prescott.dev,setup,open,low,GCP project connection failing,2026-12-13,it@prescott.dev
+10587,prescott,Prescott Pay,prescott.dev,setup,open,high,GCP project connection failing,2026-11-26,it@prescott.dev
+10588,prescott,Prescott Pay,prescott.dev,support,open,low,Slack alert not firing,2026-11-03,secops@prescott.dev
+10589,prescott,Prescott Pay,prescott.dev,support,solved,high,False positive on public snapshot,2026-11-08,secops@prescott.dev
+10590,prescott,Prescott Pay,prescott.dev,support,closed,high,Need export of last scan,2026-10-12,secops@prescott.dev
+10591,radcliffe,Radcliffe Cloud,radcliffe.co,setup,open,high,GCP project connection failing,2026-10-28,it@radcliffe.co
+10592,radcliffe,Radcliffe Cloud,radcliffe.co,setup,solved,high,Need AWS IAM role for scanner,2026-12-13,it@radcliffe.co
+10593,radcliffe,Radcliffe Cloud,radcliffe.co,setup,solved,high,Need AWS IAM role for scanner,2026-11-03,it@radcliffe.co
+10594,radcliffe,Radcliffe Cloud,radcliffe.co,support,closed,low,Need export of last scan,2026-10-30,secops@radcliffe.co
+10595,radcliffe,Radcliffe Cloud,radcliffe.co,support,open,high,Need export of last scan,2026-11-09,secops@radcliffe.co
+10596,radcliffe,Radcliffe Cloud,radcliffe.co,support,pending,normal,Slack alert not firing,2026-09-21,secops@radcliffe.co
+10597,sutton,Sutton,sutton.net,setup,open,low,SSO setup blocked,2026-12-08,it@sutton.net
+10598,sutton,Sutton,sutton.net,setup,pending,low,Need AWS IAM role for scanner,2026-11-15,it@sutton.net
+10599,sutton,Sutton,sutton.net,setup,pending,high,Need AWS IAM role for scanner,2026-10-25,it@sutton.net
+10600,sutton,Sutton,sutton.net,support,open,normal,Need export of last scan,2026-09-09,secops@sutton.net
+10601,sutton,Sutton,sutton.net,support,solved,normal,Question about coverage,2026-11-21,secops@sutton.net
+10602,trenton,Trenton Pay,trenton.net,setup,open,normal,GCP project connection failing,2026-11-21,it@trenton.net
+10603,trenton,Trenton Pay,trenton.net,setup,open,low,SSO setup blocked,2026-12-01,it@trenton.net
+10604,trenton,Trenton Pay,trenton.net,setup,solved,normal,Azure subscription not listing VMs,2026-12-12,it@trenton.net
+10605,trenton,Trenton Pay,trenton.net,support,open,high,Question about coverage,2026-10-04,secops@trenton.net
+10606,trenton,Trenton Pay,trenton.net,support,closed,normal,Question about coverage,2026-09-16,secops@trenton.net
+10607,trenton,Trenton Pay,trenton.net,support,open,low,False positive on public snapshot,2026-11-06,secops@trenton.net
+10608,ulster,Ulster Cloud,ulster.dev,setup,open,low,Need AWS IAM role for scanner,2026-11-01,it@ulster.dev
+10609,ulster,Ulster Cloud,ulster.dev,support,pending,low,Need export of last scan,2026-09-02,secops@ulster.dev
+10610,ulster,Ulster Cloud,ulster.dev,support,closed,low,Need export of last scan,2026-09-16,secops@ulster.dev
+10611,vernon,Vernon Systems,vernon.io,setup,open,high,GCP project connection failing,2026-11-09,it@vernon.io
+10612,vernon,Vernon Systems,vernon.io,setup,open,high,Need AWS IAM role for scanner,2026-10-22,it@vernon.io
+10613,waverly,Waverly Health,waverly.co,setup,open,low,Need AWS IAM role for scanner,2026-11-18,it@waverly.co
+10614,waverly,Waverly Health,waverly.co,support,pending,normal,Slack alert not firing,2026-12-15,secops@waverly.co
+10615,waverly,Waverly Health,waverly.co,support,pending,high,Need export of last scan,2026-09-14,secops@waverly.co
+10616,yorktown,Yorktown Health,yorktown.io,support,open,high,Question about coverage,2026-11-10,secops@yorktown.io
+10617,yorktown,Yorktown Health,yorktown.io,support,solved,high,Question about coverage,2026-11-29,secops@yorktown.io
+10618,alder,Alder,alder.co,setup,open,high,Jira integration waiting on admin,2026-11-06,it@alder.co
+10619,alder,Alder,alder.co,support,closed,high,False positive on public snapshot,2026-09-18,secops@alder.co
+10620,bramble,Bramble HQ,bramble.com,setup,open,high,Jira integration waiting on admin,2026-11-14,it@bramble.com
+10621,bramble,Bramble HQ,bramble.com,support,closed,low,False positive on public snapshot,2026-12-18,secops@bramble.com
+10622,bramble,Bramble HQ,bramble.com,support,open,normal,Slack alert not firing,2026-11-20,secops@bramble.com
+10623,bramble,Bramble HQ,bramble.com,support,solved,normal,Question about coverage,2026-09-04,secops@bramble.com
+10624,bramble,Bramble HQ,bramble.com,support,closed,low,False positive on public snapshot,2026-11-11,secops@bramble.com
+10625,cedar,Cedar Pay,cedar.com,setup,open,normal,Jira integration waiting on admin,2026-10-23,it@cedar.com
+10626,cedar,Cedar Pay,cedar.com,support,solved,high,Question about coverage,2026-09-09,secops@cedar.com
+10627,cedar,Cedar Pay,cedar.com,support,open,normal,Question about coverage,2026-11-01,secops@cedar.com
+10628,cedar,Cedar Pay,cedar.com,support,closed,normal,Need export of last scan,2026-11-29,secops@cedar.com
+10629,cedar,Cedar Pay,cedar.com,support,solved,high,False positive on public snapshot,2026-12-15,secops@cedar.com
+10630,dunbar,Dunbar,dunbar.co,support,open,low,False positive on public snapshot,2026-10-15,secops@dunbar.co
+10631,dunbar,Dunbar,dunbar.co,support,solved,high,Slack alert not firing,2026-10-14,secops@dunbar.co
+10632,dunbar,Dunbar,dunbar.co,support,pending,normal,Need export of last scan,2026-10-27,secops@dunbar.co
+10633,dunbar,Dunbar,dunbar.co,support,pending,low,False positive on public snapshot,2026-10-29,secops@dunbar.co
+10634,ellison,Ellison HQ,ellison.net,support,pending,normal,Need export of last scan,2026-11-03,secops@ellison.net
+10635,ellison,Ellison HQ,ellison.net,support,pending,low,Slack alert not firing,2026-09-23,secops@ellison.net
+10636,ellison,Ellison HQ,ellison.net,support,closed,low,Question about coverage,2026-09-21,secops@ellison.net
+10637,ellison,Ellison HQ,ellison.net,support,solved,low,False positive on public snapshot,2026-11-28,secops@ellison.net
+10638,fulton,Fulton Systems,fulton.co,setup,open,high,GCP project connection failing,2026-12-16,it@fulton.co
+10639,fulton,Fulton Systems,fulton.co,setup,open,low,Azure subscription not listing VMs,2026-11-14,it@fulton.co
+10640,fulton,Fulton Systems,fulton.co,support,solved,low,Question about coverage,2026-09-29,secops@fulton.co
+10641,garrison,Garrison Labs,garrison.co,setup,open,normal,SSO setup blocked,2026-11-04,it@garrison.co
+10642,garrison,Garrison Labs,garrison.co,setup,pending,high,SSO setup blocked,2026-12-10,it@garrison.co
+10643,garrison,Garrison Labs,garrison.co,setup,pending,normal,SSO setup blocked,2026-10-31,it@garrison.co
+10644,garrison,Garrison Labs,garrison.co,support,solved,normal,False positive on public snapshot,2026-09-15,secops@garrison.co
+10645,hadley,Hadley Financial,hadley.com,setup,open,normal,Azure subscription not listing VMs,2026-11-22,it@hadley.com
+10646,hadley,Hadley Financial,hadley.com,setup,pending,low,Jira integration waiting on admin,2026-12-10,it@hadley.com
+10647,hadley,Hadley Financial,hadley.com,support,pending,normal,Question about coverage,2026-10-19,secops@hadley.com
+10648,iverson,Iverson HQ,iverson.io,setup,open,high,Azure subscription not listing VMs,2026-12-08,it@iverson.io
+10649,iverson,Iverson HQ,iverson.io,setup,open,high,GCP project connection failing,2026-12-05,it@iverson.io
+10650,iverson,Iverson HQ,iverson.io,setup,pending,normal,GCP project connection failing,2026-10-26,it@iverson.io
+10651,jasper,Jasper Pay,jasper.co,setup,open,low,Jira integration waiting on admin,2026-11-25,it@jasper.co
+10652,jasper,Jasper Pay,jasper.co,setup,solved,low,Need AWS IAM role for scanner,2026-10-15,it@jasper.co
+10653,jasper,Jasper Pay,jasper.co,setup,open,low,SSO setup blocked,2026-10-16,it@jasper.co
+10654,kendall,Kendall Health,kendall.net,setup,open,low,Jira integration waiting on admin,2026-11-14,it@kendall.net
+10655,kendall,Kendall Health,kendall.net,setup,solved,normal,GCP project connection failing,2026-11-04,it@kendall.net
+10656,kendall,Kendall Health,kendall.net,setup,solved,normal,Need AWS IAM role for scanner,2026-12-15,it@kendall.net
+10657,kendall,Kendall Health,kendall.net,support,closed,high,False positive on public snapshot,2026-11-15,secops@kendall.net
+10658,kendall,Kendall Health,kendall.net,support,pending,low,Need export of last scan,2026-09-27,secops@kendall.net
+10659,kendall,Kendall Health,kendall.net,support,open,high,Slack alert not firing,2026-09-08,secops@kendall.net
+10660,kendall,Kendall Health,kendall.net,support,pending,low,Question about coverage,2026-09-30,secops@kendall.net
+10661,lockhart,Lockhart HQ,lockhart.io,setup,open,normal,Azure subscription not listing VMs,2026-12-01,it@lockhart.io
+10662,lockhart,Lockhart HQ,lockhart.io,setup,pending,normal,GCP project connection failing,2026-11-20,it@lockhart.io
+10663,lockhart,Lockhart HQ,lockhart.io,support,closed,high,Slack alert not firing,2026-10-27,secops@lockhart.io
+10664,lockhart,Lockhart HQ,lockhart.io,support,solved,normal,Question about coverage,2026-10-08,secops@lockhart.io
+10665,merritt,Merritt Systems,merritt.net,support,open,normal,Question about coverage,2026-10-10,secops@merritt.net
+10666,merritt,Merritt Systems,merritt.net,support,closed,normal,Need export of last scan,2026-11-11,secops@merritt.net
+10667,merritt,Merritt Systems,merritt.net,support,open,high,Question about coverage,2026-09-17,secops@merritt.net
+10668,nolan,Nolan Labs,nolan.dev,support,closed,high,Slack alert not firing,2026-10-31,secops@nolan.dev
+10669,osborne,Osborne,osborne.com,setup,open,low,Jira integration waiting on admin,2026-12-02,it@osborne.com
+10670,osborne,Osborne,osborne.com,support,solved,high,Slack alert not firing,2026-09-17,secops@osborne.com
+10671,osborne,Osborne,osborne.com,support,closed,high,Question about coverage,2026-09-04,secops@osborne.com
+10672,osborne,Osborne,osborne.com,support,open,high,False positive on public snapshot,2026-11-12,secops@osborne.com
+10673,pemberly,Pemberly Labs,pemberly.com,setup,open,low,Need AWS IAM role for scanner,2026-10-24,it@pemberly.com
+10674,pemberly,Pemberly Labs,pemberly.com,support,closed,low,Need export of last scan,2026-09-21,secops@pemberly.com
+10675,pemberly,Pemberly Labs,pemberly.com,support,open,normal,Question about coverage,2026-12-12,secops@pemberly.com
+10676,pemberly,Pemberly Labs,pemberly.com,support,open,low,Slack alert not firing,2026-11-01,secops@pemberly.com
+10677,pemberly,Pemberly Labs,pemberly.com,support,pending,low,Need export of last scan,2026-10-20,secops@pemberly.com
+10678,quincy,Quincy HQ,quincy.dev,support,pending,normal,Question about coverage,2026-09-26,secops@quincy.dev
+10679,quincy,Quincy HQ,quincy.dev,support,solved,normal,Slack alert not firing,2026-09-17,secops@quincy.dev
+10680,quincy,Quincy HQ,quincy.dev,support,pending,high,Slack alert not firing,2026-11-02,secops@quincy.dev
+10681,quincy,Quincy HQ,quincy.dev,support,solved,low,False positive on public snapshot,2026-11-04,secops@quincy.dev
+10682,rowan,Rowan Labs,rowan.net,setup,open,low,Need AWS IAM role for scanner,2026-10-31,it@rowan.net
+10683,rowan,Rowan Labs,rowan.net,support,pending,low,False positive on public snapshot,2026-10-04,secops@rowan.net
+10684,rowan,Rowan Labs,rowan.net,support,open,high,Slack alert not firing,2026-11-12,secops@rowan.net
+10685,sheffield,Sheffield Financial,sheffield.dev,support,closed,high,Question about coverage,2026-10-08,secops@sheffield.dev
+10686,talbot,Talbot HQ,talbot.io,setup,open,high,GCP project connection failing,2026-12-13,it@talbot.io
+10687,talbot,Talbot HQ,talbot.io,setup,open,low,SSO setup blocked,2026-10-18,it@talbot.io
+10688,talbot,Talbot HQ,talbot.io,setup,solved,high,Azure subscription not listing VMs,2026-11-05,it@talbot.io
+10689,talbot,Talbot HQ,talbot.io,support,pending,normal,Need export of last scan,2026-09-07,secops@talbot.io
+10690,talbot,Talbot HQ,talbot.io,support,pending,normal,Question about coverage,2026-09-11,secops@talbot.io
+10691,talbot,Talbot HQ,talbot.io,support,solved,high,False positive on public snapshot,2026-11-27,secops@talbot.io
+10692,underwood,Underwood Labs,underwood.co,setup,open,normal,Jira integration waiting on admin,2026-12-02,it@underwood.co
+10693,underwood,Underwood Labs,underwood.co,setup,solved,normal,Azure subscription not listing VMs,2026-10-27,it@underwood.co
+10694,vaughn,Vaughn HQ,vaughn.com,support,open,high,Need export of last scan,2026-09-20,secops@vaughn.com
+10695,vaughn,Vaughn HQ,vaughn.com,support,closed,normal,Slack alert not firing,2026-11-19,secops@vaughn.com
+10696,vaughn,Vaughn HQ,vaughn.com,support,solved,low,Need export of last scan,2026-12-11,secops@vaughn.com
+10697,vaughn,Vaughn HQ,vaughn.com,support,solved,normal,Need export of last scan,2026-09-06,secops@vaughn.com
+10698,whitaker,Whitaker Cloud,whitaker.co,setup,open,high,Azure subscription not listing VMs,2026-11-11,it@whitaker.co
+10699,whitaker,Whitaker Cloud,whitaker.co,setup,open,low,SSO setup blocked,2026-10-21,it@whitaker.co
+10700,whitaker,Whitaker Cloud,whitaker.co,support,pending,high,Question about coverage,2026-10-17,secops@whitaker.co
+10701,whitaker,Whitaker Cloud,whitaker.co,support,closed,low,Slack alert not firing,2026-11-30,secops@whitaker.co
+10702,whitaker,Whitaker Cloud,whitaker.co,support,solved,normal,Need export of last scan,2026-12-20,secops@whitaker.co
+10703,whitaker,Whitaker Cloud,whitaker.co,support,pending,low,Need export of last scan,2026-09-07,secops@whitaker.co
+10704,yorke,Yorke Labs,yorke.co,setup,open,low,SSO setup blocked,2026-11-04,it@yorke.co
+10705,adler,Adler,adler.net,setup,open,normal,Jira integration waiting on admin,2026-11-18,it@adler.net
+10706,adler,Adler,adler.net,support,solved,normal,False positive on public snapshot,2026-12-13,secops@adler.net
+10707,adler,Adler,adler.net,support,open,normal,Need export of last scan,2026-10-02,secops@adler.net
+10708,barrett,Barrett HQ,barrett.co,setup,open,normal,SSO setup blocked,2026-11-16,it@barrett.co
+10709,barrett,Barrett HQ,barrett.co,support,pending,low,Question about coverage,2026-10-27,secops@barrett.co
+10710,barrett,Barrett HQ,barrett.co,support,closed,high,Slack alert not firing,2026-10-27,secops@barrett.co
+10711,callahan,Callahan Health,callahan.com,support,open,normal,Slack alert not firing,2026-10-11,secops@callahan.com
+10712,callahan,Callahan Health,callahan.com,support,open,normal,Question about coverage,2026-11-09,secops@callahan.com
+10713,callahan,Callahan Health,callahan.com,support,closed,normal,Need export of last scan,2026-09-24,secops@callahan.com
+10714,donovan,Donovan HQ,donovan.co,support,open,normal,Slack alert not firing,2026-11-28,secops@donovan.co
+10715,donovan,Donovan HQ,donovan.co,support,pending,low,False positive on public snapshot,2026-10-30,secops@donovan.co
+10716,donovan,Donovan HQ,donovan.co,support,closed,normal,False positive on public snapshot,2026-11-03,secops@donovan.co
+10717,donovan,Donovan HQ,donovan.co,support,closed,low,Need export of last scan,2026-09-28,secops@donovan.co
+10718,farrell,Farrell,farrell.com,setup,open,low,GCP project connection failing,2026-11-16,it@farrell.com
+10719,farrell,Farrell,farrell.com,setup,solved,normal,SSO setup blocked,2026-10-25,it@farrell.com
+10720,farrell,Farrell,farrell.com,support,open,high,Need export of last scan,2026-10-13,secops@farrell.com
+10721,farrell,Farrell,farrell.com,support,solved,high,Need export of last scan,2026-12-05,secops@farrell.com
+10722,gallagher,Gallagher Systems,gallagher.co,support,pending,low,Slack alert not firing,2026-11-13,secops@gallagher.co
+10723,gallagher,Gallagher Systems,gallagher.co,support,solved,high,Question about coverage,2026-12-17,secops@gallagher.co
+10724,hollis,Hollis Financial,hollis.net,support,pending,normal,False positive on public snapshot,2026-09-18,secops@hollis.net
+10725,ibarra,Ibarra,ibarra.io,support,solved,high,Question about coverage,2026-12-08,secops@ibarra.io
+10726,ibarra,Ibarra,ibarra.io,support,closed,high,Slack alert not firing,2026-09-25,secops@ibarra.io
+10727,ibarra,Ibarra,ibarra.io,support,open,normal,Need export of last scan,2026-11-09,secops@ibarra.io

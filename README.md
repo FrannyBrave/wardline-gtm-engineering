@@ -1,0 +1,50 @@
+# Wardline GTM engineering
+
+Local workspace for Wardline go-to-market data work. Milestone 0 builds a repeatable, intentionally messy synthetic data pack that later pipelines share.
+
+Wardline sells cloud security software to mid-market SaaS and fintech teams. Source systems disagree with each other on purpose: Salesforce, HubSpot, Apollo, inbound signups, Stripe, Snowflake, Zendesk, Marcus's Implementation Tracker, and a weekly partner risk CSV.
+
+## Layout
+
+```
+data/raw/          generated source files (Milestone 0)
+data/processed/    cleaned outputs from later pipelines
+data/reference/    lookup tables and mapping files
+data/wardline.duckdb   local warehouse (rebuildable, gitignored)
+pipelines/         Build 1+ pipeline code
+docs/              company brief, data dictionary, milestone notes
+scripts/           repeatable entrypoints
+src/wardline/      generator, validator, DuckDB loader
+tests/             flaw and row-count checks
+```
+
+## Setup
+
+```bash
+python3 -m pip install -r requirements.txt
+```
+
+## Generate the Milestone 0 data pack
+
+```bash
+python3 scripts/generate_synthetic_data.py
+```
+
+This writes CSVs and Marcus's Excel tracker to `data/raw/`, loads `data/wardline.duckdb`, and prints row counts plus a check that each baked-in flaw is present.
+
+Optional flags:
+
+```bash
+python3 scripts/generate_synthetic_data.py --seed 42
+python3 scripts/generate_synthetic_data.py --skip-duckdb
+```
+
+## Tests
+
+```bash
+python3 -m pytest -q
+```
+
+## What comes next
+
+Build 1 is the multi-provider enrichment and outbound pipeline. It is not implemented yet. See `pipelines/README.md` and `docs/implementation-plan.md`.
