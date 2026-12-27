@@ -69,6 +69,14 @@ python3 scripts/run_build3.py
 
 This reconciles HubSpot, Salesforce, and Stripe, writes CRM/revenue/funnel outputs to `data/processed/`, and loads the Build 3 tables into DuckDB.
 
+## Run Build 4
+
+```bash
+python3 scripts/run_build4.py
+```
+
+This normalizes Marcus's onboarding tracker, scores customer health from Zendesk and Snowflake, and writes True ARR at Risk plus CSM save-playbook alerts.
+
 ## What comes next
 
-Build 4 is not started. See `pipelines/README.md` and `docs/implementation-plan.md`.
+Build 4 is the current completed slice. See `pipelines/README.md` and `docs/implementation-plan.md`.

@@ -52,8 +52,22 @@ What it does:
 4. Reconcile Stripe vs Salesforce tiers, ACV, and ARR drift
 5. Write idempotent CRM, revenue, funnel, and patch outputs
 
-Build 4 is not started.
+## Build 4 — onboarding tracker and churn early-warning
+
+Entrypoint:
+
+```bash
+python3 scripts/run_build4.py
+```
+
+What it does:
+
+1. Parse all 14 Marcus tracker tabs, including messy dates and Red/Yellow/Green notes
+2. Map every customer row to a canonical account
+3. Aggregate Zendesk open/setup tickets and detect Snowflake scan decay
+4. Score Red/Yellow/Green health and True ARR at Risk from Build 3 reconciled billing
+5. Write onboarding, health, and CSM save-playbook alert outputs
 
 ## Later builds
 
-Build 4+ will land in this folder after Build 3 is accepted.
+Further builds can land in this folder after Build 4 is accepted.

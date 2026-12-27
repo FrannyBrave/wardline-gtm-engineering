@@ -64,3 +64,11 @@ All files below are synthetic and intentionally dirty. `_canonical_companies.csv
 | `data/processed/build3_revenue_reconciliation.csv` | Per-account Stripe vs Salesforce tier, ACV, and dollar variance |
 | `data/processed/build3_funnel_audit.csv` | Every HubSpot contact/deal and Salesforce opportunity with a funnel reason code |
 | `data/processed/build3_sync_patch_plan.json` | Deterministic dry-run field patches; nothing is written back to the CRMs |
+
+## Build 4 outputs
+
+| File | What it contains |
+| --- | --- |
+| `data/processed/build4_onboarding_normalized.csv` | Every Marcus tracker row, including accounted blank rows, with normalized status, blocker, health, and go-live date |
+| `data/processed/build4_customer_health.csv` | One row per paying customer with health score, risk drivers, and True ARR at Risk |
+| `data/processed/build4_churn_alerts.json` | CSM save-playbook Slack payloads for Red and high-priority Yellow accounts |

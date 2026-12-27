@@ -1,0 +1,315 @@
+source_tab,source_row,row_kind,account_name,raw_domain,canonical_domain,canonical_account_name,status_raw,status_normalized,blocker_raw,blocker_reason,health_raw,health_normalized,target_go_live_raw,target_go_live,go_live_parse_status,csm,notes,mapped
+Active Onboarding,4,blank,,,,,,,,,,,,,blank,,,False
+Active Onboarding,5,customer,Acme Health,acmehealth.com,acmehealth.com,Acme Health,TBD,unknown,TBD,unspecified,green-ish,Green,pending legal,,unresolved,Marcus Hale,,True
+Active Onboarding,6,customer,Northstar Payments,northstarpay.com,northstarpay.com,Northstar Payments,TBD,unknown,TBD,unspecified,Yellow,Yellow,pending legal,,unresolved,Marcus Hale,,True
+Active Onboarding,7,customer,Helio Cloud,heliocloud.com,heliocloud.com,Helio Cloud,in progress,in_progress,in progress,in progress,Red / stalled,Red,ASAP,,unresolved,Marcus Hale,,True
+Active Onboarding,8,customer,Brightledger,brightledger.com,brightledger.com,Brightledger,blocked,blocked,blocked,blocked,Red,Red,last Tuesday,,unresolved,Marcus Hale,,True
+Active Onboarding,9,blank,,,,,,,,,,,,,blank,,,False
+Active Onboarding,10,customer,Cobalt,cobaltsaas.com,cobaltsaas.com,Cobalt,TBD,unknown,TBD,unspecified,YELLOW waiting on SSO,Yellow,pending legal,,unresolved,Riley Nguyen,,True
+Active Onboarding,11,customer,Pinecrest Health,pinecresthealth.com,pinecresthealth.com,Pinecrest Health,waiting on IT,blocked,waiting on IT,waiting_on_it,G,Green,waiting on IT,,unresolved,Elena Voss,,True
+Active Onboarding,12,customer,Nimbus HR,nimbushr.com,nimbushr.com,Nimbus HR,blocked,blocked,blocked,blocked,Yellow,Yellow,waiting on IT,,unresolved,Riley Nguyen,,True
+Active Onboarding,13,customer,Ledgerly,ledgerly.com,ledgerly.com,Ledgerly,waiting on IT,blocked,waiting on IT,waiting_on_it,at risk??,Red,4-Oct,2026-10-04,parsed,Elena Voss,,True
+Active Onboarding,14,blank,,,,,,,,,,,,,blank,,,False
+Active Onboarding,15,customer,HarborPay,harborpay.com,harborpay.com,HarborPay,blocked,blocked,blocked,blocked,YELLOW waiting on SSO,Yellow,waiting on IT,,unresolved,Elena Voss,,True
+Active Onboarding,16,customer,Quillstack,quillstack.com,quillstack.com,Quillstack,in progress,in_progress,in progress,in progress,yelow,Yellow,ASAP,,unresolved,Elena Voss,,True
+Active Onboarding,17,customer,VividOps,vividops.com,vividops.com,VividOps,in progress,in_progress,in progress,in progress,Red,Red,last Tuesday,,unresolved,Riley Nguyen,,True
+Active Onboarding,18,customer,Truewire,truewire.com,truewire.com,Truewire,blocked,blocked,blocked,blocked,yelow,Yellow,next week maybe,,unresolved,Riley Nguyen,,True
+Active Onboarding,19,blank,,,,,,,,,,,,,blank,,,False
+Active Onboarding,20,customer,Aperture Pay,aperture.net,aperture.net,Aperture Pay,waiting on IT,blocked,waiting on IT,waiting_on_it,Green,Green,Oct 4?,2026-10-04,parsed,Marcus Hale,,True
+Active Onboarding,21,customer,Bluepeak Labs,bluepeak.dev,bluepeak.dev,Bluepeak Labs,TBD,unknown,TBD,unspecified,at risk??,Red,11/18,2026-11-18,parsed,Elena Voss,,True
+Active Onboarding,22,customer,Cinder Labs,cinder.com,cinder.com,Cinder Labs,blocked,blocked,blocked,blocked,G,Green,last Tuesday,,unresolved,Marcus Hale,,True
+Active Onboarding,23,customer,Driftwood Financial,driftwood.io,driftwood.io,Driftwood Financial,blocked,blocked,blocked,blocked,at risk??,Red,next week maybe,,unresolved,Elena Voss,,True
+Active Onboarding,24,blank,,,,,,,,,,,,,blank,,,False
+Active Onboarding,25,customer,Elmstreet Labs,elmstreet.com,elmstreet.com,Elmstreet Labs,blocked,blocked,blocked,blocked,Red / stalled,Red,TBD,,unresolved,Marcus Hale,,True
+Active Onboarding,26,customer,Fairwind Financial,fairwind.io,fairwind.io,Fairwind Financial,in progress,in_progress,in progress,in progress,Yellow,Yellow,last Tuesday,,unresolved,Marcus Hale,,True
+Archive,4,blank,,,,,,,,,,,,,blank,,,False
+Archive,5,customer,Acme Health,,acmehealth.com,Acme Health,,unknown,moved from onboarding,moved from onboarding,at risk??,Red,,,blank,,moved from onboarding,True
+Archive,6,customer,Northstar Payments,,northstarpay.com,Northstar Payments,,unknown,moved from onboarding,moved from onboarding,yelow,Yellow,,,blank,,moved from onboarding,True
+Archive,7,customer,Helio Cloud,,heliocloud.com,Helio Cloud,,unknown,moved from onboarding,moved from onboarding,Yellow,Yellow,,,blank,,moved from onboarding,True
+Archive,8,customer,Brightledger,,brightledger.com,Brightledger,,unknown,moved from onboarding,moved from onboarding,Red / stalled,Red,,,blank,,moved from onboarding,True
+Archive,9,blank,,,,,,,,,,,,,blank,,,False
+Archive,10,customer,Cobalt,,cobaltsaas.com,Cobalt,,unknown,moved from onboarding,moved from onboarding,at risk??,Red,,,blank,,moved from onboarding,True
+Archive,11,customer,Pinecrest Health,,pinecresthealth.com,Pinecrest Health,,unknown,moved from onboarding,moved from onboarding,Red / stalled,Red,,,blank,,moved from onboarding,True
+Archive,12,customer,Nimbus HR,,nimbushr.com,Nimbus HR,,unknown,moved from onboarding,moved from onboarding,Green,Green,,,blank,,moved from onboarding,True
+Archive,13,customer,Ledgerly,,ledgerly.com,Ledgerly,,unknown,moved from onboarding,moved from onboarding,YELLOW waiting on SSO,Yellow,,,blank,,moved from onboarding,True
+Archive,14,blank,,,,,,,,,,,,,blank,,,False
+Archive,15,customer,HarborPay,,harborpay.com,HarborPay,,unknown,moved from onboarding,moved from onboarding,Yellow,Yellow,,,blank,,moved from onboarding,True
+Archive,16,customer,Quillstack,,quillstack.com,Quillstack,,unknown,moved from onboarding,moved from onboarding,Red / stalled,Red,,,blank,,moved from onboarding,True
+Archive,17,customer,VividOps,,vividops.com,VividOps,,unknown,moved from onboarding,moved from onboarding,Yellow,Yellow,,,blank,,moved from onboarding,True
+Archive,18,customer,Truewire,,truewire.com,Truewire,,unknown,moved from onboarding,moved from onboarding,YELLOW waiting on SSO,Yellow,,,blank,,moved from onboarding,True
+Archive,19,blank,,,,,,,,,,,,,blank,,,False
+Archive,20,customer,Aperture Pay,,aperture.net,Aperture Pay,,unknown,moved from onboarding,moved from onboarding,Red / stalled,Red,,,blank,,moved from onboarding,True
+Archive,21,customer,Bluepeak Labs,,bluepeak.dev,Bluepeak Labs,,unknown,moved from onboarding,moved from onboarding,Yellow,Yellow,,,blank,,moved from onboarding,True
+Archive,22,customer,Cinder Labs,,cinder.com,Cinder Labs,,unknown,moved from onboarding,moved from onboarding,Yellow,Yellow,,,blank,,moved from onboarding,True
+Archive,23,customer,Driftwood Financial,,driftwood.io,Driftwood Financial,,unknown,moved from onboarding,moved from onboarding,Red / stalled,Red,,,blank,,moved from onboarding,True
+Archive,24,blank,,,,,,,,,,,,,blank,,,False
+Archive,25,customer,Elmstreet Labs,,elmstreet.com,Elmstreet Labs,,unknown,moved from onboarding,moved from onboarding,Red / stalled,Red,,,blank,,moved from onboarding,True
+Archive,26,customer,Fairwind Financial,,fairwind.io,Fairwind Financial,,unknown,moved from onboarding,moved from onboarding,at risk??,Red,,,blank,,moved from onboarding,True
+At Risk,4,blank,,,,,,,,,,,,,blank,,,False
+At Risk,5,customer,Acme Health,,acmehealth.com,Acme Health,,unknown,,,yelow,Yellow,,,blank,,,True
+At Risk,6,customer,Northstar Payments,,northstarpay.com,Northstar Payments,,unknown,,,at risk??,Red,,,blank,,,True
+At Risk,7,customer,Helio Cloud,,heliocloud.com,Helio Cloud,,unknown,,,yelow,Yellow,,,blank,,,True
+At Risk,8,customer,Brightledger,,brightledger.com,Brightledger,,unknown,,,Red / stalled,Red,,,blank,,,True
+At Risk,9,blank,,,,,,,,,,,,,blank,,,False
+At Risk,10,customer,Cobalt,,cobaltsaas.com,Cobalt,,unknown,,,Red / stalled,Red,,,blank,,,True
+At Risk,11,customer,Pinecrest Health,,pinecresthealth.com,Pinecrest Health,,unknown,,,green-ish,Green,,,blank,,,True
+At Risk,12,customer,Nimbus HR,,nimbushr.com,Nimbus HR,,unknown,,,green-ish,Green,,,blank,,,True
+At Risk,13,customer,Ledgerly,,ledgerly.com,Ledgerly,,unknown,,,green-ish,Green,,,blank,,,True
+At Risk,14,blank,,,,,,,,,,,,,blank,,,False
+At Risk,15,customer,HarborPay,,harborpay.com,HarborPay,,unknown,,,Red,Red,,,blank,,,True
+At Risk,16,customer,Quillstack,,quillstack.com,Quillstack,,unknown,,,green-ish,Green,,,blank,,,True
+At Risk,17,customer,VividOps,,vividops.com,VividOps,,unknown,,,yelow,Yellow,,,blank,,,True
+At Risk,18,customer,Truewire,,truewire.com,Truewire,,unknown,,,Red / stalled,Red,,,blank,,,True
+At Risk,19,blank,,,,,,,,,,,,,blank,,,False
+At Risk,20,customer,Aperture Pay,,aperture.net,Aperture Pay,,unknown,,,G,Green,,,blank,,,True
+At Risk,21,customer,Bluepeak Labs,,bluepeak.dev,Bluepeak Labs,,unknown,,,yelow,Yellow,,,blank,,,True
+At Risk,22,customer,Cinder Labs,,cinder.com,Cinder Labs,,unknown,,,Yellow,Yellow,,,blank,,,True
+At Risk,23,customer,Driftwood Financial,,driftwood.io,Driftwood Financial,,unknown,,,Red / stalled,Red,,,blank,,,True
+At Risk,24,blank,,,,,,,,,,,,,blank,,,False
+At Risk,25,customer,Elmstreet Labs,,elmstreet.com,Elmstreet Labs,,unknown,,,Yellow,Yellow,,,blank,,,True
+At Risk,26,customer,Fairwind Financial,,fairwind.io,Fairwind Financial,,unknown,,,green-ish,Green,,,blank,,,True
+CSM Assignments,4,blank,,,,,,,,,,,,,blank,,,False
+CSM Assignments,5,customer,Acme Health,,acmehealth.com,Acme Health,,unknown,,,yelow,Yellow,,,blank,Marcus Hale,,True
+CSM Assignments,6,customer,Northstar Payments,,northstarpay.com,Northstar Payments,,unknown,,,Red / stalled,Red,,,blank,Marcus Hale,,True
+CSM Assignments,7,customer,Helio Cloud,,heliocloud.com,Helio Cloud,,unknown,,,green-ish,Green,,,blank,Marcus Hale,,True
+CSM Assignments,8,customer,Brightledger,,brightledger.com,Brightledger,,unknown,,,Yellow,Yellow,,,blank,Marcus Hale,,True
+CSM Assignments,9,blank,,,,,,,,,,,,,blank,,,False
+CSM Assignments,10,customer,Cobalt,,cobaltsaas.com,Cobalt,,unknown,,,Green,Green,,,blank,Riley Nguyen,,True
+CSM Assignments,11,customer,Pinecrest Health,,pinecresthealth.com,Pinecrest Health,,unknown,,,Red,Red,,,blank,Elena Voss,,True
+CSM Assignments,12,customer,Nimbus HR,,nimbushr.com,Nimbus HR,,unknown,,,YELLOW waiting on SSO,Yellow,,,blank,Riley Nguyen,,True
+CSM Assignments,13,customer,Ledgerly,,ledgerly.com,Ledgerly,,unknown,,,YELLOW waiting on SSO,Yellow,,,blank,Elena Voss,,True
+CSM Assignments,14,blank,,,,,,,,,,,,,blank,,,False
+CSM Assignments,15,customer,HarborPay,,harborpay.com,HarborPay,,unknown,,,Yellow,Yellow,,,blank,Elena Voss,,True
+CSM Assignments,16,customer,Quillstack,,quillstack.com,Quillstack,,unknown,,,Yellow,Yellow,,,blank,Elena Voss,,True
+CSM Assignments,17,customer,VividOps,,vividops.com,VividOps,,unknown,,,green-ish,Green,,,blank,Riley Nguyen,,True
+CSM Assignments,18,customer,Truewire,,truewire.com,Truewire,,unknown,,,Yellow,Yellow,,,blank,Riley Nguyen,,True
+Enterprise,4,blank,,,,,,,,,,,,,blank,,,False
+Enterprise,5,customer,Acme Health,acmehealth.com,acmehealth.com,Acme Health,,unknown,manual invoice,manual invoice,Green,Green,,,blank,,manual invoice,True
+Enterprise,6,customer,Northstar Payments,northstarpay.com,northstarpay.com,Northstar Payments,,unknown,manual invoice,manual invoice,green-ish,Green,,,blank,,manual invoice,True
+Enterprise,7,customer,Helio Cloud,heliocloud.com,heliocloud.com,Helio Cloud,,unknown,manual invoice,manual invoice,green-ish,Green,,,blank,,manual invoice,True
+Enterprise,8,customer,Brightledger,brightledger.com,brightledger.com,Brightledger,,unknown,manual invoice,manual invoice,Yellow,Yellow,,,blank,,manual invoice,True
+Enterprise,9,blank,,,,,,,,,,,,,blank,,,False
+Enterprise,10,customer,Cobalt,cobaltsaas.com,cobaltsaas.com,Cobalt,,unknown,manual invoice,manual invoice,YELLOW waiting on SSO,Yellow,,,blank,,manual invoice,True
+Enterprise,11,customer,Pinecrest Health,pinecresthealth.com,pinecresthealth.com,Pinecrest Health,,unknown,manual invoice,manual invoice,Red / stalled,Red,,,blank,,manual invoice,True
+Enterprise,12,customer,Nimbus HR,nimbushr.com,nimbushr.com,Nimbus HR,,unknown,manual invoice,manual invoice,RED - 25 open tickets,Red,,,blank,,manual invoice,True
+Enterprise,13,customer,Ledgerly,ledgerly.com,ledgerly.com,Ledgerly,,unknown,manual invoice,manual invoice,Yellow,Yellow,,,blank,,manual invoice,True
+Enterprise,14,blank,,,,,,,,,,,,,blank,,,False
+Enterprise,15,customer,HarborPay,harborpay.com,harborpay.com,HarborPay,,unknown,manual invoice,manual invoice,at risk??,Red,,,blank,,manual invoice,True
+Enterprise,16,customer,Quillstack,quillstack.com,quillstack.com,Quillstack,,unknown,manual invoice,manual invoice,RED - 25 open tickets,Red,,,blank,,manual invoice,True
+Enterprise,17,customer,VividOps,vividops.com,vividops.com,VividOps,,unknown,manual invoice,manual invoice,YELLOW waiting on SSO,Yellow,,,blank,,manual invoice,True
+Enterprise,18,customer,Truewire,truewire.com,truewire.com,Truewire,,unknown,manual invoice,manual invoice,at risk??,Red,,,blank,,manual invoice,True
+Enterprise,19,blank,,,,,,,,,,,,,blank,,,False
+Enterprise,20,customer,Aperture Pay,aperture.net,aperture.net,Aperture Pay,,unknown,manual invoice,manual invoice,Yellow,Yellow,,,blank,,manual invoice,True
+Enterprise,21,customer,Bluepeak Labs,bluepeak.dev,bluepeak.dev,Bluepeak Labs,,unknown,manual invoice,manual invoice,YELLOW waiting on SSO,Yellow,,,blank,,manual invoice,True
+Enterprise,22,customer,Cinder Labs,cinder.com,cinder.com,Cinder Labs,,unknown,manual invoice,manual invoice,yelow,Yellow,,,blank,,manual invoice,True
+Enterprise,23,customer,Driftwood Financial,driftwood.io,driftwood.io,Driftwood Financial,,unknown,manual invoice,manual invoice,yelow,Yellow,,,blank,,manual invoice,True
+Enterprise,24,blank,,,,,,,,,,,,,blank,,,False
+Enterprise,25,customer,Elmstreet Labs,elmstreet.com,elmstreet.com,Elmstreet Labs,,unknown,manual invoice,manual invoice,yelow,Yellow,,,blank,,manual invoice,True
+Enterprise,26,customer,Fairwind Financial,fairwind.io,fairwind.io,Fairwind Financial,,unknown,manual invoice,manual invoice,Red / stalled,Red,,,blank,,manual invoice,True
+Go-Live,4,blank,,,,,,,,,,,,,blank,,,False
+Go-Live,5,customer,Acme Health,,acmehealth.com,Acme Health,,unknown,at risk??,at risk??,YELLOW waiting on SSO,Yellow,pending legal,,unresolved,,at risk??,True
+Go-Live,6,customer,Northstar Payments,,northstarpay.com,Northstar Payments,,unknown,yelow,yelow,YELLOW waiting on SSO,Yellow,2026/10/04,2026-10-04,parsed,,yelow,True
+Go-Live,7,customer,Helio Cloud,,heliocloud.com,Helio Cloud,,unknown,green-ish,green-ish,green-ish,Green,next week maybe,,unresolved,,green-ish,True
+Go-Live,8,customer,Brightledger,,brightledger.com,Brightledger,,unknown,yelow,yelow,at risk??,Red,10/4,2026-10-04,parsed,,yelow,True
+Go-Live,9,blank,,,,,,,,,,,,,blank,,,False
+Go-Live,10,customer,Cobalt,,cobaltsaas.com,Cobalt,,unknown,Red / stalled,Red / stalled,Green,Green,2026/10/04,2026-10-04,parsed,,Red / stalled,True
+Go-Live,11,customer,Pinecrest Health,,pinecresthealth.com,Pinecrest Health,,unknown,yelow,yelow,at risk??,Red,11/18,2026-11-18,parsed,,yelow,True
+Go-Live,12,customer,Nimbus HR,,nimbushr.com,Nimbus HR,,unknown,G,G,YELLOW waiting on SSO,Yellow,4-Oct,2026-10-04,parsed,,G,True
+Go-Live,13,customer,Ledgerly,,ledgerly.com,Ledgerly,,unknown,YELLOW waiting on SSO,waiting_on_sso,Red,Red,last Tuesday,,unresolved,,YELLOW waiting on SSO,True
+Go-Live,14,blank,,,,,,,,,,,,,blank,,,False
+Go-Live,15,customer,HarborPay,,harborpay.com,HarborPay,,unknown,RED - 25 open tickets,RED - 25 open tickets,Yellow,Yellow,,,blank,,RED - 25 open tickets,True
+Go-Live,16,customer,Quillstack,,quillstack.com,Quillstack,,unknown,Yellow,Yellow,G,Green,2026/10/04,2026-10-04,parsed,,Yellow,True
+Go-Live,17,customer,VividOps,,vividops.com,VividOps,,unknown,Yellow,Yellow,Green,Green,last Tuesday,,unresolved,,Yellow,True
+Go-Live,18,customer,Truewire,,truewire.com,Truewire,,unknown,Red,Red,G,Green,4-Oct,2026-10-04,parsed,,Red,True
+Go-Live,19,blank,,,,,,,,,,,,,blank,,,False
+Go-Live,20,customer,Aperture Pay,,aperture.net,Aperture Pay,,unknown,Red / stalled,Red / stalled,Yellow,Yellow,2026/10/04,2026-10-04,parsed,,Red / stalled,True
+Go-Live,21,customer,Bluepeak Labs,,bluepeak.dev,Bluepeak Labs,,unknown,Yellow,Yellow,Red,Red,11/18,2026-11-18,parsed,,Yellow,True
+Go-Live,22,customer,Cinder Labs,,cinder.com,Cinder Labs,,unknown,RED - 25 open tickets,RED - 25 open tickets,YELLOW waiting on SSO,Yellow,pending legal,,unresolved,,RED - 25 open tickets,True
+Go-Live,23,customer,Driftwood Financial,,driftwood.io,Driftwood Financial,,unknown,yelow,yelow,Red,Red,TBD,,unresolved,,yelow,True
+Go-Live,24,blank,,,,,,,,,,,,,blank,,,False
+Go-Live,25,customer,Elmstreet Labs,,elmstreet.com,Elmstreet Labs,,unknown,Yellow,Yellow,Green,Green,10/4,2026-10-04,parsed,,Yellow,True
+Go-Live,26,customer,Fairwind Financial,,fairwind.io,Fairwind Financial,,unknown,RED - 25 open tickets,RED - 25 open tickets,G,Green,11/18,2026-11-18,parsed,,RED - 25 open tickets,True
+Growth Plan,4,blank,,,,,,,,,,,,,blank,,,False
+Growth Plan,5,customer,Acme Health,acmehealth.com,acmehealth.com,Acme Health,scans,scans,waiting on IT,waiting_on_it,Green,Green,,,blank,,,True
+Growth Plan,6,customer,Northstar Payments,northstarpay.com,northstarpay.com,Northstar Payments,Jira,jira,TBD,unspecified,YELLOW waiting on SSO,Yellow,,,blank,,,True
+Growth Plan,7,customer,Helio Cloud,heliocloud.com,heliocloud.com,Helio Cloud,Jira,jira,waiting on IT,waiting_on_it,Yellow,Yellow,,,blank,,,True
+Growth Plan,8,customer,Brightledger,brightledger.com,brightledger.com,Brightledger,Jira,jira,waiting on IT,waiting_on_it,yelow,Yellow,,,blank,,,True
+Growth Plan,9,blank,,,,,,,,,,,,,blank,,,False
+Growth Plan,10,customer,Cobalt,cobaltsaas.com,cobaltsaas.com,Cobalt,scans,scans,TBD,unspecified,green-ish,Green,,,blank,,,True
+Growth Plan,11,customer,Pinecrest Health,pinecresthealth.com,pinecresthealth.com,Pinecrest Health,Jira,jira,TBD,unspecified,Red / stalled,Red,,,blank,,,True
+Growth Plan,12,customer,Nimbus HR,nimbushr.com,nimbushr.com,Nimbus HR,scans,scans,none?,unspecified,YELLOW waiting on SSO,Yellow,,,blank,,,True
+Growth Plan,13,customer,Ledgerly,ledgerly.com,ledgerly.com,Ledgerly,SSO,sso,none?,unspecified,at risk??,Red,,,blank,,,True
+Growth Plan,14,blank,,,,,,,,,,,,,blank,,,False
+Growth Plan,15,customer,HarborPay,harborpay.com,harborpay.com,HarborPay,Jira,jira,none?,unspecified,Green,Green,,,blank,,,True
+Growth Plan,16,customer,Quillstack,quillstack.com,quillstack.com,Quillstack,scans,scans,TBD,unspecified,G,Green,,,blank,,,True
+Growth Plan,17,customer,VividOps,vividops.com,vividops.com,VividOps,scans,scans,TBD,unspecified,YELLOW waiting on SSO,Yellow,,,blank,,,True
+Growth Plan,18,customer,Truewire,truewire.com,truewire.com,Truewire,scans,scans,waiting on IT,waiting_on_it,at risk??,Red,,,blank,,,True
+Growth Plan,19,blank,,,,,,,,,,,,,blank,,,False
+Growth Plan,20,customer,Aperture Pay,aperture.net,aperture.net,Aperture Pay,Jira,jira,none?,unspecified,YELLOW waiting on SSO,Yellow,,,blank,,,True
+Growth Plan,21,customer,Bluepeak Labs,bluepeak.dev,bluepeak.dev,Bluepeak Labs,scans,scans,TBD,unspecified,at risk??,Red,,,blank,,,True
+Growth Plan,22,customer,Cinder Labs,cinder.com,cinder.com,Cinder Labs,SSO,sso,none?,unspecified,G,Green,,,blank,,,True
+Growth Plan,23,customer,Driftwood Financial,driftwood.io,driftwood.io,Driftwood Financial,SSO,sso,TBD,unspecified,Green,Green,,,blank,,,True
+Growth Plan,24,blank,,,,,,,,,,,,,blank,,,False
+Growth Plan,25,customer,Elmstreet Labs,elmstreet.com,elmstreet.com,Elmstreet Labs,,unknown,none?,unspecified,green-ish,Green,,,blank,,,True
+Growth Plan,26,customer,Fairwind Financial,fairwind.io,fairwind.io,Fairwind Financial,Jira,jira,none?,unspecified,G,Green,,,blank,,,True
+Jira Blockers,4,blank,,,,,,,,,,,,,blank,,,False
+Jira Blockers,5,customer,Acme Health,,acmehealth.com,Acme Health,,unknown,still open,still open,Green,Green,,,blank,Marcus Hale,still open,True
+Jira Blockers,6,customer,Northstar Payments,,northstarpay.com,Northstar Payments,,unknown,still open,still open,at risk??,Red,,,blank,Marcus Hale,still open,True
+Jira Blockers,7,customer,Helio Cloud,,heliocloud.com,Helio Cloud,,unknown,still open,still open,G,Green,,,blank,Marcus Hale,still open,True
+Jira Blockers,8,customer,Brightledger,,brightledger.com,Brightledger,,unknown,still open,still open,yelow,Yellow,,,blank,Marcus Hale,still open,True
+Jira Blockers,9,blank,,,,,,,,,,,,,blank,,,False
+Jira Blockers,10,customer,Cobalt,,cobaltsaas.com,Cobalt,,unknown,still open,still open,at risk??,Red,,,blank,Riley Nguyen,still open,True
+Jira Blockers,11,customer,Pinecrest Health,,pinecresthealth.com,Pinecrest Health,,unknown,still open,still open,green-ish,Green,,,blank,Elena Voss,still open,True
+Jira Blockers,12,customer,Nimbus HR,,nimbushr.com,Nimbus HR,,unknown,still open,still open,YELLOW waiting on SSO,Yellow,,,blank,Riley Nguyen,still open,True
+Jira Blockers,13,customer,Ledgerly,,ledgerly.com,Ledgerly,,unknown,still open,still open,Green,Green,,,blank,Elena Voss,still open,True
+Jira Blockers,14,blank,,,,,,,,,,,,,blank,,,False
+Jira Blockers,15,customer,HarborPay,,harborpay.com,HarborPay,,unknown,still open,still open,Yellow,Yellow,,,blank,Elena Voss,still open,True
+Jira Blockers,16,customer,Quillstack,,quillstack.com,Quillstack,,unknown,still open,still open,YELLOW waiting on SSO,Yellow,,,blank,Elena Voss,still open,True
+Jira Blockers,17,customer,VividOps,,vividops.com,VividOps,,unknown,still open,still open,Red / stalled,Red,,,blank,Riley Nguyen,still open,True
+Jira Blockers,18,customer,Truewire,,truewire.com,Truewire,,unknown,still open,still open,YELLOW waiting on SSO,Yellow,,,blank,Riley Nguyen,still open,True
+Jira Blockers,19,blank,,,,,,,,,,,,,blank,,,False
+Jira Blockers,20,customer,Aperture Pay,,aperture.net,Aperture Pay,,unknown,still open,still open,yelow,Yellow,,,blank,Marcus Hale,still open,True
+Jira Blockers,21,customer,Bluepeak Labs,,bluepeak.dev,Bluepeak Labs,,unknown,still open,still open,Red,Red,,,blank,Elena Voss,still open,True
+Jira Blockers,22,customer,Cinder Labs,,cinder.com,Cinder Labs,,unknown,still open,still open,G,Green,,,blank,Marcus Hale,still open,True
+Jira Blockers,23,customer,Driftwood Financial,,driftwood.io,Driftwood Financial,,unknown,still open,still open,Red / stalled,Red,,,blank,Elena Voss,still open,True
+Jira Blockers,24,blank,,,,,,,,,,,,,blank,,,False
+Jira Blockers,25,customer,Elmstreet Labs,,elmstreet.com,Elmstreet Labs,,unknown,still open,still open,Green,Green,,,blank,Marcus Hale,still open,True
+Jira Blockers,26,customer,Fairwind Financial,,fairwind.io,Fairwind Financial,,unknown,still open,still open,at risk??,Red,,,blank,Marcus Hale,still open,True
+Notes Dump,4,blank,,,,,,,,,,,,,blank,,,False
+Notes Dump,5,customer,Acme Health,,acmehealth.com,Acme Health,,unknown,"called, no answer","called, no answer",,Unknown,,,blank,,"called, no answer",True
+Notes Dump,6,customer,Northstar Payments,,northstarpay.com,Northstar Payments,,unknown,"called, no answer","called, no answer",,Unknown,,,blank,,"called, no answer",True
+Notes Dump,7,customer,Helio Cloud,,heliocloud.com,Helio Cloud,,unknown,waiting on IT,waiting_on_it,,Unknown,,,blank,,waiting on IT,True
+Notes Dump,8,customer,Brightledger,,brightledger.com,Brightledger,,unknown,champion left,champion left,,Unknown,,,blank,,champion left,True
+Notes Dump,9,blank,,,,,,,,,,,,,blank,,,False
+Notes Dump,10,customer,Cobalt,,cobaltsaas.com,Cobalt,,unknown,green?,green?,,Unknown,,,blank,,green?,True
+Notes Dump,11,customer,Pinecrest Health,,pinecresthealth.com,Pinecrest Health,,unknown,green?,green?,,Unknown,,,blank,,green?,True
+Notes Dump,12,customer,Nimbus HR,,nimbushr.com,Nimbus HR,,unknown,waiting on IT,waiting_on_it,,Unknown,,,blank,,waiting on IT,True
+Notes Dump,13,customer,Ledgerly,,ledgerly.com,Ledgerly,,unknown,"called, no answer","called, no answer",,Unknown,,,blank,,"called, no answer",True
+Notes Dump,14,blank,,,,,,,,,,,,,blank,,,False
+Notes Dump,15,customer,HarborPay,,harborpay.com,HarborPay,,unknown,green?,green?,,Unknown,,,blank,,green?,True
+Notes Dump,16,customer,Quillstack,,quillstack.com,Quillstack,,unknown,"called, no answer","called, no answer",,Unknown,,,blank,,"called, no answer",True
+Notes Dump,17,customer,VividOps,,vividops.com,VividOps,,unknown,green?,green?,,Unknown,,,blank,,green?,True
+Notes Dump,18,customer,Truewire,,truewire.com,Truewire,,unknown,waiting on IT,waiting_on_it,,Unknown,,,blank,,waiting on IT,True
+Notes Dump,19,blank,,,,,,,,,,,,,blank,,,False
+Notes Dump,20,customer,Aperture Pay,,aperture.net,Aperture Pay,,unknown,waiting on IT,waiting_on_it,,Unknown,,,blank,,waiting on IT,True
+Notes Dump,21,customer,Bluepeak Labs,,bluepeak.dev,Bluepeak Labs,,unknown,green?,green?,,Unknown,,,blank,,green?,True
+Notes Dump,22,customer,Cinder Labs,,cinder.com,Cinder Labs,,unknown,"called, no answer","called, no answer",,Unknown,,,blank,,"called, no answer",True
+Notes Dump,23,customer,Driftwood Financial,,driftwood.io,Driftwood Financial,,unknown,green?,green?,,Unknown,,,blank,,green?,True
+Notes Dump,24,blank,,,,,,,,,,,,,blank,,,False
+Notes Dump,25,customer,Elmstreet Labs,,elmstreet.com,Elmstreet Labs,,unknown,"called, no answer","called, no answer",,Unknown,,,blank,,"called, no answer",True
+Notes Dump,26,customer,Fairwind Financial,,fairwind.io,Fairwind Financial,,unknown,champion left,champion left,,Unknown,,,blank,,champion left,True
+Overview,4,blank,,,,,,,,,,,,,blank,,,False
+Overview,5,customer,Acme Health,,acmehealth.com,Acme Health,,unknown,YELLOW waiting on SSO,waiting_on_sso,at risk??,Red,waiting on IT,,unresolved,Marcus Hale,YELLOW waiting on SSO,True
+Overview,6,customer,Northstar Payments,,northstarpay.com,Northstar Payments,,unknown,Green,Green,Red,Red,,,blank,Marcus Hale,Green,True
+Overview,7,customer,Helio Cloud,,heliocloud.com,Helio Cloud,,unknown,green-ish,green-ish,Red,Red,,,blank,Marcus Hale,green-ish,True
+Overview,8,customer,Brightledger,,brightledger.com,Brightledger,,unknown,Red,Red,green-ish,Green,11/18,2026-11-18,parsed,Marcus Hale,Red,True
+Overview,9,blank,,,,,,,,,,,,,blank,,,False
+Overview,10,customer,Cobalt,,cobaltsaas.com,Cobalt,,unknown,YELLOW waiting on SSO,waiting_on_sso,Yellow,Yellow,TBD,,unresolved,Riley Nguyen,YELLOW waiting on SSO,True
+Overview,11,customer,Pinecrest Health,,pinecresthealth.com,Pinecrest Health,,unknown,G,G,green-ish,Green,11/18,2026-11-18,parsed,Elena Voss,G,True
+Overview,12,customer,Nimbus HR,,nimbushr.com,Nimbus HR,,unknown,RED - 25 open tickets,RED - 25 open tickets,G,Green,last Tuesday,,unresolved,Riley Nguyen,RED - 25 open tickets,True
+Overview,13,customer,Ledgerly,,ledgerly.com,Ledgerly,,unknown,Red / stalled,Red / stalled,at risk??,Red,next week maybe,,unresolved,Elena Voss,Red / stalled,True
+Overview,14,blank,,,,,,,,,,,,,blank,,,False
+Overview,15,customer,HarborPay,,harborpay.com,HarborPay,,unknown,at risk??,at risk??,yelow,Yellow,TBD,,unresolved,Elena Voss,at risk??,True
+Overview,16,customer,Quillstack,,quillstack.com,Quillstack,,unknown,green-ish,green-ish,G,Green,ASAP,,unresolved,Elena Voss,green-ish,True
+Overview,17,customer,VividOps,,vividops.com,VividOps,,unknown,Yellow,Yellow,Red / stalled,Red,11/18,2026-11-18,parsed,Riley Nguyen,Yellow,True
+Overview,18,customer,Truewire,,truewire.com,Truewire,,unknown,Red,Red,Red / stalled,Red,waiting on IT,,unresolved,Riley Nguyen,Red,True
+Overview,19,blank,,,,,,,,,,,,,blank,,,False
+Overview,20,customer,Aperture Pay,,aperture.net,Aperture Pay,,unknown,green-ish,green-ish,green-ish,Green,pending legal,,unresolved,Marcus Hale,green-ish,True
+Overview,21,customer,Bluepeak Labs,,bluepeak.dev,Bluepeak Labs,,unknown,Yellow,Yellow,Red / stalled,Red,last Tuesday,,unresolved,Elena Voss,Yellow,True
+Overview,22,customer,Cinder Labs,,cinder.com,Cinder Labs,,unknown,Red / stalled,Red / stalled,YELLOW waiting on SSO,Yellow,TBD,,unresolved,Marcus Hale,Red / stalled,True
+Overview,23,customer,Driftwood Financial,,driftwood.io,Driftwood Financial,,unknown,Red,Red,YELLOW waiting on SSO,Yellow,11/18,2026-11-18,parsed,Elena Voss,Red,True
+Overview,24,blank,,,,,,,,,,,,,blank,,,False
+Overview,25,customer,Elmstreet Labs,,elmstreet.com,Elmstreet Labs,,unknown,G,G,YELLOW waiting on SSO,Yellow,pending legal,,unresolved,Marcus Hale,G,True
+Overview,26,customer,Fairwind Financial,,fairwind.io,Fairwind Financial,,unknown,RED - 25 open tickets,RED - 25 open tickets,at risk??,Red,10/4,2026-10-04,parsed,Marcus Hale,RED - 25 open tickets,True
+Renewals,4,blank,,,,,,,,,,,,,blank,,,False
+Renewals,5,customer,Acme Health,,acmehealth.com,Acme Health,,unknown,,,yelow,Yellow,,,blank,,,True
+Renewals,6,customer,Northstar Payments,,northstarpay.com,Northstar Payments,,unknown,,,RED - 25 open tickets,Red,,,blank,,,True
+Renewals,7,customer,Helio Cloud,,heliocloud.com,Helio Cloud,,unknown,,,YELLOW waiting on SSO,Yellow,,,blank,,,True
+Renewals,8,customer,Brightledger,,brightledger.com,Brightledger,,unknown,,,at risk??,Red,,,blank,,,True
+Renewals,9,blank,,,,,,,,,,,,,blank,,,False
+Renewals,10,customer,Cobalt,,cobaltsaas.com,Cobalt,,unknown,,,Green,Green,,,blank,,,True
+Renewals,11,customer,Pinecrest Health,,pinecresthealth.com,Pinecrest Health,,unknown,,,Red / stalled,Red,,,blank,,,True
+Renewals,12,customer,Nimbus HR,,nimbushr.com,Nimbus HR,,unknown,,,Red,Red,,,blank,,,True
+Renewals,13,customer,Ledgerly,,ledgerly.com,Ledgerly,,unknown,,,green-ish,Green,,,blank,,,True
+Renewals,14,blank,,,,,,,,,,,,,blank,,,False
+Renewals,15,customer,HarborPay,,harborpay.com,HarborPay,,unknown,,,Red,Red,,,blank,,,True
+Renewals,16,customer,Quillstack,,quillstack.com,Quillstack,,unknown,,,Green,Green,,,blank,,,True
+Renewals,17,customer,VividOps,,vividops.com,VividOps,,unknown,,,Red,Red,,,blank,,,True
+Renewals,18,customer,Truewire,,truewire.com,Truewire,,unknown,,,Red,Red,,,blank,,,True
+Renewals,19,blank,,,,,,,,,,,,,blank,,,False
+Renewals,20,customer,Aperture Pay,,aperture.net,Aperture Pay,,unknown,,,RED - 25 open tickets,Red,,,blank,,,True
+Renewals,21,customer,Bluepeak Labs,,bluepeak.dev,Bluepeak Labs,,unknown,,,RED - 25 open tickets,Red,,,blank,,,True
+Renewals,22,customer,Cinder Labs,,cinder.com,Cinder Labs,,unknown,,,Green,Green,,,blank,,,True
+Renewals,23,customer,Driftwood Financial,,driftwood.io,Driftwood Financial,,unknown,,,yelow,Yellow,,,blank,,,True
+Renewals,24,blank,,,,,,,,,,,,,blank,,,False
+Renewals,25,customer,Elmstreet Labs,,elmstreet.com,Elmstreet Labs,,unknown,,,yelow,Yellow,,,blank,,,True
+Renewals,26,customer,Fairwind Financial,,fairwind.io,Fairwind Financial,,unknown,,,yelow,Yellow,,,blank,,,True
+Team Plan,4,blank,,,,,,,,,,,,,blank,,,False
+Team Plan,5,customer,Acme Health,acmehealth.com,acmehealth.com,Acme Health,,unknown,,,yelow,Yellow,,,blank,,,True
+Team Plan,6,customer,Northstar Payments,northstarpay.com,northstarpay.com,Northstar Payments,,unknown,,,G,Green,,,blank,,,True
+Team Plan,7,customer,Helio Cloud,heliocloud.com,heliocloud.com,Helio Cloud,,unknown,,,green-ish,Green,,,blank,,,True
+Team Plan,8,customer,Brightledger,brightledger.com,brightledger.com,Brightledger,,unknown,,,Red,Red,,,blank,,,True
+Team Plan,9,blank,,,,,,,,,,,,,blank,,,False
+Team Plan,10,customer,Cobalt,cobaltsaas.com,cobaltsaas.com,Cobalt,,unknown,,,Red / stalled,Red,,,blank,,,True
+Team Plan,11,customer,Pinecrest Health,pinecresthealth.com,pinecresthealth.com,Pinecrest Health,,unknown,,,Red,Red,,,blank,,,True
+Team Plan,12,customer,Nimbus HR,nimbushr.com,nimbushr.com,Nimbus HR,,unknown,,,RED - 25 open tickets,Red,,,blank,,,True
+Team Plan,13,customer,Ledgerly,ledgerly.com,ledgerly.com,Ledgerly,,unknown,,,YELLOW waiting on SSO,Yellow,,,blank,,,True
+Team Plan,14,blank,,,,,,,,,,,,,blank,,,False
+Team Plan,15,customer,HarborPay,harborpay.com,harborpay.com,HarborPay,,unknown,,,G,Green,,,blank,,,True
+Team Plan,16,customer,Quillstack,quillstack.com,quillstack.com,Quillstack,,unknown,,,Green,Green,,,blank,,,True
+Team Plan,17,customer,VividOps,vividops.com,vividops.com,VividOps,,unknown,,,YELLOW waiting on SSO,Yellow,,,blank,,,True
+Team Plan,18,customer,Truewire,truewire.com,truewire.com,Truewire,,unknown,,,yelow,Yellow,,,blank,,,True
+Team Plan,19,blank,,,,,,,,,,,,,blank,,,False
+Team Plan,20,customer,Aperture Pay,aperture.net,aperture.net,Aperture Pay,,unknown,,,Red,Red,,,blank,,,True
+Team Plan,21,customer,Bluepeak Labs,bluepeak.dev,bluepeak.dev,Bluepeak Labs,,unknown,,,yelow,Yellow,,,blank,,,True
+Team Plan,22,customer,Cinder Labs,cinder.com,cinder.com,Cinder Labs,,unknown,,,G,Green,,,blank,,,True
+Team Plan,23,customer,Driftwood Financial,driftwood.io,driftwood.io,Driftwood Financial,,unknown,,,at risk??,Red,,,blank,,,True
+Team Plan,24,blank,,,,,,,,,,,,,blank,,,False
+Team Plan,25,customer,Elmstreet Labs,elmstreet.com,elmstreet.com,Elmstreet Labs,,unknown,,,at risk??,Red,,,blank,,,True
+Team Plan,26,customer,Fairwind Financial,fairwind.io,fairwind.io,Fairwind Financial,,unknown,,,YELLOW waiting on SSO,Yellow,,,blank,,,True
+Waiting on Customer,4,blank,,,,,,,,,,,,,blank,,,False
+Waiting on Customer,5,customer,Acme Health,,acmehealth.com,Acme Health,,unknown,server access,waiting_on_server_access,green-ish,Green,,,blank,Marcus Hale,,True
+Waiting on Customer,6,customer,Northstar Payments,,northstarpay.com,Northstar Payments,,unknown,server access,waiting_on_server_access,Green,Green,,,blank,Marcus Hale,,True
+Waiting on Customer,7,customer,Helio Cloud,,heliocloud.com,Helio Cloud,,unknown,SSO metadata,waiting_on_sso,yelow,Yellow,,,blank,Marcus Hale,,True
+Waiting on Customer,8,customer,Brightledger,,brightledger.com,Brightledger,,unknown,SSO metadata,waiting_on_sso,G,Green,,,blank,Marcus Hale,,True
+Waiting on Customer,9,blank,,,,,,,,,,,,,blank,,,False
+Waiting on Customer,10,customer,Cobalt,,cobaltsaas.com,Cobalt,,unknown,legal,waiting_on_legal,Yellow,Yellow,,,blank,Riley Nguyen,,True
+Waiting on Customer,11,customer,Pinecrest Health,,pinecresthealth.com,Pinecrest Health,,unknown,server access,waiting_on_server_access,Red,Red,,,blank,Elena Voss,,True
+Waiting on Customer,12,customer,Nimbus HR,,nimbushr.com,Nimbus HR,,unknown,SSO metadata,waiting_on_sso,green-ish,Green,,,blank,Riley Nguyen,,True
+Waiting on Customer,13,customer,Ledgerly,,ledgerly.com,Ledgerly,,unknown,legal,waiting_on_legal,YELLOW waiting on SSO,Yellow,,,blank,Elena Voss,,True
+Waiting on Customer,14,blank,,,,,,,,,,,,,blank,,,False
+Waiting on Customer,15,customer,HarborPay,,harborpay.com,HarborPay,,unknown,server access,waiting_on_server_access,green-ish,Green,,,blank,Elena Voss,,True
+Waiting on Customer,16,customer,Quillstack,,quillstack.com,Quillstack,,unknown,server access,waiting_on_server_access,Red / stalled,Red,,,blank,Elena Voss,,True
+Waiting on Customer,17,customer,VividOps,,vividops.com,VividOps,,unknown,legal,waiting_on_legal,Red,Red,,,blank,Riley Nguyen,,True
+Waiting on Customer,18,customer,Truewire,,truewire.com,Truewire,,unknown,SSO metadata,waiting_on_sso,green-ish,Green,,,blank,Riley Nguyen,,True
+Waiting on Customer,19,blank,,,,,,,,,,,,,blank,,,False
+Waiting on Customer,20,customer,Aperture Pay,,aperture.net,Aperture Pay,,unknown,server access,waiting_on_server_access,Green,Green,,,blank,Marcus Hale,,True
+Waiting on Customer,21,customer,Bluepeak Labs,,bluepeak.dev,Bluepeak Labs,,unknown,server access,waiting_on_server_access,RED - 25 open tickets,Red,,,blank,Elena Voss,,True
+Waiting on Customer,22,customer,Cinder Labs,,cinder.com,Cinder Labs,,unknown,legal,waiting_on_legal,Green,Green,,,blank,Marcus Hale,,True
+Waiting on Customer,23,customer,Driftwood Financial,,driftwood.io,Driftwood Financial,,unknown,SSO metadata,waiting_on_sso,Green,Green,,,blank,Elena Voss,,True
+Waiting on Customer,24,blank,,,,,,,,,,,,,blank,,,False
+Waiting on Customer,25,customer,Elmstreet Labs,,elmstreet.com,Elmstreet Labs,,unknown,server access,waiting_on_server_access,green-ish,Green,,,blank,Marcus Hale,,True
+Waiting on Customer,26,customer,Fairwind Financial,,fairwind.io,Fairwind Financial,,unknown,server access,waiting_on_server_access,YELLOW waiting on SSO,Yellow,,,blank,Marcus Hale,,True
+Waiting on IT,4,blank,,,,,,,,,,,,,blank,,,False
+Waiting on IT,5,customer,Acme Health,,acmehealth.com,Acme Health,,unknown,,,Green,Green,,,blank,,,True
+Waiting on IT,6,customer,Northstar Payments,,northstarpay.com,Northstar Payments,,unknown,,,yelow,Yellow,,,blank,,,True
+Waiting on IT,7,customer,Helio Cloud,,heliocloud.com,Helio Cloud,,unknown,,,yelow,Yellow,,,blank,,,True
+Waiting on IT,8,customer,Brightledger,,brightledger.com,Brightledger,,unknown,,,yelow,Yellow,,,blank,,,True
+Waiting on IT,9,blank,,,,,,,,,,,,,blank,,,False
+Waiting on IT,10,customer,Cobalt,,cobaltsaas.com,Cobalt,,unknown,,,Red / stalled,Red,,,blank,,,True
+Waiting on IT,11,customer,Pinecrest Health,,pinecresthealth.com,Pinecrest Health,,unknown,,,at risk??,Red,,,blank,,,True
+Waiting on IT,12,customer,Nimbus HR,,nimbushr.com,Nimbus HR,,unknown,,,YELLOW waiting on SSO,Yellow,,,blank,,,True
+Waiting on IT,13,customer,Ledgerly,,ledgerly.com,Ledgerly,,unknown,,,Green,Green,,,blank,,,True
+Waiting on IT,14,blank,,,,,,,,,,,,,blank,,,False
+Waiting on IT,15,customer,HarborPay,,harborpay.com,HarborPay,,unknown,,,YELLOW waiting on SSO,Yellow,,,blank,,,True
+Waiting on IT,16,customer,Quillstack,,quillstack.com,Quillstack,,unknown,,,yelow,Yellow,,,blank,,,True
+Waiting on IT,17,customer,VividOps,,vividops.com,VividOps,,unknown,,,RED - 25 open tickets,Red,,,blank,,,True
+Waiting on IT,18,customer,Truewire,,truewire.com,Truewire,,unknown,,,G,Green,,,blank,,,True
+Waiting on IT,19,blank,,,,,,,,,,,,,blank,,,False
+Waiting on IT,20,customer,Aperture Pay,,aperture.net,Aperture Pay,,unknown,,,Yellow,Yellow,,,blank,,,True
+Waiting on IT,21,customer,Bluepeak Labs,,bluepeak.dev,Bluepeak Labs,,unknown,,,yelow,Yellow,,,blank,,,True
+Waiting on IT,22,customer,Cinder Labs,,cinder.com,Cinder Labs,,unknown,,,Red,Red,,,blank,,,True
+Waiting on IT,23,customer,Driftwood Financial,,driftwood.io,Driftwood Financial,,unknown,,,Green,Green,,,blank,,,True
+Waiting on IT,24,blank,,,,,,,,,,,,,blank,,,False
+Waiting on IT,25,customer,Elmstreet Labs,,elmstreet.com,Elmstreet Labs,,unknown,,,yelow,Yellow,,,blank,,,True
+Waiting on IT,26,customer,Fairwind Financial,,fairwind.io,Fairwind Financial,,unknown,,,RED - 25 open tickets,Red,,,blank,,,True

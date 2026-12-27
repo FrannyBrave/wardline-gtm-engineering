@@ -16,6 +16,6 @@ Ingest inbound buying signals, Snowflake expansion/high-usage triggers, and week
 
 Reconcile HubSpot vs Salesforce, audit the lead-to-demo funnel, and reconcile Stripe vs Salesforce ARR with dry-run sync patches.
 
-## Build 4 — not started
+## Build 4 — onboarding tracker and churn early-warning (done)
 
-Do not start Build 4 until Build 3 is accepted.
+Parse Marcus's 14-tab tracker, combine Zendesk and Snowflake risk signals, score customer health, and calculate True ARR at Risk from Build 3 reconciled billing.
