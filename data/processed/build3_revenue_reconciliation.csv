@@ -1,0 +1,161 @@
+company_key,account_name,canonical_domain,billing_motion,billing_source,sf_plan_tier,stripe_plan_tier,sf_acv,stripe_acv,recommended_acv,recommended_source,dollar_variance,tier_mismatch,missing_subscription,invoice_status,discrepancy_codes,in_stripe
+acme-health,Acme Health,acmehealth.com,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+adler,Adler,adler.net,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+alder,Alder,alder.co,manual_invoice,manual_invoice,Enterprise,,85000.0,,85000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+alpine,Alpine Labs,alpine.net,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+amberly,Amberly HQ,amberly.co,self_serve_or_stripe_upgrade,manual_invoice,Growth,Enterprise,42000.0,85000.0,85000.0,stripe_self_serve,43000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+anchor,Anchor Systems,anchor.co,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+aperture,Aperture Pay,aperture.net,manual_invoice,manual_invoice,Enterprise,,120000.0,,120000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+ashford,Ashford Cloud,ashford.co,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+barrett,Barrett HQ,barrett.co,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+bayside,Bayside Pay,bayside.com,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+beacon,Beacon Cloud,beacon.com,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+birch,Birch HQ,birch.net,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+bluepeak,Bluepeak Labs,bluepeak.dev,self_serve_or_stripe_upgrade,manual_invoice,Growth,Enterprise,42000.0,85000.0,85000.0,stripe_self_serve,43000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+bramble,Bramble HQ,bramble.com,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+brightledger,Brightledger,brightledger.com,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+brookside,Brookside HQ,brookside.co,manual_invoice,manual_invoice,Enterprise,,85000.0,,85000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+callahan,Callahan Health,callahan.com,manual_invoice,manual_invoice,Enterprise,,120000.0,,120000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+canyon,Canyon Systems,canyon.io,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+cedar,Cedar Pay,cedar.com,manual_invoice,manual_invoice,Enterprise,,105000.0,,105000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+cinder,Cinder Labs,cinder.com,self_serve_or_stripe_upgrade,stripe,Team,Growth,18000.0,42000.0,42000.0,stripe_self_serve,24000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+clearwater,Clearwater HQ,clearwater.com,self_serve_or_stripe_upgrade,manual_invoice,Growth,Enterprise,42000.0,85000.0,85000.0,stripe_self_serve,43000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+cobalt,Cobalt,cobaltsaas.com,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+copper,Copper Labs,copper.com,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+crest,Crest Systems,crest.dev,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+daybreak,Daybreak Systems,daybreak.co,self_serve_or_stripe_upgrade,manual_invoice,Growth,Enterprise,42000.0,85000.0,85000.0,stripe_self_serve,43000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+delta,Delta,delta.net,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+donovan,Donovan HQ,donovan.co,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+dover,Dover Systems,dover.io,manual_invoice,manual_invoice,Enterprise,,85000.0,,85000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+driftwood,Driftwood Financial,driftwood.io,manual_invoice,manual_invoice,Enterprise,,88000.0,,88000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+dunbar,Dunbar,dunbar.co,manual_invoice,manual_invoice,Enterprise,,85000.0,,85000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+dune,Dune Pay,dune.io,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+eastgate,Eastgate Labs,eastgate.io,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+ellison,Ellison HQ,ellison.net,manual_invoice,manual_invoice,Enterprise,,120000.0,,120000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+elmstreet,Elmstreet Labs,elmstreet.com,self_serve_or_stripe_upgrade,manual_invoice,Growth,Enterprise,42000.0,85000.0,85000.0,stripe_self_serve,43000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+ember,Ember HQ,ember.io,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+essex,Essex Financial,essex.com,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+evergreen,Evergreen Pay,evergreen.co,self_serve_or_stripe_upgrade,manual_invoice,Growth,Enterprise,42000.0,85000.0,85000.0,stripe_self_serve,43000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+fairfax,Fairfax Health,fairfax.com,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+fairwind,Fairwind Financial,fairwind.io,self_serve_or_stripe_upgrade,manual_invoice,Growth,Enterprise,42000.0,85000.0,85000.0,stripe_self_serve,43000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+farrell,Farrell,farrell.com,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+fieldstone,Fieldstone Financial,fieldstone.net,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+flint,Flint Cloud,flint.net,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+foxglove,Foxglove Pay,foxglove.co,self_serve_or_stripe_upgrade,stripe,Team,Growth,18000.0,42000.0,42000.0,stripe_self_serve,24000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+fulton,Fulton Systems,fulton.co,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+gallagher,Gallagher Systems,gallagher.co,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+garrison,Garrison Labs,garrison.co,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+gibson,Gibson HQ,gibson.net,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+glen,Glen Financial,glen.com,manual_invoice,manual_invoice,Enterprise,,88000.0,,88000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+goldleaf,Goldleaf Cloud,goldleaf.dev,self_serve_or_stripe_upgrade,manual_invoice,Growth,Enterprise,42000.0,85000.0,85000.0,stripe_self_serve,43000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+granite,Granite Labs,granite.co,manual_invoice,manual_invoice,Enterprise,,92000.0,,92000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+grove,Grove Pay,grove.com,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+hadley,Hadley Financial,hadley.com,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+hampton,Hampton,hampton.net,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+harborlight,Harborlight,harborlight.co,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+harborpay,HarborPay,harborpay.com,self_serve_or_stripe_upgrade,manual_invoice,Growth,Enterprise,42000.0,85000.0,85000.0,stripe_self_serve,43000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+helio-cloud,Helio Cloud,heliocloud.com,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+highline,Highline Financial,highline.io,self_serve_or_stripe_upgrade,manual_invoice,Growth,Enterprise,42000.0,85000.0,85000.0,stripe_self_serve,43000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+hillcrest,Hillcrest Systems,hillcrest.com,manual_invoice,manual_invoice,Enterprise,,88000.0,,88000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+hollis,Hollis Financial,hollis.net,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+horizon,Horizon Pay,horizon.dev,manual_invoice,manual_invoice,Enterprise,,105000.0,,105000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+ibarra,Ibarra,ibarra.io,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+ingram,Ingram Labs,ingram.dev,manual_invoice,manual_invoice,Enterprise,,85000.0,,85000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+inlet,Inlet HQ,inlet.com,manual_invoice,manual_invoice,Enterprise,,105000.0,,105000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+ironwood,Ironwood,ironwood.co,self_serve_or_stripe_upgrade,stripe,Team,Growth,18000.0,42000.0,42000.0,stripe_self_serve,24000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+isle,Isle Cloud,isle.net,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+iverson,Iverson HQ,iverson.io,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+ivory,Ivory,ivory.co,self_serve_or_stripe_upgrade,stripe,Team,Growth,18000.0,42000.0,42000.0,stripe_self_serve,24000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+jade,Jade Financial,jade.dev,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+jasper,Jasper Pay,jasper.co,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+jetty,Jetty Systems,jetty.co,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+juniper,Juniper Health,juniper.com,self_serve_or_stripe_upgrade,stripe,Team,Growth,18000.0,42000.0,42000.0,stripe_self_serve,24000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+keel,Keel Pay,keel.dev,self_serve_or_stripe_upgrade,manual_invoice,Growth,Enterprise,42000.0,85000.0,85000.0,stripe_self_serve,43000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+kendall,Kendall Health,kendall.net,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+kestrel,Kestrel Cloud,kestrel.net,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+keystone,Keystone Health,keystone.dev,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+kingsley,Kingsley HQ,kingsley.com,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+knoll,Knoll HQ,knoll.net,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+lakefront,Lakefront Cloud,lakefront.net,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+langley,Langley Systems,langley.net,manual_invoice,manual_invoice,Enterprise,,88000.0,,88000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+larkspur,Larkspur Health,larkspur.com,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+ledgerly,Ledgerly,ledgerly.com,manual_invoice,manual_invoice,Enterprise,,110000.0,,110000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+lighthouse,Lighthouse Cloud,lighthouse.co,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+lockhart,Lockhart HQ,lockhart.io,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+lumen,Lumen Systems,lumen.net,self_serve_or_stripe_upgrade,stripe,Team,Growth,18000.0,42000.0,42000.0,stripe_self_serve,24000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+maple,Maple Systems,maple.io,self_serve_or_stripe_upgrade,manual_invoice,Growth,Enterprise,42000.0,85000.0,85000.0,stripe_self_serve,43000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+mariner,Mariner Systems,mariner.co,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+meadow,Meadow Pay,meadow.dev,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+merritt,Merritt Systems,merritt.net,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+millstone,Millstone Health,millstone.net,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+monroe,Monroe Pay,monroe.dev,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+narrows,Narrows HQ,narrows.com,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+newbury,Newbury Cloud,newbury.com,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+nexus,Nexus Cloud,nexus.co,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+nightingale,Nightingale Labs,nightingale.dev,manual_invoice,manual_invoice,Enterprise,,88000.0,,88000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+nimbus-hr,Nimbus HR,nimbushr.com,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+nolan,Nolan Labs,nolan.dev,manual_invoice,manual_invoice,Enterprise,,88000.0,,88000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+northstar-pay,Northstar Payments,northstarpay.com,manual_invoice,manual_invoice,Enterprise,,90000.0,,90000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+northwind,Northwind Labs,northwind.com,self_serve_or_stripe_upgrade,manual_invoice,Growth,Enterprise,42000.0,85000.0,85000.0,stripe_self_serve,43000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+oakmont,Oakmont Systems,oakmont.net,manual_invoice,manual_invoice,Enterprise,,105000.0,,105000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+opal,Opal Financial,opal.io,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+orchard,Orchard Pay,orchard.co,self_serve_or_stripe_upgrade,manual_invoice,Growth,Enterprise,42000.0,85000.0,85000.0,stripe_self_serve,43000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+osborne,Osborne,osborne.com,manual_invoice,manual_invoice,Enterprise,,105000.0,,105000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+osprey,Osprey Financial,osprey.co,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+overlook,Overlook Pay,overlook.dev,manual_invoice,manual_invoice,Enterprise,,120000.0,,120000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+parkside,Parkside Financial,parkside.net,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+pemberly,Pemberly Labs,pemberly.com,manual_invoice,manual_invoice,Enterprise,,120000.0,,120000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+pier,Pier,pier.net,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+pinecrest,Pinecrest Health,pinecresthealth.com,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+pinnacle,Pinnacle,pinnacle.net,self_serve_or_stripe_upgrade,stripe,Team,Growth,18000.0,42000.0,42000.0,stripe_self_serve,24000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+prairie,Prairie Financial,prairie.com,manual_invoice,manual_invoice,Enterprise,,92000.0,,92000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+prescott,Prescott Pay,prescott.dev,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+quarry,Quarry Financial,quarry.dev,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+quartz,Quartz Health,quartz.co,self_serve_or_stripe_upgrade,manual_invoice,Growth,Enterprise,42000.0,85000.0,85000.0,stripe_self_serve,43000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+quest,Quest HQ,quest.dev,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+quillstack,Quillstack,quillstack.com,self_serve_or_stripe_upgrade,stripe,Team,Growth,18000.0,42000.0,42000.0,stripe_self_serve,24000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+quincy,Quincy HQ,quincy.dev,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+radcliffe,Radcliffe Cloud,radcliffe.co,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+redwood,Redwood Cloud,redwood.net,self_serve_or_stripe_upgrade,manual_invoice,Growth,Enterprise,42000.0,85000.0,85000.0,stripe_self_serve,43000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+ridgeway,Ridgeway Pay,ridgeway.co,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+riverside,Riverside Financial,riverside.dev,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+rowan,Rowan Labs,rowan.net,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+sable,Sable Financial,sable.co,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+sheffield,Sheffield Financial,sheffield.dev,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+silverline,Silverline HQ,silverline.net,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+stonegate,Stonegate Financial,stonegate.dev,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+summit,Summit,summit.com,manual_invoice,manual_invoice,Enterprise,,88000.0,,88000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+sutton,Sutton,sutton.net,manual_invoice,manual_invoice,Enterprise,,105000.0,,105000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+talbot,Talbot HQ,talbot.io,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+terrace,Terrace Cloud,terrace.net,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+thornfield,Thornfield Pay,thornfield.com,manual_invoice,manual_invoice,Enterprise,,105000.0,,105000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+tidepool,Tidepool Systems,tidepool.net,self_serve_or_stripe_upgrade,manual_invoice,Growth,Enterprise,42000.0,85000.0,85000.0,stripe_self_serve,43000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+trailhead,Trailhead Health,trailhead.io,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+trenton,Trenton Pay,trenton.net,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+truewire,Truewire,truewire.com,self_serve_or_stripe_upgrade,stripe,Team,Growth,18000.0,42000.0,42000.0,stripe_self_serve,24000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+ulster,Ulster Cloud,ulster.dev,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+umbra,Umbra HQ,umbra.net,self_serve_or_stripe_upgrade,stripe,Team,Growth,18000.0,42000.0,42000.0,stripe_self_serve,24000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+underwood,Underwood Labs,underwood.co,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+union,Union Cloud,union.com,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+upland,Upland Systems,upland.dev,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+upton,Upton Health,upton.dev,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+vale,Vale Financial,vale.io,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+valley,Valley,valley.co,self_serve_or_stripe_upgrade,stripe,Team,Growth,18000.0,42000.0,42000.0,stripe_self_serve,24000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+vaughn,Vaughn HQ,vaughn.com,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+vernon,Vernon Systems,vernon.io,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+violet,Violet Cloud,violet.dev,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+vista,Vista,vista.net,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+vividops,VividOps,vividops.com,self_serve_or_stripe_upgrade,manual_invoice,Growth,Enterprise,42000.0,85000.0,85000.0,stripe_self_serve,43000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+waverly,Waverly Health,waverly.co,manual_invoice,manual_invoice,Enterprise,,105000.0,,105000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+westbridge,Westbridge Systems,westbridge.net,self_serve_or_stripe_upgrade,manual_invoice,Growth,Enterprise,42000.0,85000.0,85000.0,stripe_self_serve,43000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+wharf,Wharf Health,wharf.dev,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+whitaker,Whitaker Cloud,whitaker.co,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+willow,Willow Pay,willow.dev,manual_invoice,manual_invoice,Enterprise,,92000.0,,92000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+woodland,Woodland Health,woodland.com,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+xenon,Xenon Systems,xenon.io,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+yarrow,Yarrow,yarrow.com,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+yellowfin,Yellowfin Health,yellowfin.co,self_serve_or_stripe_upgrade,manual_invoice,Growth,Enterprise,42000.0,85000.0,85000.0,stripe_self_serve,43000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True
+yield,Yield HQ,yield.io,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+yorke,Yorke Labs,yorke.co,self_serve_or_stripe_upgrade,stripe,Team,Team,18000.0,18000.0,18000.0,stripe_self_serve,0.0,False,False,paid,IN_SYNC,True
+yorktown,Yorktown Health,yorktown.io,manual_invoice,manual_invoice,Growth,,42000.0,,42000.0,salesforce,0.0,False,False,no_stripe_invoice,EXPECTED_MANUAL_INVOICE,False
+zephyr,Zephyr Labs,zephyr.dev,self_serve_or_stripe_upgrade,manual_invoice,Growth,Enterprise,42000.0,85000.0,85000.0,stripe_self_serve,43000.0,True,False,paid,TIER_MISMATCH|ACV_DRIFT,True

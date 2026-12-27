@@ -1,0 +1,561 @@
+audit_id,record_type,source_id,company_key,canonical_domain,funnel_stage,reason_code,lead_status,lifecycle_stage,original_source,amount,notes
+contact:HSC-00001,hubspot_contact,HSC-00001,riverbank,riverbank.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00002,hubspot_contact,HSC-00002,oakline,oakline.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00003,hubspot_contact,HSC-00003,stackwell,stackwell.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00004,hubspot_contact,HSC-00004,mintclear,mintclear.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00005,hubspot_contact,HSC-00005,jensen,jensen.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00006,hubspot_contact,HSC-00006,kowalski,kowalski.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00007,hubspot_contact,HSC-00007,lennox,lennox.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00008,hubspot_contact,HSC-00008,maddox,maddox.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00009,hubspot_contact,HSC-00009,navarro,navarro.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00010,hubspot_contact,HSC-00010,ortega,ortega.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00011,hubspot_contact,HSC-00011,paredes,paredes.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00012,hubspot_contact,HSC-00012,quintero,quintero.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00013,hubspot_contact,HSC-00013,ramos,ramos.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00014,hubspot_contact,HSC-00014,salazar,salazar.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00015,hubspot_contact,HSC-00015,torres,torres.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00016,hubspot_contact,HSC-00016,ueda,ueda.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00017,hubspot_contact,HSC-00017,valdez,valdez.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00018,hubspot_contact,HSC-00018,walsh,walsh.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00019,hubspot_contact,HSC-00019,xu,xu.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00020,hubspot_contact,HSC-00020,youngblood,youngblood.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00021,hubspot_contact,HSC-00021,zimmerman,zimmerman.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00022,hubspot_contact,HSC-00022,arcadia,arcadia.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00023,hubspot_contact,HSC-00023,bellwether,bellwether.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00024,hubspot_contact,HSC-00024,crosswind,crosswind.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00025,hubspot_contact,HSC-00025,dawnstar,dawnstar.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00026,hubspot_contact,HSC-00026,eastwind,eastwind.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00027,hubspot_contact,HSC-00027,foxfire,foxfire.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00028,hubspot_contact,HSC-00028,greyhaven,greyhaven.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00029,hubspot_contact,HSC-00029,hartwell,hartwell.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00030,hubspot_contact,HSC-00030,ironclad,ironclad.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00031,hubspot_contact,HSC-00031,jadeite,jadeite.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00032,hubspot_contact,HSC-00032,kindling,kindling.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00033,hubspot_contact,HSC-00033,lowell,lowell.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00034,hubspot_contact,HSC-00034,moonridge,moonridge.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00035,hubspot_contact,HSC-00035,northstarx,northstarx.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00036,hubspot_contact,HSC-00036,oakenshield,oakenshield.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00037,hubspot_contact,HSC-00037,peregrine,peregrine.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00038,hubspot_contact,HSC-00038,quietwater,quietwater.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00039,hubspot_contact,HSC-00039,rookery,rookery.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00040,hubspot_contact,HSC-00040,starling,starling.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00041,hubspot_contact,HSC-00041,twinleaf,twinleaf.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00042,hubspot_contact,HSC-00042,umbrella,umbrella.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00043,hubspot_contact,HSC-00043,vanguard,vanguard.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00044,hubspot_contact,HSC-00044,windermere,windermere.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00045,hubspot_contact,HSC-00045,yellowstone,yellowstone.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00046,hubspot_contact,HSC-00046,zenith,zenith.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00047,hubspot_contact,HSC-00047,afterglow,afterglow.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00048,hubspot_contact,HSC-00048,bricklane,bricklane.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00049,hubspot_contact,HSC-00049,cloudmere,cloudmere.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00050,hubspot_contact,HSC-00050,deepwell,deepwell.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00051,hubspot_contact,HSC-00051,eastbrook,eastbrook.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00052,hubspot_contact,HSC-00052,foxhollow,foxhollow.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00053,hubspot_contact,HSC-00053,glasswing,glasswing.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00054,hubspot_contact,HSC-00054,honeywellx,honeywellx.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00055,hubspot_contact,HSC-00055,inkblot,inkblot.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00056,hubspot_contact,HSC-00056,jollyroger,jollyroger.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00057,hubspot_contact,HSC-00057,kingfisher,kingfisher.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00058,hubspot_contact,HSC-00058,longbow,longbow.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00059,hubspot_contact,HSC-00059,mistvale,mistvale.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00060,hubspot_contact,HSC-00060,nightwatch,nightwatch.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00061,hubspot_contact,HSC-00061,openlane,openlane.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00062,hubspot_contact,HSC-00062,paperkite,paperkite.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00063,hubspot_contact,HSC-00063,quickbeam,quickbeam.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00064,hubspot_contact,HSC-00064,rainier,rainier.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00065,hubspot_contact,HSC-00065,snowline,snowline.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00066,hubspot_contact,HSC-00066,thunderbay,thunderbay.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00067,hubspot_contact,HSC-00067,ultraviolet,ultraviolet.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00068,hubspot_contact,HSC-00068,voltara,voltara.com,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00069,hubspot_contact,HSC-00069,whitecliff,whitecliff.com,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00070,hubspot_contact,HSC-00070,yonder,yonder.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00071,hubspot_contact,HSC-00071,zincworks,zincworks.net,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00072,hubspot_contact,HSC-00072,aeroledger,aeroledger.com,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00073,hubspot_contact,HSC-00073,bankwell,bankwell.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00074,hubspot_contact,HSC-00074,cardinalpay,cardinalpay.net,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00075,hubspot_contact,HSC-00075,dollarhive,dollarhive.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00076,hubspot_contact,HSC-00076,equitylane,equitylane.com,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00077,hubspot_contact,HSC-00077,fundora,fundora.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00078,hubspot_contact,HSC-00078,gridmint,gridmint.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00079,hubspot_contact,HSC-00079,helixpay,helixpay.com,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00080,hubspot_contact,HSC-00080,invoicely,invoicely.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00081,hubspot_contact,HSC-00081,jetledger,jetledger.net,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00082,hubspot_contact,HSC-00082,kitebank,kitebank.net,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00083,hubspot_contact,HSC-00083,lendora,lendora.com,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00084,hubspot_contact,HSC-00084,mintpath,mintpath.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00085,hubspot_contact,HSC-00085,novapay,novapay.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00086,hubspot_contact,HSC-00086,openledger,openledger.net,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00087,hubspot_contact,HSC-00087,paynest,paynest.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00088,hubspot_contact,HSC-00088,quickclear,quickclear.net,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00089,hubspot_contact,HSC-00089,riskora,riskora.net,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00090,hubspot_contact,HSC-00090,spendwise,spendwise.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00091,hubspot_contact,HSC-00091,trustlyx,trustlyx.dev,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00092,hubspot_contact,HSC-00092,upliftpay,upliftpay.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00093,hubspot_contact,HSC-00093,vaultly,vaultly.com,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00094,hubspot_contact,HSC-00094,wiremint,wiremint.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00095,hubspot_contact,HSC-00095,yieldly,yieldly.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00096,hubspot_contact,HSC-00096,apploy,apploy.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00097,hubspot_contact,HSC-00097,buildora,buildora.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00098,hubspot_contact,HSC-00098,cloudnest,cloudnest.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00099,hubspot_contact,HSC-00099,deployly,deployly.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00100,hubspot_contact,HSC-00100,edgekit,edgekit.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00101,hubspot_contact,HSC-00101,riverbank,riverbank.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00102,hubspot_contact,HSC-00102,oakline,oakline.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00103,hubspot_contact,HSC-00103,stackwell,stackwell.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00104,hubspot_contact,HSC-00104,mintclear,mintclear.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00105,hubspot_contact,HSC-00105,jensen,jensen.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00106,hubspot_contact,HSC-00106,kowalski,kowalski.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00107,hubspot_contact,HSC-00107,lennox,lennox.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00108,hubspot_contact,HSC-00108,maddox,maddox.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00109,hubspot_contact,HSC-00109,navarro,navarro.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00110,hubspot_contact,HSC-00110,ortega,ortega.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00111,hubspot_contact,HSC-00111,paredes,paredes.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00112,hubspot_contact,HSC-00112,quintero,quintero.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00113,hubspot_contact,HSC-00113,ramos,ramos.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00114,hubspot_contact,HSC-00114,salazar,salazar.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00115,hubspot_contact,HSC-00115,torres,torres.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00116,hubspot_contact,HSC-00116,ueda,ueda.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00117,hubspot_contact,HSC-00117,valdez,valdez.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00118,hubspot_contact,HSC-00118,walsh,walsh.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00119,hubspot_contact,HSC-00119,xu,xu.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00120,hubspot_contact,HSC-00120,youngblood,youngblood.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00121,hubspot_contact,HSC-00121,zimmerman,zimmerman.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00122,hubspot_contact,HSC-00122,arcadia,arcadia.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00123,hubspot_contact,HSC-00123,bellwether,bellwether.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00124,hubspot_contact,HSC-00124,crosswind,crosswind.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00125,hubspot_contact,HSC-00125,dawnstar,dawnstar.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00126,hubspot_contact,HSC-00126,eastwind,eastwind.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00127,hubspot_contact,HSC-00127,foxfire,foxfire.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00128,hubspot_contact,HSC-00128,greyhaven,greyhaven.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00129,hubspot_contact,HSC-00129,hartwell,hartwell.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00130,hubspot_contact,HSC-00130,ironclad,ironclad.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00131,hubspot_contact,HSC-00131,jadeite,jadeite.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00132,hubspot_contact,HSC-00132,kindling,kindling.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00133,hubspot_contact,HSC-00133,lowell,lowell.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00134,hubspot_contact,HSC-00134,moonridge,moonridge.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00135,hubspot_contact,HSC-00135,northstarx,northstarx.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00136,hubspot_contact,HSC-00136,oakenshield,oakenshield.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00137,hubspot_contact,HSC-00137,peregrine,peregrine.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00138,hubspot_contact,HSC-00138,quietwater,quietwater.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00139,hubspot_contact,HSC-00139,rookery,rookery.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00140,hubspot_contact,HSC-00140,starling,starling.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00141,hubspot_contact,HSC-00141,twinleaf,twinleaf.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00142,hubspot_contact,HSC-00142,umbrella,umbrella.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00143,hubspot_contact,HSC-00143,vanguard,vanguard.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00144,hubspot_contact,HSC-00144,windermere,windermere.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00145,hubspot_contact,HSC-00145,yellowstone,yellowstone.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00146,hubspot_contact,HSC-00146,zenith,zenith.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00147,hubspot_contact,HSC-00147,afterglow,afterglow.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00148,hubspot_contact,HSC-00148,bricklane,bricklane.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00149,hubspot_contact,HSC-00149,cloudmere,cloudmere.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00150,hubspot_contact,HSC-00150,deepwell,deepwell.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00151,hubspot_contact,HSC-00151,eastbrook,eastbrook.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00152,hubspot_contact,HSC-00152,foxhollow,foxhollow.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00153,hubspot_contact,HSC-00153,glasswing,glasswing.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00154,hubspot_contact,HSC-00154,honeywellx,honeywellx.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00155,hubspot_contact,HSC-00155,inkblot,inkblot.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00156,hubspot_contact,HSC-00156,jollyroger,jollyroger.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00157,hubspot_contact,HSC-00157,kingfisher,kingfisher.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00158,hubspot_contact,HSC-00158,longbow,longbow.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00159,hubspot_contact,HSC-00159,mistvale,mistvale.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00160,hubspot_contact,HSC-00160,nightwatch,nightwatch.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00161,hubspot_contact,HSC-00161,openlane,openlane.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00162,hubspot_contact,HSC-00162,paperkite,paperkite.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00163,hubspot_contact,HSC-00163,quickbeam,quickbeam.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00164,hubspot_contact,HSC-00164,rainier,rainier.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00165,hubspot_contact,HSC-00165,snowline,snowline.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00166,hubspot_contact,HSC-00166,thunderbay,thunderbay.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00167,hubspot_contact,HSC-00167,ultraviolet,ultraviolet.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00168,hubspot_contact,HSC-00168,voltara,voltara.com,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00169,hubspot_contact,HSC-00169,whitecliff,whitecliff.com,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00170,hubspot_contact,HSC-00170,yonder,yonder.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00171,hubspot_contact,HSC-00171,zincworks,zincworks.net,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00172,hubspot_contact,HSC-00172,aeroledger,aeroledger.com,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00173,hubspot_contact,HSC-00173,bankwell,bankwell.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00174,hubspot_contact,HSC-00174,cardinalpay,cardinalpay.net,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00175,hubspot_contact,HSC-00175,dollarhive,dollarhive.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00176,hubspot_contact,HSC-00176,equitylane,equitylane.com,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00177,hubspot_contact,HSC-00177,fundora,fundora.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00178,hubspot_contact,HSC-00178,gridmint,gridmint.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00179,hubspot_contact,HSC-00179,helixpay,helixpay.com,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00180,hubspot_contact,HSC-00180,invoicely,invoicely.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00181,hubspot_contact,HSC-00181,jetledger,jetledger.net,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00182,hubspot_contact,HSC-00182,kitebank,kitebank.net,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00183,hubspot_contact,HSC-00183,lendora,lendora.com,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00184,hubspot_contact,HSC-00184,mintpath,mintpath.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00185,hubspot_contact,HSC-00185,novapay,novapay.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00186,hubspot_contact,HSC-00186,openledger,openledger.net,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00187,hubspot_contact,HSC-00187,paynest,paynest.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00188,hubspot_contact,HSC-00188,quickclear,quickclear.net,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00189,hubspot_contact,HSC-00189,riskora,riskora.net,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00190,hubspot_contact,HSC-00190,spendwise,spendwise.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00191,hubspot_contact,HSC-00191,trustlyx,trustlyx.dev,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00192,hubspot_contact,HSC-00192,upliftpay,upliftpay.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00193,hubspot_contact,HSC-00193,vaultly,vaultly.com,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00194,hubspot_contact,HSC-00194,wiremint,wiremint.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00195,hubspot_contact,HSC-00195,yieldly,yieldly.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00196,hubspot_contact,HSC-00196,apploy,apploy.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00197,hubspot_contact,HSC-00197,buildora,buildora.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00198,hubspot_contact,HSC-00198,cloudnest,cloudnest.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00199,hubspot_contact,HSC-00199,deployly,deployly.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00200,hubspot_contact,HSC-00200,edgekit,edgekit.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00201,hubspot_contact,HSC-00201,riverbank,riverbank.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00202,hubspot_contact,HSC-00202,oakline,oakline.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00203,hubspot_contact,HSC-00203,stackwell,stackwell.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00204,hubspot_contact,HSC-00204,mintclear,mintclear.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00205,hubspot_contact,HSC-00205,jensen,jensen.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00206,hubspot_contact,HSC-00206,kowalski,kowalski.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00207,hubspot_contact,HSC-00207,lennox,lennox.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00208,hubspot_contact,HSC-00208,maddox,maddox.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00209,hubspot_contact,HSC-00209,navarro,navarro.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00210,hubspot_contact,HSC-00210,ortega,ortega.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00211,hubspot_contact,HSC-00211,paredes,paredes.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00212,hubspot_contact,HSC-00212,quintero,quintero.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00213,hubspot_contact,HSC-00213,ramos,ramos.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00214,hubspot_contact,HSC-00214,salazar,salazar.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00215,hubspot_contact,HSC-00215,torres,torres.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00216,hubspot_contact,HSC-00216,ueda,ueda.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00217,hubspot_contact,HSC-00217,valdez,valdez.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00218,hubspot_contact,HSC-00218,walsh,walsh.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00219,hubspot_contact,HSC-00219,xu,xu.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00220,hubspot_contact,HSC-00220,youngblood,youngblood.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00221,hubspot_contact,HSC-00221,zimmerman,zimmerman.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00222,hubspot_contact,HSC-00222,arcadia,arcadia.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00223,hubspot_contact,HSC-00223,bellwether,bellwether.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00224,hubspot_contact,HSC-00224,crosswind,crosswind.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00225,hubspot_contact,HSC-00225,dawnstar,dawnstar.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00226,hubspot_contact,HSC-00226,eastwind,eastwind.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00227,hubspot_contact,HSC-00227,foxfire,foxfire.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00228,hubspot_contact,HSC-00228,greyhaven,greyhaven.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00229,hubspot_contact,HSC-00229,hartwell,hartwell.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00230,hubspot_contact,HSC-00230,ironclad,ironclad.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00231,hubspot_contact,HSC-00231,jadeite,jadeite.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00232,hubspot_contact,HSC-00232,kindling,kindling.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00233,hubspot_contact,HSC-00233,lowell,lowell.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00234,hubspot_contact,HSC-00234,moonridge,moonridge.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00235,hubspot_contact,HSC-00235,northstarx,northstarx.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00236,hubspot_contact,HSC-00236,oakenshield,oakenshield.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00237,hubspot_contact,HSC-00237,peregrine,peregrine.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00238,hubspot_contact,HSC-00238,quietwater,quietwater.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00239,hubspot_contact,HSC-00239,rookery,rookery.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00240,hubspot_contact,HSC-00240,starling,starling.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00241,hubspot_contact,HSC-00241,twinleaf,twinleaf.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00242,hubspot_contact,HSC-00242,umbrella,umbrella.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00243,hubspot_contact,HSC-00243,vanguard,vanguard.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00244,hubspot_contact,HSC-00244,windermere,windermere.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00245,hubspot_contact,HSC-00245,yellowstone,yellowstone.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00246,hubspot_contact,HSC-00246,zenith,zenith.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00247,hubspot_contact,HSC-00247,afterglow,afterglow.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00248,hubspot_contact,HSC-00248,bricklane,bricklane.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00249,hubspot_contact,HSC-00249,cloudmere,cloudmere.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00250,hubspot_contact,HSC-00250,deepwell,deepwell.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00251,hubspot_contact,HSC-00251,eastbrook,eastbrook.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00252,hubspot_contact,HSC-00252,foxhollow,foxhollow.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00253,hubspot_contact,HSC-00253,glasswing,glasswing.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00254,hubspot_contact,HSC-00254,honeywellx,honeywellx.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00255,hubspot_contact,HSC-00255,inkblot,inkblot.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00256,hubspot_contact,HSC-00256,jollyroger,jollyroger.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00257,hubspot_contact,HSC-00257,kingfisher,kingfisher.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00258,hubspot_contact,HSC-00258,longbow,longbow.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00259,hubspot_contact,HSC-00259,mistvale,mistvale.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00260,hubspot_contact,HSC-00260,nightwatch,nightwatch.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00261,hubspot_contact,HSC-00261,openlane,openlane.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00262,hubspot_contact,HSC-00262,paperkite,paperkite.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00263,hubspot_contact,HSC-00263,quickbeam,quickbeam.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00264,hubspot_contact,HSC-00264,rainier,rainier.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00265,hubspot_contact,HSC-00265,snowline,snowline.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00266,hubspot_contact,HSC-00266,thunderbay,thunderbay.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00267,hubspot_contact,HSC-00267,ultraviolet,ultraviolet.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00268,hubspot_contact,HSC-00268,voltara,voltara.com,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00269,hubspot_contact,HSC-00269,whitecliff,whitecliff.com,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00270,hubspot_contact,HSC-00270,yonder,yonder.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00271,hubspot_contact,HSC-00271,zincworks,zincworks.net,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00272,hubspot_contact,HSC-00272,aeroledger,aeroledger.com,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00273,hubspot_contact,HSC-00273,bankwell,bankwell.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00274,hubspot_contact,HSC-00274,cardinalpay,cardinalpay.net,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00275,hubspot_contact,HSC-00275,dollarhive,dollarhive.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00276,hubspot_contact,HSC-00276,equitylane,equitylane.com,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00277,hubspot_contact,HSC-00277,fundora,fundora.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00278,hubspot_contact,HSC-00278,gridmint,gridmint.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00279,hubspot_contact,HSC-00279,helixpay,helixpay.com,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00280,hubspot_contact,HSC-00280,invoicely,invoicely.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00281,hubspot_contact,HSC-00281,jetledger,jetledger.net,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00282,hubspot_contact,HSC-00282,kitebank,kitebank.net,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00283,hubspot_contact,HSC-00283,lendora,lendora.com,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00284,hubspot_contact,HSC-00284,mintpath,mintpath.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00285,hubspot_contact,HSC-00285,novapay,novapay.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00286,hubspot_contact,HSC-00286,openledger,openledger.net,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00287,hubspot_contact,HSC-00287,paynest,paynest.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00288,hubspot_contact,HSC-00288,quickclear,quickclear.net,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00289,hubspot_contact,HSC-00289,riskora,riskora.net,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00290,hubspot_contact,HSC-00290,spendwise,spendwise.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00291,hubspot_contact,HSC-00291,trustlyx,trustlyx.dev,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00292,hubspot_contact,HSC-00292,upliftpay,upliftpay.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00293,hubspot_contact,HSC-00293,vaultly,vaultly.com,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00294,hubspot_contact,HSC-00294,wiremint,wiremint.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00295,hubspot_contact,HSC-00295,yieldly,yieldly.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00296,hubspot_contact,HSC-00296,apploy,apploy.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00297,hubspot_contact,HSC-00297,buildora,buildora.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00298,hubspot_contact,HSC-00298,cloudnest,cloudnest.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00299,hubspot_contact,HSC-00299,deployly,deployly.io,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00300,hubspot_contact,HSC-00300,edgekit,edgekit.co,hubspot_qualified_only,QUALIFIED_NO_OPPORTUNITY,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00301,hubspot_contact,HSC-00301,riverbank,riverbank.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00302,hubspot_contact,HSC-00302,oakline,oakline.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00303,hubspot_contact,HSC-00303,stackwell,stackwell.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00304,hubspot_contact,HSC-00304,mintclear,mintclear.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00305,hubspot_contact,HSC-00305,jensen,jensen.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00306,hubspot_contact,HSC-00306,kowalski,kowalski.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00307,hubspot_contact,HSC-00307,lennox,lennox.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00308,hubspot_contact,HSC-00308,maddox,maddox.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00309,hubspot_contact,HSC-00309,navarro,navarro.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00310,hubspot_contact,HSC-00310,ortega,ortega.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00311,hubspot_contact,HSC-00311,paredes,paredes.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00312,hubspot_contact,HSC-00312,quintero,quintero.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00313,hubspot_contact,HSC-00313,ramos,ramos.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00314,hubspot_contact,HSC-00314,salazar,salazar.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00315,hubspot_contact,HSC-00315,torres,torres.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00316,hubspot_contact,HSC-00316,ueda,ueda.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00317,hubspot_contact,HSC-00317,valdez,valdez.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00318,hubspot_contact,HSC-00318,walsh,walsh.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00319,hubspot_contact,HSC-00319,xu,xu.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00320,hubspot_contact,HSC-00320,youngblood,youngblood.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00321,hubspot_contact,HSC-00321,zimmerman,zimmerman.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00322,hubspot_contact,HSC-00322,arcadia,arcadia.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00323,hubspot_contact,HSC-00323,bellwether,bellwether.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00324,hubspot_contact,HSC-00324,crosswind,crosswind.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00325,hubspot_contact,HSC-00325,dawnstar,dawnstar.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00326,hubspot_contact,HSC-00326,eastwind,eastwind.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Webinar,,HubSpot qualified lead
+contact:HSC-00327,hubspot_contact,HSC-00327,foxfire,foxfire.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00328,hubspot_contact,HSC-00328,greyhaven,greyhaven.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00329,hubspot_contact,HSC-00329,hartwell,hartwell.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00330,hubspot_contact,HSC-00330,ironclad,ironclad.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00331,hubspot_contact,HSC-00331,jadeite,jadeite.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00332,hubspot_contact,HSC-00332,kindling,kindling.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00333,hubspot_contact,HSC-00333,lowell,lowell.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00334,hubspot_contact,HSC-00334,moonridge,moonridge.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00335,hubspot_contact,HSC-00335,northstarx,northstarx.io,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Organic,,HubSpot qualified lead
+contact:HSC-00336,hubspot_contact,HSC-00336,oakenshield,oakenshield.com,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00337,hubspot_contact,HSC-00337,peregrine,peregrine.dev,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Direct,,HubSpot qualified lead
+contact:HSC-00338,hubspot_contact,HSC-00338,quietwater,quietwater.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00339,hubspot_contact,HSC-00339,rookery,rookery.net,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Apollo,,HubSpot qualified lead
+contact:HSC-00340,hubspot_contact,HSC-00340,starling,starling.co,salesforce_demo,QUALIFIED_MAPPED_TO_DEMO,Qualified,SQL,Paid Search,,HubSpot qualified lead
+contact:HSC-00341,hubspot_contact,HSC-00341,riverbank,riverbank.com,In Progress,CONTACT_NOT_QUALIFIED,In Progress,customer,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00342,hubspot_contact,HSC-00342,oakline,oakline.com,In Progress,CONTACT_NOT_QUALIFIED,In Progress,MQL,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00343,hubspot_contact,HSC-00343,stackwell,stackwell.dev,Open,CONTACT_NOT_QUALIFIED,Open,customer,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00344,hubspot_contact,HSC-00344,mintclear,mintclear.com,New,CONTACT_NOT_QUALIFIED,New,MQL,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00345,hubspot_contact,HSC-00345,jensen,jensen.dev,Unqualified,CONTACT_NOT_QUALIFIED,Unqualified,customer,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00346,hubspot_contact,HSC-00346,kowalski,kowalski.net,Open,CONTACT_NOT_QUALIFIED,Open,lead,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00347,hubspot_contact,HSC-00347,lennox,lennox.dev,New,CONTACT_NOT_QUALIFIED,New,MQL,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00348,hubspot_contact,HSC-00348,maddox,maddox.net,Open,CONTACT_NOT_QUALIFIED,Open,customer,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00349,hubspot_contact,HSC-00349,navarro,navarro.dev,New,CONTACT_NOT_QUALIFIED,New,lead,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00350,hubspot_contact,HSC-00350,ortega,ortega.co,New,CONTACT_NOT_QUALIFIED,New,MQL,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00351,hubspot_contact,HSC-00351,paredes,paredes.net,In Progress,CONTACT_NOT_QUALIFIED,In Progress,customer,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00352,hubspot_contact,HSC-00352,quintero,quintero.co,Unqualified,CONTACT_NOT_QUALIFIED,Unqualified,lead,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00353,hubspot_contact,HSC-00353,ramos,ramos.net,New,CONTACT_NOT_QUALIFIED,New,customer,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00354,hubspot_contact,HSC-00354,salazar,salazar.io,New,CONTACT_NOT_QUALIFIED,New,customer,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00355,hubspot_contact,HSC-00355,torres,torres.com,Open,CONTACT_NOT_QUALIFIED,Open,lead,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00356,hubspot_contact,HSC-00356,ueda,ueda.net,In Progress,CONTACT_NOT_QUALIFIED,In Progress,lead,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00357,hubspot_contact,HSC-00357,valdez,valdez.io,New,CONTACT_NOT_QUALIFIED,New,lead,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00358,hubspot_contact,HSC-00358,walsh,walsh.co,In Progress,CONTACT_NOT_QUALIFIED,In Progress,lead,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00359,hubspot_contact,HSC-00359,xu,xu.dev,Unqualified,CONTACT_NOT_QUALIFIED,Unqualified,customer,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00360,hubspot_contact,HSC-00360,youngblood,youngblood.com,In Progress,CONTACT_NOT_QUALIFIED,In Progress,customer,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00361,hubspot_contact,HSC-00361,zimmerman,zimmerman.dev,In Progress,CONTACT_NOT_QUALIFIED,In Progress,MQL,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00362,hubspot_contact,HSC-00362,arcadia,arcadia.net,Open,CONTACT_NOT_QUALIFIED,Open,MQL,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00363,hubspot_contact,HSC-00363,bellwether,bellwether.net,New,CONTACT_NOT_QUALIFIED,New,customer,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00364,hubspot_contact,HSC-00364,crosswind,crosswind.dev,In Progress,CONTACT_NOT_QUALIFIED,In Progress,lead,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00365,hubspot_contact,HSC-00365,dawnstar,dawnstar.co,Unqualified,CONTACT_NOT_QUALIFIED,Unqualified,MQL,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00366,hubspot_contact,HSC-00366,eastwind,eastwind.co,Open,CONTACT_NOT_QUALIFIED,Open,MQL,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00367,hubspot_contact,HSC-00367,foxfire,foxfire.co,Unqualified,CONTACT_NOT_QUALIFIED,Unqualified,customer,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00368,hubspot_contact,HSC-00368,greyhaven,greyhaven.com,Unqualified,CONTACT_NOT_QUALIFIED,Unqualified,customer,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00369,hubspot_contact,HSC-00369,hartwell,hartwell.io,In Progress,CONTACT_NOT_QUALIFIED,In Progress,lead,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00370,hubspot_contact,HSC-00370,ironclad,ironclad.co,Open,CONTACT_NOT_QUALIFIED,Open,lead,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00371,hubspot_contact,HSC-00371,jadeite,jadeite.net,Unqualified,CONTACT_NOT_QUALIFIED,Unqualified,lead,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00372,hubspot_contact,HSC-00372,kindling,kindling.co,New,CONTACT_NOT_QUALIFIED,New,customer,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00373,hubspot_contact,HSC-00373,lowell,lowell.com,New,CONTACT_NOT_QUALIFIED,New,customer,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00374,hubspot_contact,HSC-00374,moonridge,moonridge.co,New,CONTACT_NOT_QUALIFIED,New,MQL,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00375,hubspot_contact,HSC-00375,northstarx,northstarx.io,Open,CONTACT_NOT_QUALIFIED,Open,lead,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00376,hubspot_contact,HSC-00376,oakenshield,oakenshield.com,Open,CONTACT_NOT_QUALIFIED,Open,MQL,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00377,hubspot_contact,HSC-00377,peregrine,peregrine.dev,In Progress,CONTACT_NOT_QUALIFIED,In Progress,MQL,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00378,hubspot_contact,HSC-00378,quietwater,quietwater.co,Open,CONTACT_NOT_QUALIFIED,Open,lead,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00379,hubspot_contact,HSC-00379,rookery,rookery.net,New,CONTACT_NOT_QUALIFIED,New,MQL,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00380,hubspot_contact,HSC-00380,starling,starling.co,In Progress,CONTACT_NOT_QUALIFIED,In Progress,customer,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00381,hubspot_contact,HSC-00381,twinleaf,twinleaf.net,In Progress,CONTACT_NOT_QUALIFIED,In Progress,lead,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00382,hubspot_contact,HSC-00382,umbrella,umbrella.dev,New,CONTACT_NOT_QUALIFIED,New,lead,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00383,hubspot_contact,HSC-00383,vanguard,vanguard.co,In Progress,CONTACT_NOT_QUALIFIED,In Progress,customer,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00384,hubspot_contact,HSC-00384,windermere,windermere.io,In Progress,CONTACT_NOT_QUALIFIED,In Progress,customer,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00385,hubspot_contact,HSC-00385,yellowstone,yellowstone.com,New,CONTACT_NOT_QUALIFIED,New,MQL,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00386,hubspot_contact,HSC-00386,zenith,zenith.com,Open,CONTACT_NOT_QUALIFIED,Open,customer,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00387,hubspot_contact,HSC-00387,afterglow,afterglow.dev,Open,CONTACT_NOT_QUALIFIED,Open,customer,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00388,hubspot_contact,HSC-00388,bricklane,bricklane.io,New,CONTACT_NOT_QUALIFIED,New,customer,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00389,hubspot_contact,HSC-00389,cloudmere,cloudmere.co,In Progress,CONTACT_NOT_QUALIFIED,In Progress,lead,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00390,hubspot_contact,HSC-00390,deepwell,deepwell.net,Open,CONTACT_NOT_QUALIFIED,Open,MQL,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00391,hubspot_contact,HSC-00391,eastbrook,eastbrook.net,New,CONTACT_NOT_QUALIFIED,New,MQL,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00392,hubspot_contact,HSC-00392,foxhollow,foxhollow.net,New,CONTACT_NOT_QUALIFIED,New,customer,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00393,hubspot_contact,HSC-00393,glasswing,glasswing.net,Open,CONTACT_NOT_QUALIFIED,Open,customer,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00394,hubspot_contact,HSC-00394,honeywellx,honeywellx.dev,Open,CONTACT_NOT_QUALIFIED,Open,customer,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00395,hubspot_contact,HSC-00395,inkblot,inkblot.co,In Progress,CONTACT_NOT_QUALIFIED,In Progress,MQL,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00396,hubspot_contact,HSC-00396,jollyroger,jollyroger.io,Unqualified,CONTACT_NOT_QUALIFIED,Unqualified,lead,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00397,hubspot_contact,HSC-00397,kingfisher,kingfisher.io,Unqualified,CONTACT_NOT_QUALIFIED,Unqualified,lead,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00398,hubspot_contact,HSC-00398,longbow,longbow.dev,Unqualified,CONTACT_NOT_QUALIFIED,Unqualified,lead,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00399,hubspot_contact,HSC-00399,mistvale,mistvale.dev,New,CONTACT_NOT_QUALIFIED,New,MQL,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00400,hubspot_contact,HSC-00400,nightwatch,nightwatch.co,Open,CONTACT_NOT_QUALIFIED,Open,customer,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00401,hubspot_contact,HSC-00401,openlane,openlane.co,Open,CONTACT_NOT_QUALIFIED,Open,lead,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00402,hubspot_contact,HSC-00402,paperkite,paperkite.co,Unqualified,CONTACT_NOT_QUALIFIED,Unqualified,MQL,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00403,hubspot_contact,HSC-00403,quickbeam,quickbeam.dev,In Progress,CONTACT_NOT_QUALIFIED,In Progress,MQL,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00404,hubspot_contact,HSC-00404,rainier,rainier.net,In Progress,CONTACT_NOT_QUALIFIED,In Progress,customer,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00405,hubspot_contact,HSC-00405,snowline,snowline.net,New,CONTACT_NOT_QUALIFIED,New,lead,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00406,hubspot_contact,HSC-00406,thunderbay,thunderbay.co,Unqualified,CONTACT_NOT_QUALIFIED,Unqualified,lead,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00407,hubspot_contact,HSC-00407,ultraviolet,ultraviolet.co,Unqualified,CONTACT_NOT_QUALIFIED,Unqualified,MQL,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00408,hubspot_contact,HSC-00408,voltara,voltara.com,Open,CONTACT_NOT_QUALIFIED,Open,customer,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00409,hubspot_contact,HSC-00409,whitecliff,whitecliff.com,In Progress,CONTACT_NOT_QUALIFIED,In Progress,lead,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00410,hubspot_contact,HSC-00410,yonder,yonder.io,Unqualified,CONTACT_NOT_QUALIFIED,Unqualified,lead,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00411,hubspot_contact,HSC-00411,zincworks,zincworks.net,Unqualified,CONTACT_NOT_QUALIFIED,Unqualified,lead,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00412,hubspot_contact,HSC-00412,aeroledger,aeroledger.com,Unqualified,CONTACT_NOT_QUALIFIED,Unqualified,lead,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00413,hubspot_contact,HSC-00413,bankwell,bankwell.co,Open,CONTACT_NOT_QUALIFIED,Open,lead,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00414,hubspot_contact,HSC-00414,cardinalpay,cardinalpay.net,Open,CONTACT_NOT_QUALIFIED,Open,lead,Paid Search,,HubSpot contact outside last-month qualified set
+contact:HSC-00415,hubspot_contact,HSC-00415,dollarhive,dollarhive.io,In Progress,CONTACT_NOT_QUALIFIED,In Progress,customer,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00416,hubspot_contact,HSC-00416,equitylane,equitylane.com,New,CONTACT_NOT_QUALIFIED,New,lead,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00417,hubspot_contact,HSC-00417,fundora,fundora.co,In Progress,CONTACT_NOT_QUALIFIED,In Progress,MQL,Organic,,HubSpot contact outside last-month qualified set
+contact:HSC-00418,hubspot_contact,HSC-00418,gridmint,gridmint.io,Unqualified,CONTACT_NOT_QUALIFIED,Unqualified,lead,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00419,hubspot_contact,HSC-00419,helixpay,helixpay.com,Open,CONTACT_NOT_QUALIFIED,Open,MQL,Referral,,HubSpot contact outside last-month qualified set
+contact:HSC-00420,hubspot_contact,HSC-00420,invoicely,invoicely.co,Unqualified,CONTACT_NOT_QUALIFIED,Unqualified,lead,Organic,,HubSpot contact outside last-month qualified set
+hs-deal:HSD-00001,hubspot_deal,HSD-00001,riverbank,riverbank.com,decisionmakerboughtin,HS_DEAL_MAPPED_TO_SF_OPP,,,,18000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00002,hubspot_deal,HSD-00002,oakline,oakline.com,closedlost,HS_DEAL_MAPPED_TO_SF_OPP,,,,42000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00003,hubspot_deal,HSD-00003,stackwell,stackwell.dev,qualifiedtobuy,HS_DEAL_MAPPED_TO_SF_OPP,,,,42000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00004,hubspot_deal,HSD-00004,mintclear,mintclear.com,closedlost,HS_DEAL_MAPPED_TO_SF_OPP,,,,85000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00005,hubspot_deal,HSD-00005,jensen,jensen.dev,qualifiedtobuy,HS_DEAL_MAPPED_TO_SF_OPP,,,,18000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00006,hubspot_deal,HSD-00006,kowalski,kowalski.net,presentationscheduled,HS_DEAL_MAPPED_TO_SF_OPP,,,,42000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00007,hubspot_deal,HSD-00007,lennox,lennox.dev,presentationscheduled,HS_DEAL_MAPPED_TO_SF_OPP,,,,85000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00008,hubspot_deal,HSD-00008,maddox,maddox.net,presentationscheduled,HS_DEAL_MAPPED_TO_SF_OPP,,,,42000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00009,hubspot_deal,HSD-00009,navarro,navarro.dev,presentationscheduled,HS_DEAL_MAPPED_TO_SF_OPP,,,,85000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00010,hubspot_deal,HSD-00010,ortega,ortega.co,qualifiedtobuy,HS_DEAL_MAPPED_TO_SF_OPP,,,,42000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00011,hubspot_deal,HSD-00011,paredes,paredes.net,qualifiedtobuy,HS_DEAL_MAPPED_TO_SF_OPP,,,,42000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00012,hubspot_deal,HSD-00012,quintero,quintero.co,qualifiedtobuy,HS_DEAL_MAPPED_TO_SF_OPP,,,,85000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00013,hubspot_deal,HSD-00013,ramos,ramos.net,closedlost,HS_DEAL_MAPPED_TO_SF_OPP,,,,42000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00014,hubspot_deal,HSD-00014,salazar,salazar.io,decisionmakerboughtin,HS_DEAL_MAPPED_TO_SF_OPP,,,,42000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00015,hubspot_deal,HSD-00015,torres,torres.com,closedlost,HS_DEAL_MAPPED_TO_SF_OPP,,,,85000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00016,hubspot_deal,HSD-00016,ueda,ueda.net,qualifiedtobuy,HS_DEAL_MAPPED_TO_SF_OPP,,,,18000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00017,hubspot_deal,HSD-00017,valdez,valdez.io,closedlost,HS_DEAL_MAPPED_TO_SF_OPP,,,,42000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00018,hubspot_deal,HSD-00018,walsh,walsh.co,presentationscheduled,HS_DEAL_MAPPED_TO_SF_OPP,,,,85000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00019,hubspot_deal,HSD-00019,xu,xu.dev,closedlost,HS_DEAL_MAPPED_TO_SF_OPP,,,,42000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00020,hubspot_deal,HSD-00020,youngblood,youngblood.com,closedlost,HS_DEAL_MAPPED_TO_SF_OPP,,,,85000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00021,hubspot_deal,HSD-00021,zimmerman,zimmerman.dev,qualifiedtobuy,HS_DEAL_MAPPED_TO_SF_OPP,,,,18000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00022,hubspot_deal,HSD-00022,arcadia,arcadia.net,qualifiedtobuy,HS_DEAL_MAPPED_TO_SF_OPP,,,,85000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00023,hubspot_deal,HSD-00023,bellwether,bellwether.net,closedlost,HS_DEAL_MAPPED_TO_SF_OPP,,,,18000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00024,hubspot_deal,HSD-00024,crosswind,crosswind.dev,qualifiedtobuy,HS_DEAL_MAPPED_TO_SF_OPP,,,,85000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00025,hubspot_deal,HSD-00025,dawnstar,dawnstar.co,qualifiedtobuy,HS_DEAL_MAPPED_TO_SF_OPP,,,,85000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00026,hubspot_deal,HSD-00026,eastwind,eastwind.co,closedlost,HS_DEAL_MAPPED_TO_SF_OPP,,,,18000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00027,hubspot_deal,HSD-00027,foxfire,foxfire.co,closedlost,HS_DEAL_MAPPED_TO_SF_OPP,,,,85000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00028,hubspot_deal,HSD-00028,greyhaven,greyhaven.com,qualifiedtobuy,HS_DEAL_MAPPED_TO_SF_OPP,,,,18000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00029,hubspot_deal,HSD-00029,hartwell,hartwell.io,qualifiedtobuy,HS_DEAL_MAPPED_TO_SF_OPP,,,,42000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00030,hubspot_deal,HSD-00030,ironclad,ironclad.co,closedlost,HS_DEAL_MAPPED_TO_SF_OPP,,,,85000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00031,hubspot_deal,HSD-00031,jadeite,jadeite.net,closedlost,HS_DEAL_MAPPED_TO_SF_OPP,,,,18000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00032,hubspot_deal,HSD-00032,kindling,kindling.co,presentationscheduled,HS_DEAL_MAPPED_TO_SF_OPP,,,,85000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00033,hubspot_deal,HSD-00033,lowell,lowell.com,decisionmakerboughtin,HS_DEAL_MAPPED_TO_SF_OPP,,,,85000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00034,hubspot_deal,HSD-00034,moonridge,moonridge.co,decisionmakerboughtin,HS_DEAL_MAPPED_TO_SF_OPP,,,,42000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00035,hubspot_deal,HSD-00035,northstarx,northstarx.io,presentationscheduled,HS_DEAL_MAPPED_TO_SF_OPP,,,,18000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00036,hubspot_deal,HSD-00036,oakenshield,oakenshield.com,qualifiedtobuy,HS_DEAL_MAPPED_TO_SF_OPP,,,,18000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00037,hubspot_deal,HSD-00037,peregrine,peregrine.dev,presentationscheduled,HS_DEAL_MAPPED_TO_SF_OPP,,,,42000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00038,hubspot_deal,HSD-00038,quietwater,quietwater.co,decisionmakerboughtin,HS_DEAL_MAPPED_TO_SF_OPP,,,,42000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00039,hubspot_deal,HSD-00039,rookery,rookery.net,closedlost,HS_DEAL_MAPPED_TO_SF_OPP,,,,18000,HubSpot deal audited against Salesforce opportunities
+hs-deal:HSD-00040,hubspot_deal,HSD-00040,starling,starling.co,closedlost,HS_DEAL_MAPPED_TO_SF_OPP,,,,18000,HubSpot deal audited against Salesforce opportunities
+sf-opp:006WL00001,salesforce_opportunity,006WL00001,riverbank,riverbank.com,Demo Held,SF_DEMO,,,Event,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00002,salesforce_opportunity,006WL00002,oakline,oakline.com,Demo Held,SF_DEMO,,,Outbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00003,salesforce_opportunity,006WL00003,stackwell,stackwell.dev,Demo Held,SF_DEMO,,,Outbound,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00004,salesforce_opportunity,006WL00004,mintclear,mintclear.com,Demo Scheduled,SF_DEMO,,,Inbound,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00005,salesforce_opportunity,006WL00005,jensen,jensen.dev,Demo Scheduled,SF_DEMO,,,Partner,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00006,salesforce_opportunity,006WL00006,kowalski,kowalski.net,Demo Scheduled,SF_DEMO,,,Partner,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00007,salesforce_opportunity,006WL00007,lennox,lennox.dev,Demo Held,SF_DEMO,,,Inbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00008,salesforce_opportunity,006WL00008,maddox,maddox.net,Demo Scheduled,SF_DEMO,,,Partner,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00009,salesforce_opportunity,006WL00009,navarro,navarro.dev,Demo Held,SF_DEMO,,,Partner,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00010,salesforce_opportunity,006WL00010,ortega,ortega.co,Demo Completed,SF_DEMO,,,Inbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00011,salesforce_opportunity,006WL00011,paredes,paredes.net,Demo Scheduled,SF_DEMO,,,Inbound,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00012,salesforce_opportunity,006WL00012,quintero,quintero.co,Demo Scheduled,SF_DEMO,,,Partner,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00013,salesforce_opportunity,006WL00013,ramos,ramos.net,Demo Completed,SF_DEMO,,,Outbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00014,salesforce_opportunity,006WL00014,salazar,salazar.io,Demo Held,SF_DEMO,,,Partner,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00015,salesforce_opportunity,006WL00015,torres,torres.com,Demo Completed,SF_DEMO,,,Outbound,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00016,salesforce_opportunity,006WL00016,ueda,ueda.net,Demo Held,SF_DEMO,,,Outbound,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00017,salesforce_opportunity,006WL00017,valdez,valdez.io,Demo Completed,SF_DEMO,,,Partner,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00018,salesforce_opportunity,006WL00018,walsh,walsh.co,Demo Completed,SF_DEMO,,,Inbound,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00019,salesforce_opportunity,006WL00019,xu,xu.dev,Demo Completed,SF_DEMO,,,Outbound,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00020,salesforce_opportunity,006WL00020,youngblood,youngblood.com,Demo Held,SF_DEMO,,,Outbound,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00021,salesforce_opportunity,006WL00021,zimmerman,zimmerman.dev,Demo Completed,SF_DEMO,,,Inbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00022,salesforce_opportunity,006WL00022,arcadia,arcadia.net,Demo Held,SF_DEMO,,,Partner,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00023,salesforce_opportunity,006WL00023,bellwether,bellwether.net,Demo Completed,SF_DEMO,,,Partner,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00024,salesforce_opportunity,006WL00024,crosswind,crosswind.dev,Demo Completed,SF_DEMO,,,Inbound,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00025,salesforce_opportunity,006WL00025,dawnstar,dawnstar.co,Demo Scheduled,SF_DEMO,,,Outbound,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00026,salesforce_opportunity,006WL00026,eastwind,eastwind.co,Demo Scheduled,SF_DEMO,,,Inbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00027,salesforce_opportunity,006WL00027,foxfire,foxfire.co,Demo Scheduled,SF_DEMO,,,Outbound,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00028,salesforce_opportunity,006WL00028,greyhaven,greyhaven.com,Demo Scheduled,SF_DEMO,,,Inbound,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00029,salesforce_opportunity,006WL00029,hartwell,hartwell.io,Demo Held,SF_DEMO,,,Partner,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00030,salesforce_opportunity,006WL00030,ironclad,ironclad.co,Demo Completed,SF_DEMO,,,Inbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00031,salesforce_opportunity,006WL00031,jadeite,jadeite.net,Demo Held,SF_DEMO,,,Inbound,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00032,salesforce_opportunity,006WL00032,kindling,kindling.co,Demo Held,SF_DEMO,,,Inbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00033,salesforce_opportunity,006WL00033,lowell,lowell.com,Demo Held,SF_DEMO,,,Outbound,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00034,salesforce_opportunity,006WL00034,moonridge,moonridge.co,Demo Scheduled,SF_DEMO,,,Event,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00035,salesforce_opportunity,006WL00035,northstarx,northstarx.io,Demo Completed,SF_DEMO,,,Partner,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00036,salesforce_opportunity,006WL00036,oakenshield,oakenshield.com,Demo Held,SF_DEMO,,,Partner,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00037,salesforce_opportunity,006WL00037,peregrine,peregrine.dev,Demo Held,SF_DEMO,,,Inbound,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00038,salesforce_opportunity,006WL00038,quietwater,quietwater.co,Demo Held,SF_DEMO,,,Inbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00039,salesforce_opportunity,006WL00039,rookery,rookery.net,Demo Scheduled,SF_DEMO,,,Outbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00040,salesforce_opportunity,006WL00040,starling,starling.co,Demo Completed,SF_DEMO,,,Event,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00041,salesforce_opportunity,006WL00041,twinleaf,twinleaf.net,Demo Held,SF_DEMO,,,Event,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00042,salesforce_opportunity,006WL00042,umbrella,umbrella.dev,Demo Held,SF_DEMO,,,Partner,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00043,salesforce_opportunity,006WL00043,vanguard,vanguard.co,Demo Scheduled,SF_DEMO,,,Partner,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00044,salesforce_opportunity,006WL00044,windermere,windermere.io,Demo Held,SF_DEMO,,,Inbound,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00045,salesforce_opportunity,006WL00045,yellowstone,yellowstone.com,Demo Completed,SF_DEMO,,,Inbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00046,salesforce_opportunity,006WL00046,zenith,zenith.com,Demo Completed,SF_DEMO,,,Outbound,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00047,salesforce_opportunity,006WL00047,afterglow,afterglow.dev,Demo Completed,SF_DEMO,,,Outbound,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00048,salesforce_opportunity,006WL00048,bricklane,bricklane.io,Demo Completed,SF_DEMO,,,Outbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00049,salesforce_opportunity,006WL00049,cloudmere,cloudmere.co,Demo Held,SF_DEMO,,,Inbound,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00050,salesforce_opportunity,006WL00050,deepwell,deepwell.net,Demo Held,SF_DEMO,,,Outbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00051,salesforce_opportunity,006WL00051,eastbrook,eastbrook.net,Demo Completed,SF_DEMO,,,Partner,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00052,salesforce_opportunity,006WL00052,foxhollow,foxhollow.net,Demo Scheduled,SF_DEMO,,,Partner,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00053,salesforce_opportunity,006WL00053,glasswing,glasswing.net,Demo Scheduled,SF_DEMO,,,Partner,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00054,salesforce_opportunity,006WL00054,honeywellx,honeywellx.dev,Demo Held,SF_DEMO,,,Outbound,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00055,salesforce_opportunity,006WL00055,inkblot,inkblot.co,Demo Held,SF_DEMO,,,Event,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00056,salesforce_opportunity,006WL00056,jollyroger,jollyroger.io,Demo Scheduled,SF_DEMO,,,Outbound,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00057,salesforce_opportunity,006WL00057,kingfisher,kingfisher.io,Demo Held,SF_DEMO,,,Outbound,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00058,salesforce_opportunity,006WL00058,longbow,longbow.dev,Demo Scheduled,SF_DEMO,,,Event,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00059,salesforce_opportunity,006WL00059,mistvale,mistvale.dev,Demo Scheduled,SF_DEMO,,,Event,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00060,salesforce_opportunity,006WL00060,nightwatch,nightwatch.co,Demo Scheduled,SF_DEMO,,,Partner,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00061,salesforce_opportunity,006WL00061,openlane,openlane.co,Demo Scheduled,SF_DEMO,,,Outbound,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00062,salesforce_opportunity,006WL00062,paperkite,paperkite.co,Demo Scheduled,SF_DEMO,,,Event,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00063,salesforce_opportunity,006WL00063,quickbeam,quickbeam.dev,Demo Completed,SF_DEMO,,,Partner,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00064,salesforce_opportunity,006WL00064,rainier,rainier.net,Demo Held,SF_DEMO,,,Partner,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00065,salesforce_opportunity,006WL00065,snowline,snowline.net,Demo Held,SF_DEMO,,,Inbound,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00066,salesforce_opportunity,006WL00066,zimmerman,zimmerman.dev,Closed Lost,SF_OPP_OTHER_STAGE,,,Outbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00067,salesforce_opportunity,006WL00067,arcadia,arcadia.net,Qualification,SF_OPP_OTHER_STAGE,,,Outbound,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00068,salesforce_opportunity,006WL00068,bellwether,bellwether.net,Negotiation,SF_OPP_OTHER_STAGE,,,Outbound,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00069,salesforce_opportunity,006WL00069,crosswind,crosswind.dev,Qualification,SF_OPP_OTHER_STAGE,,,Inbound,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00070,salesforce_opportunity,006WL00070,dawnstar,dawnstar.co,Negotiation,SF_OPP_OTHER_STAGE,,,Outbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00071,salesforce_opportunity,006WL00071,eastwind,eastwind.co,Proposal,SF_OPP_OTHER_STAGE,,,Inbound,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00072,salesforce_opportunity,006WL00072,foxfire,foxfire.co,Proposal,SF_OPP_OTHER_STAGE,,,Inbound,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00073,salesforce_opportunity,006WL00073,greyhaven,greyhaven.com,Qualification,SF_OPP_OTHER_STAGE,,,Inbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00074,salesforce_opportunity,006WL00074,hartwell,hartwell.io,Negotiation,SF_OPP_OTHER_STAGE,,,Outbound,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00075,salesforce_opportunity,006WL00075,ironclad,ironclad.co,Qualification,SF_OPP_OTHER_STAGE,,,Outbound,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00076,salesforce_opportunity,006WL00076,jadeite,jadeite.net,Closed Lost,SF_OPP_OTHER_STAGE,,,Outbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00077,salesforce_opportunity,006WL00077,kindling,kindling.co,Proposal,SF_OPP_OTHER_STAGE,,,Inbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00078,salesforce_opportunity,006WL00078,lowell,lowell.com,Negotiation,SF_OPP_OTHER_STAGE,,,Inbound,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00079,salesforce_opportunity,006WL00079,moonridge,moonridge.co,Closed Lost,SF_OPP_OTHER_STAGE,,,Outbound,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00080,salesforce_opportunity,006WL00080,northstarx,northstarx.io,Proposal,SF_OPP_OTHER_STAGE,,,Outbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00081,salesforce_opportunity,006WL00081,oakenshield,oakenshield.com,Qualification,SF_OPP_OTHER_STAGE,,,Inbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00082,salesforce_opportunity,006WL00082,peregrine,peregrine.dev,Negotiation,SF_OPP_OTHER_STAGE,,,Outbound,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00083,salesforce_opportunity,006WL00083,quietwater,quietwater.co,Negotiation,SF_OPP_OTHER_STAGE,,,Inbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00084,salesforce_opportunity,006WL00084,rookery,rookery.net,Closed Lost,SF_OPP_OTHER_STAGE,,,Outbound,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00085,salesforce_opportunity,006WL00085,starling,starling.co,Proposal,SF_OPP_OTHER_STAGE,,,Inbound,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00086,salesforce_opportunity,006WL00086,twinleaf,twinleaf.net,Qualification,SF_OPP_NO_HUBSPOT_DEAL,,,Inbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00087,salesforce_opportunity,006WL00087,umbrella,umbrella.dev,Qualification,SF_OPP_NO_HUBSPOT_DEAL,,,Outbound,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00088,salesforce_opportunity,006WL00088,vanguard,vanguard.co,Closed Lost,SF_OPP_NO_HUBSPOT_DEAL,,,Outbound,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00089,salesforce_opportunity,006WL00089,windermere,windermere.io,Negotiation,SF_OPP_NO_HUBSPOT_DEAL,,,Outbound,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00090,salesforce_opportunity,006WL00090,yellowstone,yellowstone.com,Closed Lost,SF_OPP_NO_HUBSPOT_DEAL,,,Outbound,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00091,salesforce_opportunity,006WL00091,zenith,zenith.com,Closed Lost,SF_OPP_NO_HUBSPOT_DEAL,,,Outbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00092,salesforce_opportunity,006WL00092,afterglow,afterglow.dev,Qualification,SF_OPP_NO_HUBSPOT_DEAL,,,Outbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00093,salesforce_opportunity,006WL00093,bricklane,bricklane.io,Proposal,SF_OPP_NO_HUBSPOT_DEAL,,,Inbound,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00094,salesforce_opportunity,006WL00094,cloudmere,cloudmere.co,Qualification,SF_OPP_NO_HUBSPOT_DEAL,,,Inbound,85000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00095,salesforce_opportunity,006WL00095,deepwell,deepwell.net,Qualification,SF_OPP_NO_HUBSPOT_DEAL,,,Outbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00096,salesforce_opportunity,006WL00096,eastbrook,eastbrook.net,Closed Lost,SF_OPP_NO_HUBSPOT_DEAL,,,Outbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00097,salesforce_opportunity,006WL00097,foxhollow,foxhollow.net,Negotiation,SF_OPP_NO_HUBSPOT_DEAL,,,Outbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00098,salesforce_opportunity,006WL00098,glasswing,glasswing.net,Qualification,SF_OPP_NO_HUBSPOT_DEAL,,,Inbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00099,salesforce_opportunity,006WL00099,honeywellx,honeywellx.dev,Closed Lost,SF_OPP_NO_HUBSPOT_DEAL,,,Outbound,42000,Salesforce opportunity audited against HubSpot qualified leads and deals
+sf-opp:006WL00100,salesforce_opportunity,006WL00100,inkblot,inkblot.co,Closed Lost,SF_OPP_NO_HUBSPOT_DEAL,,,Inbound,18000,Salesforce opportunity audited against HubSpot qualified leads and deals

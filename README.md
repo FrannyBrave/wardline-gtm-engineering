@@ -61,6 +61,14 @@ python3 scripts/run_build2.py
 
 This routes inbound, usage, and partner-risk signals, writes alert outputs to `data/processed/`, and loads the Build 2 tables into DuckDB.
 
+## Run Build 3
+
+```bash
+python3 scripts/run_build3.py
+```
+
+This reconciles HubSpot, Salesforce, and Stripe, writes CRM/revenue/funnel outputs to `data/processed/`, and loads the Build 3 tables into DuckDB.
+
 ## What comes next
 
-Build 3 is not started. See `pipelines/README.md` and `docs/implementation-plan.md`.
+Build 4 is not started. See `pipelines/README.md` and `docs/implementation-plan.md`.

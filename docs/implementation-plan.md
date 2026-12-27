@@ -12,6 +12,10 @@ Ingest Apollo and inbound lists, drop personal emails with an audit log, canonic
 
 Ingest inbound buying signals, Snowflake expansion/high-usage triggers, and weekly partner risk findings. Resolve each signal to a canonical account, assign priority and owner, and emit routed alerts plus a suppression log.
 
-## Build 3 — not started
+## Build 3 — CRM and revenue reconciliation (done)
 
-Do not start Build 3 until Build 2 is accepted.
+Reconcile HubSpot vs Salesforce, audit the lead-to-demo funnel, and reconcile Stripe vs Salesforce ARR with dry-run sync patches.
+
+## Build 4 — not started
+
+Do not start Build 4 until Build 3 is accepted.

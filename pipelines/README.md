@@ -36,8 +36,24 @@ What it does:
 4. Send customer expansion and partner-risk spikes to AE/CSM, never to cold BDR outbound
 5. Write routed signals, Slack alert payloads, and a suppression log
 
-Build 3 is not started.
+## Build 3 — CRM and revenue reconciliation
+
+Entrypoint:
+
+```bash
+python3 scripts/run_build3.py
+```
+
+What it does:
+
+1. Reconcile HubSpot and Salesforce on canonical domains and categorize conflicts
+2. Apply system-of-record rules and emit a dry-run sync patch plan
+3. Audit the HubSpot qualified-lead vs Salesforce demo funnel
+4. Reconcile Stripe vs Salesforce tiers, ACV, and ARR drift
+5. Write idempotent CRM, revenue, funnel, and patch outputs
+
+Build 4 is not started.
 
 ## Later builds
 
-Build 3+ will land in this folder after Build 2 is accepted.
+Build 4+ will land in this folder after Build 3 is accepted.
