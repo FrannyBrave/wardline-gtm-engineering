@@ -8,6 +8,10 @@ Repeatable generator for Wardline's shared dirty source files, DuckDB load, and 
 
 Ingest Apollo and inbound lists, drop personal emails with an audit log, canonicalize domains, collapse parent/subsidiary accounts, suppress customers, run Salesforce plus mock Apollo → Clearbit → ZoomInfo enrichment, verify emails, score ICP fit, assign one BDR owner per account, and write Instantly/HubSpot files.
 
-## Build 2 — not started
+## Build 2 — signal router and alerting (done)
 
-Do not start Build 2 until Build 1 is accepted.
+Ingest inbound buying signals, Snowflake expansion/high-usage triggers, and weekly partner risk findings. Resolve each signal to a canonical account, assign priority and owner, and emit routed alerts plus a suppression log.
+
+## Build 3 — not started
+
+Do not start Build 3 until Build 2 is accepted.

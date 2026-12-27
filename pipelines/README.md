@@ -20,8 +20,24 @@ What it does:
 6. Verify emails, drop non-buyer personas, score ICP fit, and assign one BDR owner per canonical account
 7. Write Instantly and HubSpot files, a rejection/suppression audit log, and DuckDB `processed` tables
 
-Build 2 is not started.
+## Build 2 — signal router and alerting
+
+Entrypoint:
+
+```bash
+python3 scripts/run_build2.py
+```
+
+What it does:
+
+1. Ingest inbound security-check/trial signups, Snowflake usage, and the weekly partner risk CSV
+2. Resolve every signal to a canonical account using Build 1 domain aliases
+3. Score priority (`P1`/`P2`/`P3`) and route with deterministic `signal_id` keys
+4. Send customer expansion and partner-risk spikes to AE/CSM, never to cold BDR outbound
+5. Write routed signals, Slack alert payloads, and a suppression log
+
+Build 3 is not started.
 
 ## Later builds
 
-Build 2+ will land in this folder after Build 1 is accepted.
+Build 3+ will land in this folder after Build 2 is accepted.

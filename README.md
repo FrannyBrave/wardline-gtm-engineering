@@ -53,6 +53,14 @@ python3 scripts/run_build1.py
 
 This writes Instantly and HubSpot outbound files, a rejection/suppression audit log, and verified buyers to `data/processed/`, then loads those tables into DuckDB.
 
+## Run Build 2
+
+```bash
+python3 scripts/run_build2.py
+```
+
+This routes inbound, usage, and partner-risk signals, writes alert outputs to `data/processed/`, and loads the Build 2 tables into DuckDB.
+
 ## What comes next
 
-Build 2 is not started. See `pipelines/README.md` and `docs/implementation-plan.md`.
+Build 3 is not started. See `pipelines/README.md` and `docs/implementation-plan.md`.
