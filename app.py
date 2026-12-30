@@ -21,6 +21,7 @@ from wardline.demo import (
     record_approval,
     routed_signals,
 )
+from wardline.quality import run_quality_gates
 
 st.set_page_config(page_title="Wardline GTM demo", layout="wide")
 
@@ -134,6 +135,29 @@ def render_patches(db_path: str) -> None:
     st.dataframe(approval_log(Path(db_path)), width="stretch", hide_index=True)
 
 
+def render_quality() -> None:
+    st.caption(
+        "How to read this: each row is one named check on the processed pipeline outputs. "
+        "A fail means a headline number moved or a row left the funnel without a reason."
+    )
+    report = run_quality_gates()
+    passed = report["gate_count"] - report["failed_count"]
+    cols = st.columns(3)
+    cols[0].metric("Gates passed", f"{passed}/{report['gate_count']}")
+    cols[1].metric("Failed", report["failed_count"])
+    cols[2].metric("Result", "Pass" if report["passed"] else "Fail")
+    rows = [
+        {
+            "gate": gate["name"],
+            "expected": gate["expected"],
+            "actual": gate["actual"],
+            "result": "PASS" if gate["pass"] else "FAIL",
+        }
+        for gate in report["gates"]
+    ]
+    st.dataframe(rows, width="stretch", hide_index=True)
+
+
 def render_health(db_path: str) -> None:
     st.caption(
         "How to read this: Red and Yellow customers need a CS look before renewal. "
@@ -166,8 +190,8 @@ def main() -> None:
         "No HubSpot, Salesforce, or Apollo keys are required."
     )
     db_path = load_warehouse()
-    outbound, signals, patches, health = st.tabs(
-        ["Outbound funnel", "Routed signals", "CRM patch plan", "Churn health"]
+    outbound, signals, patches, health, quality = st.tabs(
+        ["Outbound funnel", "Routed signals", "CRM patch plan", "Churn health", "Quality"]
     )
     with outbound:
         render_outbound(db_path)
@@ -177,6 +201,8 @@ def main() -> None:
         render_patches(db_path)
     with health:
         render_health(db_path)
+    with quality:
+        render_quality()
 
 
 if __name__ == "__main__":

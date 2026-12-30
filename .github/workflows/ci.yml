@@ -24,5 +24,7 @@ jobs:
         run: python scripts/run_build3.py
       - name: Run Build 4
         run: python scripts/run_build4.py
+      - name: Run quality gates
+        run: python scripts/run_quality_gates.py
       - name: Run tests
         run: python -m pytest -q
