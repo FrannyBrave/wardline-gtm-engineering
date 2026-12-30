@@ -3,8 +3,11 @@
 from __future__ import annotations
 
 import sys
+from datetime import date, datetime
 from pathlib import Path
 
+import pandas as pd
+import plotly.graph_objects as go
 import streamlit as st
 
 ROOT = Path(__file__).resolve().parent
@@ -13,17 +16,148 @@ sys.path.insert(0, str(ROOT))
 
 from wardline.config import DUCKDB_PATH
 from wardline.demo import (
+    account_names,
     approval_log,
-    at_risk_customers,
+    customer_health,
+    funnel_stages,
     outbound_funnel,
     patch_plan,
+    paying_customers_sent_to_bdrs,
     prepare_demo_warehouse,
     record_approval,
     routed_signals,
+    trustworthy_arr,
 )
 from wardline.quality import run_quality_gates
 
-st.set_page_config(page_title="Wardline GTM demo", layout="wide")
+NAVY = "#0F4C5C"
+TEAL = "#1F7A8C"
+SAND = "#C4A574"
+INK = "#1B2838"
+SLATE = "#5C6B73"
+RED = "#B23A48"
+GOLD = "#C48A2A"
+GREEN = "#2F7D4A"
+CHART_COLORS = [NAVY, TEAL, SAND, RED, GOLD, GREEN]
+PRIORITY_COLORS = {"P1": RED, "P2": GOLD, "P3": TEAL}
+HEALTH_COLORS = {"Red": RED, "Yellow": GOLD, "Green": GREEN}
+
+REASON_LABELS = {
+    "ICP_TITLE": "ICP title",
+    "PERSONAL_EMAIL": "Personal email",
+    "NON_BUYER_PERSONA": "Non-buyer persona",
+    "EXISTING_CUSTOMER": "Existing customer",
+    "LIKELY_BOUNCE": "Likely bounce",
+    "DUPLICATE_CONTACT": "Duplicate contact",
+    "OUTBOUND_READY": "Outbound ready",
+}
+DESTINATION_LABELS = {
+    "expansion_alert": "Expansion alert",
+    "account_save_alert": "Account save alert",
+    "net_new_routing": "Net new routing",
+    "open_opportunity_routing": "Open opportunity routing",
+    "nurture_log": "Nurture log",
+}
+ROLE_LABELS = {
+    "bdr": "BDR",
+    "ae": "AE",
+    "csm_ae": "CSM and AE",
+    "nurture_log": "Nurture log",
+}
+SIGNAL_LABELS = {
+    "partner_risk_finding": "Partner risk finding",
+    "high_usage_spike": "High usage spike",
+    "pricing_page": "Pricing page",
+    "free_trial": "Free trial",
+    "free_cloud_security_check": "Free cloud security check",
+    "expansion_sixth_server": "Sixth server expansion",
+    "webinar": "Webinar",
+}
+SYSTEM_LABELS = {"hubspot": "HubSpot", "salesforce": "Salesforce"}
+FIELD_LABELS = {
+    "lifecycle_stage": "Lifecycle stage",
+    "contract_value": "Contract value",
+    "plan_tier": "Plan tier",
+    "domain": "Domain",
+}
+PATCH_REASON_LABELS = {
+    "STAGE_LIFECYCLE_DRIFT": "Lifecycle stage drift",
+    "ACV_DRIFT": "Contract value drift",
+    "TIER_MISMATCH": "Plan tier mismatch",
+    "DUPLICATE_ALIAS_ACCOUNT": "Duplicate alias account",
+}
+GATE_LABELS = {
+    "build1_raw_rows": "Build 1 raw rows",
+    "build1_outbound_ready_buyers": "Build 1 verified buyers",
+    "build1_canonical_accounts": "Build 1 canonical accounts",
+    "build1_bdr_collisions": "Build 1 BDR collisions",
+    "build1_buyer_file_count": "Build 1 buyer file count",
+    "build1_decision_rows": "Build 1 decision rows",
+    "build1_reason_codes": "Build 1 blank reason codes",
+    "build2_source_units": "Build 2 source units",
+    "build2_source_units_accounted": "Build 2 source units accounted",
+    "build2_customer_leaks": "Build 2 paying customers sent to BDRs",
+    "build3_patch_count": "Build 3 patch count",
+    "build3_dry_run": "Build 3 dry run",
+    "build3_trustworthy_arr": "Build 3 trustworthy ARR",
+    "build3_drifted_accounts": "Build 3 drifted accounts",
+    "build4_customers_scored": "Build 4 customers scored",
+    "build4_true_arr_at_risk": "Build 4 true ARR at risk",
+    "build4_arr_mismatches": "Build 4 ARR mismatches",
+}
+MONEY_GATES = {"build3_trustworthy_arr", "build4_true_arr_at_risk"}
+
+st.set_page_config(
+    page_title="Wardline GTM Engineering Demo",
+    page_icon="🛡️",
+    layout="wide",
+)
+
+
+def money(value: object) -> str:
+    number = float(value or 0)
+    return f"${number:,.0f}"
+
+
+def readable_date(value: object) -> str:
+    if value is None or (isinstance(value, float) and pd.isna(value)):
+        return ""
+    if isinstance(value, datetime):
+        return value.strftime("%b %-d, %Y")
+    if isinstance(value, date):
+        return value.strftime("%b %-d, %Y")
+    text = str(value)
+    if not text or text.lower() == "nat":
+        return ""
+    parsed = pd.to_datetime(text, errors="coerce")
+    if pd.isna(parsed):
+        return text
+    return parsed.strftime("%b %-d, %Y")
+
+
+def label(mapping: dict[str, str], value: object) -> str:
+    text = "" if value is None else str(value)
+    return mapping.get(text, text.replace("_", " ").strip().capitalize())
+
+
+def short_patch_id(patch_id: object) -> str:
+    text = str(patch_id)
+    return text[-8:] if len(text) > 8 else text
+
+
+def chart_layout(fig: go.Figure, height: int = 320) -> go.Figure:
+    fig.update_layout(
+        height=height,
+        margin=dict(l=12, r=36, t=28, b=48),
+        paper_bgcolor="rgba(0,0,0,0)",
+        plot_bgcolor="rgba(0,0,0,0)",
+        font=dict(family="Source Sans 3, Segoe UI, sans-serif", color=INK, size=13),
+        legend=dict(orientation="h", yanchor="bottom", y=1.02, x=0),
+        colorway=CHART_COLORS,
+    )
+    fig.update_xaxes(showgrid=False)
+    fig.update_yaxes(gridcolor="#E4E0DA")
+    return fig
 
 
 @st.cache_resource
@@ -38,13 +172,149 @@ def cached_funnel(db_path: str) -> dict:
 
 
 @st.cache_data
+def cached_funnel_stages() -> list[dict]:
+    return funnel_stages()
+
+
+@st.cache_data
 def cached_signals(db_path: str):
     return routed_signals(Path(db_path))
 
 
 @st.cache_data
 def cached_health(db_path: str):
-    return at_risk_customers(Path(db_path))
+    return customer_health(Path(db_path))
+
+
+@st.cache_data
+def cached_patches(db_path: str):
+    return patch_plan(Path(db_path))
+
+
+@st.cache_data
+def cached_account_names(db_path: str) -> dict[str, str]:
+    return account_names(Path(db_path))
+
+
+@st.cache_data
+def cached_arr(db_path: str) -> float:
+    return trustworthy_arr(Path(db_path))
+
+
+@st.cache_data
+def cached_leaks(db_path: str) -> int:
+    return paying_customers_sent_to_bdrs(Path(db_path))
+
+
+@st.cache_data
+def cached_quality() -> dict:
+    return run_quality_gates()
+
+
+@st.cache_data
+def cached_approvals(db_path: str, decision_count: int):
+    del decision_count
+    return approval_log(Path(db_path))
+
+
+def render_sidebar() -> None:
+    st.sidebar.markdown("### Wardline")
+    st.sidebar.write(
+        "Wardline is a synthetic B2B cloud security SaaS company. "
+        "Four pipelines clean outbound lists, route buying signals, "
+        "reconcile CRM and ARR, and flag churn risk. "
+        "All data is synthetic and no keys are needed."
+    )
+    st.sidebar.markdown("[GitHub repository](https://github.com/FrannyBrave/wardline-gtm-engineering)")
+    st.sidebar.caption("Built by Francesca Djoufack")
+
+
+def render_overview(db_path: str) -> None:
+    st.subheader("Overview")
+    st.write("Four GTM pipelines that make sales, RevOps, and CS trust the numbers again.")
+    funnel = cached_funnel(db_path)
+    signals = cached_signals(db_path)
+    health = cached_health(db_path)
+    quality = cached_quality()
+    passed = quality["gate_count"] - quality["failed_count"]
+    arr_at_risk = float(health["true_arr_at_risk"].sum())
+
+    kpis = st.columns(3)
+    kpis[0].metric("Verified buyers", f"{funnel['verified_buyers']} from {funnel['rows_in']} rows")
+    kpis[1].metric("BDR collisions", funnel["bdr_collisions"])
+    kpis[2].metric(
+        "Routed signals",
+        len(signals),
+        delta=f"{cached_leaks(db_path)} paying customers sent to BDRs",
+        delta_color="off",
+    )
+    kpis = st.columns(3)
+    kpis[0].metric("Trustworthy ARR", money(cached_arr(db_path)))
+    kpis[1].metric("True ARR at risk", money(arr_at_risk))
+    kpis[2].metric("Quality gates passed", f"{passed}/{quality['gate_count']}")
+
+    builds = st.columns(2)
+    with builds[0]:
+        st.markdown("**Build 1. Outbound funnel**")
+        st.caption("What this proves: only verified buyers leave the list, and no company has two BDRs.")
+        stages = pd.DataFrame(cached_funnel_stages())
+        fig = go.Figure(
+            go.Funnel(
+                y=stages["stage"],
+                x=stages["rows"],
+                marker=dict(color=[NAVY, TEAL, TEAL, SAND, GREEN]),
+                textinfo="value",
+                textposition="inside",
+            )
+        )
+        st.plotly_chart(chart_layout(fig, 260), width="stretch")
+        st.caption("Open the Outbound funnel tab for drop reasons and the buyer list.")
+    with builds[1]:
+        st.markdown("**Build 2. Routed signals**")
+        st.caption("What this proves: each buying signal has an owner, and paying customers stay off BDR lists.")
+        dest = (
+            signals.assign(destination=signals["routing_destination"].map(lambda value: label(DESTINATION_LABELS, value)))
+            .groupby("destination", as_index=False)
+            .size()
+            .rename(columns={"size": "signals"})
+            .sort_values("signals", ascending=True)
+        )
+        fig = go.Figure(go.Bar(x=dest["signals"], y=dest["destination"], orientation="h", marker_color=NAVY))
+        st.plotly_chart(chart_layout(fig, 260), width="stretch")
+        st.caption("Open the Routed signals tab for priority, owner, and SLA.")
+
+    builds = st.columns(2)
+    with builds[0]:
+        st.markdown("**Build 3. CRM patch plan**")
+        st.caption("What this proves: HubSpot and Salesforce drift is listed as dry-run patches, with ARR that both systems can defend.")
+        patches = cached_patches(db_path)
+        summary = (
+            patches.groupby(["target_system", "field"], as_index=False)
+            .size()
+            .rename(columns={"size": "patches"})
+        )
+        summary["label"] = summary.apply(
+            lambda row: f"{label(SYSTEM_LABELS, row['target_system'])} {label(FIELD_LABELS, row['field']).lower()}",
+            axis=1,
+        )
+        summary = summary.sort_values("patches", ascending=True)
+        fig = go.Figure(go.Bar(x=summary["patches"], y=summary["label"], orientation="h", marker_color=TEAL))
+        st.plotly_chart(chart_layout(fig, 260), width="stretch")
+        st.caption("Open the CRM patch plan tab to approve or reject a patch locally.")
+    with builds[1]:
+        st.markdown("**Build 4. Churn health**")
+        st.caption("What this proves: every customer has a health score, and ARR at risk matches the reconciled revenue.")
+        counts = health["health_score"].value_counts().reindex(["Red", "Yellow", "Green"]).fillna(0)
+        fig = go.Figure(
+            go.Pie(
+                labels=counts.index.tolist(),
+                values=counts.tolist(),
+                hole=0.55,
+                marker=dict(colors=[HEALTH_COLORS[name] for name in counts.index]),
+            )
+        )
+        st.plotly_chart(chart_layout(fig, 260), width="stretch")
+        st.caption("Open the Churn health tab for CSM risk and the customer list.")
 
 
 def render_outbound(db_path: str) -> None:
@@ -59,12 +329,54 @@ def render_outbound(db_path: str) -> None:
     cols[1].metric("Rows dropped", funnel["rows_dropped"])
     cols[2].metric("Verified buyers out", funnel["verified_buyers"])
     cols[3].metric("BDR collisions", funnel["bdr_collisions"])
-    st.subheader("Rows dropped by reason code")
-    st.dataframe(funnel["drop_counts"], width="stretch", hide_index=True)
+
+    left, right = st.columns(2)
+    with left:
+        st.subheader("Outbound funnel")
+        stages = pd.DataFrame(cached_funnel_stages())
+        fig = go.Figure(
+            go.Funnel(
+                y=stages["stage"],
+                x=stages["rows"],
+                marker=dict(color=[NAVY, TEAL, TEAL, SAND, GREEN]),
+                textinfo="value",
+                textposition="inside",
+            )
+        )
+        st.plotly_chart(chart_layout(fig, 360), width="stretch")
+    with right:
+        st.subheader("Rows dropped by reason")
+        drops = funnel["drop_counts"].copy()
+        drops["reason"] = drops["reason_code"].map(lambda value: label(REASON_LABELS, value))
+        drops = drops.sort_values("rows_dropped", ascending=True)
+        fig = go.Figure(
+            go.Bar(
+                x=drops["rows_dropped"],
+                y=drops["reason"],
+                orientation="h",
+                marker_color=NAVY,
+                text=drops["rows_dropped"],
+                textposition="outside",
+                cliponaxis=False,
+            )
+        )
+        drop_chart = chart_layout(fig, 360)
+        drop_chart.update_layout(margin=dict(l=12, r=48, t=28, b=48))
+        st.plotly_chart(drop_chart, width="stretch")
+
     st.subheader("Verified buyers")
     buyers = funnel["buyers"][
         ["canonical_account_name", "canonical_domain", "email", "title", "bdr_owner", "icp_score"]
-    ]
+    ].rename(
+        columns={
+            "canonical_account_name": "Account",
+            "canonical_domain": "Domain",
+            "email": "Email",
+            "title": "Title",
+            "bdr_owner": "BDR owner",
+            "icp_score": "ICP score",
+        }
+    )
     st.dataframe(buyers, width="stretch", hide_index=True)
 
 
@@ -74,25 +386,121 @@ def render_signals(db_path: str) -> None:
         "Owner and SLA say who acts and by when. "
         "Why it routed there is the rule that kept a customer out of cold outbound."
     )
-    signals = cached_signals(db_path)
+    signals = cached_signals(db_path).copy()
+    signals["Destination"] = signals["routing_destination"].map(lambda value: label(DESTINATION_LABELS, value))
+    signals["Owner role"] = signals["owner_role"].map(lambda value: label(ROLE_LABELS, value))
+    signals["Signal"] = signals["signal_type"].map(lambda value: label(SIGNAL_LABELS, value))
+
+    left, right = st.columns(2)
+    with left:
+        st.subheader("Signals by destination")
+        stacked = (
+            signals.groupby(["Destination", "priority"], as_index=False)
+            .size()
+            .rename(columns={"size": "signals"})
+        )
+        fig = go.Figure()
+        for priority in ["P1", "P2", "P3"]:
+            part = stacked[stacked["priority"] == priority]
+            fig.add_bar(
+                name=priority,
+                x=part["signals"],
+                y=part["Destination"],
+                orientation="h",
+                marker_color=PRIORITY_COLORS[priority],
+            )
+        fig.update_layout(barmode="stack")
+        st.plotly_chart(chart_layout(fig, 340), width="stretch")
+    with right:
+        st.subheader("Signals by owner role")
+        roles = (
+            signals.groupby("Owner role", as_index=False)
+            .size()
+            .rename(columns={"size": "signals"})
+            .sort_values("signals", ascending=False)
+        )
+        fig = go.Figure(go.Bar(x=roles["Owner role"], y=roles["signals"], marker_color=TEAL))
+        st.plotly_chart(chart_layout(fig, 340), width="stretch")
+
     owners = ["All"] + sorted(signals["owner"].dropna().astype(str).unique().tolist())
     owner = st.selectbox("Owner", owners)
     view = signals if owner == "All" else signals[signals["owner"] == owner]
+    table = pd.DataFrame(
+        {
+            "Priority": view["priority"],
+            "Signal": view["Signal"],
+            "Account": view["canonical_account_name"],
+            "Owner": view["owner"],
+            "Owner role": view["Owner role"],
+            "SLA": pd.to_datetime(view["sla_deadline"], errors="coerce"),
+            "Destination": view["Destination"],
+            "Why it routed": view["why_routed"].map(_readable_why),
+        }
+    )
     st.dataframe(
-        view[
-            [
-                "priority",
-                "signal_type",
-                "canonical_account_name",
-                "owner",
-                "sla_deadline",
-                "routing_destination",
-                "why_routed",
-            ]
-        ],
+        table,
         width="stretch",
         hide_index=True,
+        column_config={"SLA": st.column_config.DateColumn("SLA", format="MMM D, YYYY")},
     )
+
+
+VALUE_LABELS = {
+    "opportunity": "Opportunity",
+    "customer": "Customer",
+    "lead": "Lead",
+    "SQL": "SQL",
+    "MQL": "MQL",
+}
+
+
+def _display_patch_value(field: object, value: object) -> str:
+    text = "" if value is None else str(value)
+    if str(field) == "contract_value":
+        try:
+            return money(float(text))
+        except ValueError:
+            return text
+    return VALUE_LABELS.get(text, text)
+
+
+def _readable_drivers(value: object) -> str:
+    if value is None or (isinstance(value, float) and pd.isna(value)) or str(value).strip() == "":
+        return "None"
+    parts = []
+    for raw in str(value).split("|"):
+        if raw.startswith("open_setup_tickets>="):
+            parts.append(f"{raw.split('=', 1)[1]} or more open setup tickets")
+        elif raw.startswith("open_setup_tickets="):
+            count = raw.split("=", 1)[1]
+            noun = "ticket" if count == "1" else "tickets"
+            parts.append(f"{count} open setup {noun}")
+        elif raw.startswith("scan_drop_ratio="):
+            ratio = float(raw.split("=", 1)[1])
+            parts.append(f"Scan volume at {ratio:.0%} of baseline")
+        elif raw == "marcus_health_red":
+            parts.append("Tracker marked red")
+        elif raw == "onboarding_blocked":
+            parts.append("Onboarding blocked")
+        elif raw == "renewal_in_40_70_days":
+            parts.append("Renewal in 40 to 70 days")
+        else:
+            parts.append(raw.replace("_", " "))
+    return "; ".join(parts)
+
+
+def _readable_why(text: object) -> str:
+    rendered = str(text)
+    replacements = {
+        **SIGNAL_LABELS,
+        **DESTINATION_LABELS,
+        "paying_customer": "paying customer",
+        "open_opportunity": "open opportunity",
+        "prospect": "prospect",
+    }
+    for raw, pretty in replacements.items():
+        rendered = rendered.replace(raw, pretty)
+    return rendered
 
 
 def render_patches(db_path: str) -> None:
@@ -101,9 +509,31 @@ def render_patches(db_path: str) -> None:
         "Before is the current value. After is the system-of-record value. "
         "Approve or Reject writes a local log only. Demo mode never sends a CRM write."
     )
-    patches = patch_plan(Path(db_path))
+    patches = cached_patches(db_path).copy()
+    names = cached_account_names(db_path)
+    patches["Account"] = patches["canonical_domain"].map(lambda domain: names.get(str(domain), str(domain)))
+    summary = (
+        patches.groupby(["target_system", "field", "reason"], as_index=False)
+        .size()
+        .rename(columns={"size": "Patches"})
+    )
+    summary_view = pd.DataFrame(
+        {
+            "Target system": summary["target_system"].map(lambda value: label(SYSTEM_LABELS, value)),
+            "Field": summary["field"].map(lambda value: label(FIELD_LABELS, value)),
+            "Reason": summary["reason"].map(lambda value: label(PATCH_REASON_LABELS, value)),
+            "Patches": summary["Patches"],
+        }
+    ).sort_values("Patches", ascending=False)
+    st.subheader("Patches by target system and reason")
+    st.dataframe(summary_view, width="stretch", hide_index=True)
+
     systems = ["All"] + sorted(patches["target_system"].dropna().astype(str).unique().tolist())
-    system = st.selectbox("Target system", systems)
+    system = st.selectbox(
+        "Target system",
+        systems,
+        format_func=lambda value: "All" if value == "All" else label(SYSTEM_LABELS, value),
+    )
     view = patches if system == "All" else patches[patches["target_system"] == system]
     page_size = 10
     total_pages = max(1, (len(view) + page_size - 1) // page_size)
@@ -111,28 +541,73 @@ def render_patches(db_path: str) -> None:
     start = (int(page) - 1) * page_size
     page_rows = view.iloc[start : start + page_size]
 
-    for row in page_rows.itertuples(index=False):
-        with st.container(border=True):
-            st.markdown(
-                f"**{row.patch_id}** · {row.canonical_domain} · {row.target_system} · {row.field}"
-            )
-            left, right = st.columns(2)
-            left.write(f"Before: `{row.before_value}`")
-            right.write(f"After: `{row.after_value}`")
-            st.write(f"Reason: `{row.reason}` · system of record: `{row.system_of_record}`")
-            if row.latest_decision:
-                st.write(f"Latest decision: `{row.latest_decision}`")
-            approve, reject = st.columns(2)
-            if approve.button("Approve", key=f"approve-{row.patch_id}"):
-                record_approval(row.patch_id, "approved", Path(db_path))
-                st.rerun()
-            if reject.button("Reject", key=f"reject-{row.patch_id}"):
-                record_approval(row.patch_id, "rejected", Path(db_path))
-                st.rerun()
+    table = pd.DataFrame(
+        {
+            "Account": page_rows["Account"],
+            "Patch": page_rows["patch_id"].map(short_patch_id),
+            "System": page_rows["target_system"].map(lambda value: label(SYSTEM_LABELS, value)),
+            "Field": page_rows["field"].map(lambda value: label(FIELD_LABELS, value)),
+            "Before": [
+                _display_patch_value(field, value)
+                for field, value in zip(page_rows["field"], page_rows["before_value"])
+            ],
+            "After": [
+                _display_patch_value(field, value)
+                for field, value in zip(page_rows["field"], page_rows["after_value"])
+            ],
+            "Reason": page_rows["reason"].map(lambda value: label(PATCH_REASON_LABELS, value)),
+            "Latest decision": page_rows["latest_decision"].replace("", "None"),
+        }
+    )
+    st.dataframe(table, width="stretch", hide_index=True)
+
+    choices = {
+        f"{row.Account} · {label(FIELD_LABELS, row.field)} · {short_patch_id(row.patch_id)}": row
+        for row in page_rows.itertuples(index=False)
+    }
+    if choices:
+        selected_label = st.selectbox("Patch to decide", list(choices))
+        selected = choices[selected_label]
+        before, after = st.columns(2)
+        before.markdown(f"**Before**  \n{_display_patch_value(selected.field, selected.before_value)}")
+        after.markdown(f"**After**  \n{_display_patch_value(selected.field, selected.after_value)}")
+        st.caption(
+            f"Reason: {label(PATCH_REASON_LABELS, selected.reason)}. "
+            f"System of record: {label(SYSTEM_LABELS, selected.system_of_record)}."
+        )
+        approve, reject = st.columns(2)
+        if approve.button("Approve", key=f"approve-{selected.patch_id}"):
+            record_approval(selected.patch_id, "approved", Path(db_path))
+            st.cache_data.clear()
+            st.rerun()
+        if reject.button("Reject", key=f"reject-{selected.patch_id}"):
+            record_approval(selected.patch_id, "rejected", Path(db_path))
+            st.cache_data.clear()
+            st.rerun()
 
     st.subheader("Approvals log")
     st.caption("Append-only. A later decision adds a row. Nothing is sent to a CRM.")
-    st.dataframe(approval_log(Path(db_path)), width="stretch", hide_index=True)
+    log = cached_approvals(db_path, _approval_count(db_path))
+    if log.empty:
+        st.info("No decisions yet. Approve or reject a patch above to see it here.")
+    else:
+        shown = log.copy()
+        patch_accounts = patches.set_index("patch_id")["Account"].to_dict()
+        shown["Account"] = shown["patch_id"].map(lambda patch_id: patch_accounts.get(patch_id, short_patch_id(patch_id)))
+        shown["Patch"] = shown["patch_id"].map(short_patch_id)
+        shown["Decided"] = pd.to_datetime(shown["decided_at"], errors="coerce")
+        st.dataframe(
+            shown[["Decided", "Account", "Patch", "decision", "actor", "note"]].rename(
+                columns={"decision": "Decision", "actor": "Actor", "note": "Note"}
+            ),
+            width="stretch",
+            hide_index=True,
+            column_config={"Decided": st.column_config.DatetimeColumn("Decided", format="MMM D, YYYY")},
+        )
+
+
+def _approval_count(db_path: str) -> int:
+    return int(len(approval_log(Path(db_path))))
 
 
 def render_quality() -> None:
@@ -140,59 +615,113 @@ def render_quality() -> None:
         "How to read this: each row is one named check on the processed pipeline outputs. "
         "A fail means a headline number moved or a row left the funnel without a reason."
     )
-    report = run_quality_gates()
+    report = cached_quality()
     passed = report["gate_count"] - report["failed_count"]
-    cols = st.columns(3)
+    cols = st.columns(2)
     cols[0].metric("Gates passed", f"{passed}/{report['gate_count']}")
-    cols[1].metric("Failed", report["failed_count"])
-    cols[2].metric("Result", "Pass" if report["passed"] else "Fail")
+    cols[1].metric("Result", "Pass" if report["passed"] else "Fail")
     rows = [
         {
-            "gate": gate["name"],
-            "expected": gate["expected"],
-            "actual": gate["actual"],
-            "result": "PASS" if gate["pass"] else "FAIL",
+            "Gate": label(GATE_LABELS, gate["name"]),
+            "Expected": money(gate["expected"]) if gate["name"] in MONEY_GATES else str(gate["expected"]),
+            "Actual": money(gate["actual"]) if gate["name"] in MONEY_GATES else str(gate["actual"]),
+            "Result": "Pass" if gate["pass"] else "Fail",
         }
         for gate in report["gates"]
     ]
-    st.dataframe(rows, width="stretch", hide_index=True)
+    st.dataframe(
+        rows,
+        width="stretch",
+        hide_index=True,
+        height=640,
+        column_config={
+            "Expected": st.column_config.TextColumn("Expected", width="medium"),
+            "Actual": st.column_config.TextColumn("Actual", width="medium"),
+        },
+    )
 
 
 def render_health(db_path: str) -> None:
     st.caption(
         "How to read this: Red and Yellow customers need a CS look before renewal. "
-        "Drivers name the tickets, scan drop, or onboarding block behind the score."
+        "Drivers name the tickets, scan drop, or onboarding block behind the score. "
+        "All shows every scored customer, including Green."
     )
     health = cached_health(db_path)
-    scores = ["All", "Red", "Yellow"]
+    left, right = st.columns(2)
+    with left:
+        st.subheader("Customers by health")
+        counts = health["health_score"].value_counts().reindex(["Red", "Yellow", "Green"]).fillna(0)
+        fig = go.Figure(
+            go.Bar(
+                x=counts.index.tolist(),
+                y=counts.tolist(),
+                marker_color=[HEALTH_COLORS[name] for name in counts.index],
+                text=counts.tolist(),
+                textposition="outside",
+            )
+        )
+        st.plotly_chart(chart_layout(fig, 320), width="stretch")
+    with right:
+        st.subheader("ARR at risk by CSM")
+        by_csm = (
+            health.groupby("csm", as_index=False)["true_arr_at_risk"]
+            .sum()
+            .sort_values("true_arr_at_risk", ascending=True)
+        )
+        fig = go.Figure(
+            go.Bar(
+                x=by_csm["true_arr_at_risk"],
+                y=by_csm["csm"],
+                orientation="h",
+                marker_color=NAVY,
+            )
+        )
+        fig.update_xaxes(tickprefix="$", separatethousands=True)
+        laid_out = chart_layout(fig, 320)
+        laid_out.update_layout(margin=dict(l=12, r=88, t=28, b=48))
+        st.plotly_chart(laid_out, width="stretch")
+
+    scores = ["All", "Red", "Yellow", "Green"]
     score = st.selectbox("Health score", scores)
     view = health if score == "All" else health[health["health_score"] == score]
+    table = pd.DataFrame(
+        {
+            "Account": view["canonical_account_name"],
+            "Health": view["health_score"],
+            "CSM": view["csm"],
+            "Plan": view["plan_tier"],
+            "Renewal": pd.to_datetime(view["renewal_date"], errors="coerce"),
+            "ARR at risk": view["true_arr_at_risk"],
+            "Drivers": view["risk_drivers"].map(_readable_drivers),
+        }
+    )
     st.dataframe(
-        view[
-            [
-                "canonical_account_name",
-                "health_score",
-                "csm",
-                "renewal_date",
-                "true_arr_at_risk",
-                "risk_drivers",
-            ]
-        ],
+        table,
         width="stretch",
         hide_index=True,
+        column_config={
+            "Renewal": st.column_config.DateColumn("Renewal", format="MMM D, YYYY"),
+            "ARR at risk": st.column_config.NumberColumn("ARR at risk", format="$%,.0f"),
+            "Health": st.column_config.TextColumn("Health", width="small"),
+            "Drivers": st.column_config.TextColumn("Drivers", width="large"),
+        },
     )
 
 
 def main() -> None:
-    st.title("Wardline GTM demo")
+    render_sidebar()
+    st.title("Wardline GTM Engineering Demo")
     st.write(
         "This app reads the local DuckDB warehouse built from the synthetic Wardline pack. "
         "No HubSpot, Salesforce, or Apollo keys are required."
     )
     db_path = load_warehouse()
-    outbound, signals, patches, health, quality = st.tabs(
-        ["Outbound funnel", "Routed signals", "CRM patch plan", "Churn health", "Quality"]
+    overview, outbound, signals, patches, health, quality = st.tabs(
+        ["Overview", "Outbound funnel", "Routed signals", "CRM patch plan", "Churn health", "Quality"]
     )
+    with overview:
+        render_overview(db_path)
     with outbound:
         render_outbound(db_path)
     with signals:
