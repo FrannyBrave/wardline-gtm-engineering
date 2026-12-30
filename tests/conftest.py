@@ -20,6 +20,7 @@ def offline_crm_defaults(monkeypatch) -> None:
         "SALESFORCE_PASSWORD",
         "SALESFORCE_SECURITY_TOKEN",
         "APOLLO_API_KEY",
+        "WEBHOOK_HMAC_SECRET",
     ):
         monkeypatch.setenv(name, "")
     monkeypatch.setenv("HUBSPOT_ALLOW_WRITES", "false")
