@@ -11,7 +11,7 @@ import duckdb
 import pandas as pd
 
 from wardline.bootstrap import ensure_local_data
-from wardline.config import DUCKDB_PATH
+from wardline.config import DUCKDB_PATH, PROCESSED_DIR
 
 APPROVALS_TABLE = "demo.crm_patch_approvals"
 VALID_DECISIONS = frozenset({"approved", "rejected"})
@@ -147,6 +147,68 @@ def patch_plan(db_path: Path = DUCKDB_PATH) -> pd.DataFrame:
     return frame
 
 
+def funnel_stages(processed_dir: Path = PROCESSED_DIR) -> list[dict]:
+    """Return the Build 1 funnel stages from the processed summary file."""
+    path = processed_dir / "build1_funnel_summary.json"
+    summary = json.loads(path.read_text(encoding="utf-8"))
+    return [
+        {"stage": "Raw rows", "rows": int(summary["total_raw_rows"])},
+        {"stage": "After email hygiene", "rows": int(summary["after_email_hygiene"])},
+        {"stage": "After customer suppression", "rows": int(summary["after_customer_suppression"])},
+        {"stage": "After verification", "rows": int(summary["after_email_verification"])},
+        {"stage": "Outbound ready", "rows": int(summary["outbound_ready_buyers"])},
+    ]
+
+
+def trustworthy_arr(db_path: Path = DUCKDB_PATH) -> float:
+    frame = _query(
+        db_path,
+        "SELECT COALESCE(SUM(recommended_acv), 0) AS trustworthy_arr FROM processed.build3_revenue_reconciliation",
+    )
+    return float(frame.iloc[0]["trustworthy_arr"])
+
+
+def paying_customers_sent_to_bdrs(db_path: Path = DUCKDB_PATH) -> int:
+    frame = _query(
+        db_path,
+        """
+        SELECT COUNT(*) AS leaks
+        FROM processed.build2_routed_signals
+        WHERE account_status = 'paying_customer'
+          AND (routing_destination = 'net_new_routing' OR owner_role = 'bdr')
+        """,
+    )
+    return int(frame.iloc[0]["leaks"])
+
+
+def customer_health(db_path: Path = DUCKDB_PATH) -> pd.DataFrame:
+    return _query(
+        db_path,
+        """
+        SELECT
+            canonical_account_name,
+            canonical_domain,
+            plan_tier,
+            health_score,
+            csm,
+            renewal_date,
+            days_to_renewal,
+            true_arr,
+            true_arr_at_risk,
+            risk_drivers,
+            open_setup_tickets,
+            scan_ratio,
+            onboarding_status,
+            marcus_health
+        FROM processed.build4_customer_health
+        ORDER BY
+            CASE health_score WHEN 'Red' THEN 0 WHEN 'Yellow' THEN 1 ELSE 2 END,
+            true_arr_at_risk DESC,
+            canonical_account_name
+        """,
+    )
+
+
 def at_risk_customers(db_path: Path = DUCKDB_PATH) -> pd.DataFrame:
     return _query(
         db_path,
@@ -236,6 +298,20 @@ def record_approval(
     finally:
         con.close()
     return row
+
+
+def account_names(db_path: Path = DUCKDB_PATH) -> dict[str, str]:
+    frame = _query(
+        db_path,
+        """
+        SELECT DISTINCT canonical_domain, canonical_name
+        FROM raw.canonical_companies
+        """,
+    )
+    return {
+        str(row.canonical_domain): str(row.canonical_name)
+        for row in frame.itertuples(index=False)
+    }
 
 
 def approval_log(db_path: Path = DUCKDB_PATH) -> pd.DataFrame:

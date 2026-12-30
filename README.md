@@ -11,6 +11,8 @@ Sales, RevOps, and CS can't trust the numbers. HubSpot and Salesforce overwrite 
 
 Live demo: https://wardline-gtm-portfolio.streamlit.app
 
+![Wardline demo walkthrough](docs/screenshots/demo.gif)
+
 The demo shows the four GTM pipelines running on a synthetic B2B SaaS dataset: enrichment and outbound cleanup, buying-signal routing, CRM reconciliation, and churn risk scoring.
 
 ## How a GTM team would use this
@@ -32,7 +34,7 @@ The demo shows the four GTM pipelines running on a synthetic B2B SaaS dataset: e
 
 ## Screenshots
 
-These slots are for captures from the Streamlit demo. The image files are not in the repo yet.
+![Overview](docs/screenshots/00-overview.png)
 
 ![Outbound funnel](docs/screenshots/01-outbound-funnel.png)
 
@@ -41,6 +43,8 @@ These slots are for captures from the Streamlit demo. The image files are not in
 ![CRM patch plan](docs/screenshots/03-crm-patch-plan.png)
 
 ![Churn health](docs/screenshots/04-churn-health.png)
+
+![Quality](docs/screenshots/05-quality.png)
 
 ## End-to-End Architecture
 
@@ -85,7 +89,7 @@ data/processed/        Pipeline CSVs and JSON payloads
 data/reference/        Canonical domain alias map
 data/wardline.duckdb   Local warehouse, rebuilt by the scripts
 docs/                  Company brief, data dictionary, milestone notes
-docs/screenshots/      README image slots for the demo
+docs/screenshots/      Screenshots and a short GIF of the Streamlit demo
 app.py                 Streamlit demo over the DuckDB warehouse
 tests/                 Milestone 0, Builds 1 through 4, quality gates, and webhook checks
 ```
@@ -186,7 +190,6 @@ CI runs the same gates after the four builds and before pytest. The Streamlit Qu
 After a GitHub push lands, pull the repo and run the quality gates again:
 
 ```bash
-cd ~/Downloads/wardline-gtm-engineering
 python3 scripts/run_quality_gates.py
 ```
 
