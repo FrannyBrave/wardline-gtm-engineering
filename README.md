@@ -1,7 +1,7 @@
 # Wardline GTM Engineering Portfolio
 
 ![CI](https://github.com/FrannyBrave/wardline-gtm-engineering/actions/workflows/ci.yml/badge.svg)
-![Tests](https://img.shields.io/badge/tests-63%20passed-brightgreen)
+![Tests](https://img.shields.io/badge/tests-68%20passed-brightgreen)
 ![Python](https://img.shields.io/badge/python-3.12-blue)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
@@ -9,7 +9,9 @@ Wardline is a B2B cloud security SaaS sandbox with 160 paying customers and mess
 
 Sales, RevOps, and CS can't trust the numbers. HubSpot and Salesforce overwrite each other, Stripe upgrades never land in Salesforce, BDRs pitch the same company twice, and CS finds churn only after the renewal email. I built a shared dirty dataset, then four pipelines that clean outbound, route buying signals, reconcile ARR, and flag at-risk customers before renewal.
 
-Live demo: (add your Streamlit Community Cloud URL here)
+Live demo: https://wardline-gtm-portfolio.streamlit.app
+
+The demo shows the four GTM pipelines running on a synthetic B2B SaaS dataset: enrichment and outbound cleanup, buying-signal routing, CRM reconciliation, and churn risk scoring.
 
 ## How a GTM team would use this
 
@@ -77,7 +79,7 @@ pipelines/build1/      Enrichment and outbound
 pipelines/build2/      Signal router and alerting
 pipelines/build3/      CRM and revenue reconciliation
 pipelines/build4/      Onboarding tracker and churn early-warning
-scripts/               generate, builds, CRM approve, HubSpot sync, Salesforce sync
+scripts/               generate, builds, quality gates, CRM approve, HubSpot sync, Salesforce sync
 data/raw/              Shared messy source pack
 data/processed/        Pipeline CSVs and JSON payloads
 data/reference/        Canonical domain alias map
@@ -85,7 +87,7 @@ data/wardline.duckdb   Local warehouse, rebuilt by the scripts
 docs/                  Company brief, data dictionary, milestone notes
 docs/screenshots/      README image slots for the demo
 app.py                 Streamlit demo over the DuckDB warehouse
-tests/                 Milestone 0 and Builds 1 through 4 checks
+tests/                 Milestone 0, Builds 1 through 4, and quality gate checks
 ```
 
 ## Quick Start
@@ -97,10 +99,11 @@ python3 scripts/run_build1.py
 python3 scripts/run_build2.py
 python3 scripts/run_build3.py
 python3 scripts/run_build4.py
+python3 scripts/run_quality_gates.py
 python3 -m pytest -q
 ```
 
-`pytest` builds the DuckDB warehouse if it is missing, so a fresh clone can run tests without a separate generate step. After a full run, pytest should report 63 passed.
+`pytest` builds the DuckDB warehouse if it is missing, so a fresh clone can run tests without a separate generate step. After a full run, pytest should report 68 passed. The quality gate script writes `data/processed/quality_report.json` and exits with a nonzero code if any gate fails.
 
 Copy `.env.example` to `.env` only if you later add a live key. The pipelines stay on mocks when those names are empty.
 
@@ -111,9 +114,9 @@ python3 -m pip install -r requirements.txt
 python3 -m streamlit run app.py
 ```
 
-The app reads the DuckDB warehouse. On first load it generates the synthetic pack if the warehouse is missing, then caches it. No keys are required. Approve and Reject on the CRM tab write an append-only local log. Demo mode never sends a patch to HubSpot or Salesforce.
+The app reads the DuckDB warehouse. On first load it generates the synthetic pack if the warehouse is missing, then caches it. No keys are required. Approve and Reject on the CRM tab write an append-only local log. Demo mode never sends a patch to HubSpot or Salesforce. The Quality tab shows the named gates and whether each one passed.
 
-To deploy on Streamlit Community Cloud, point the app at this repo and `app.py`. Leave secrets empty. After the app is live, replace the Live demo placeholder at the top of this README.
+To deploy on Streamlit Community Cloud, point the app at this repo and `app.py`. Leave secrets empty. The live demo URL is at the top of this README.
 
 ## Sandbox CRM connectors
 
@@ -154,6 +157,25 @@ HubSpot upserts on company domain and contact email, so a rerun updates the same
 4. Copy `.env.example` to `.env`. Set `SALESFORCE_USERNAME`, `SALESFORCE_PASSWORD`, and `SALESFORCE_SECURITY_TOKEN`. Leave `SALESFORCE_ALLOW_WRITES=false` until you are ready to write.
 5. Approve one Salesforce patch in the Streamlit demo or with `python3 scripts/approve_patch.py --patch-id patch:xxxx --approve`.
 6. Run `python3 scripts/sync_salesforce.py`. Then set `SALESFORCE_ALLOW_WRITES=true` and run `python3 scripts/sync_salesforce.py --apply`.
+
+## Quality gates
+
+After Builds 1 through 4, run:
+
+```bash
+python3 scripts/run_quality_gates.py
+```
+
+The script checks the headline numbers from the synthetic seed-42 pack. Build 1 must keep 520 rows in, 216 verified buyers, 96 accounts, 0 BDR collisions, and a reason code on every decision. Build 2 must account for 368 of 368 source units and send 0 paying customers to a BDR. Build 3 must keep 268 dry-run patches, $8,264,000 Trustworthy ARR, and 32 drifted accounts. Build 4 must score 160 customers, report $1,139,000 True ARR at Risk, and match Build 3 with 0 ARR mismatches.
+
+CI runs the same gates after the four builds and before pytest. The Streamlit Quality tab shows the same pass or fail table. All of this stays offline.
+
+After a GitHub push lands, pull the repo and run the quality gates again:
+
+```bash
+cd ~/Downloads/wardline-gtm-engineering
+python3 scripts/run_quality_gates.py
+```
 
 ## Design Principles
 

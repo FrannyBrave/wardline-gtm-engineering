@@ -20,6 +20,7 @@ data/wardline.duckdb
 data/wardline.duckdb.wal
 *.duckdb
 *.duckdb.wal
+data/processed/quality_report.json
 
 # OS / editor
 .DS_Store
