@@ -46,6 +46,34 @@ The demo shows the four GTM pipelines running on a synthetic B2B SaaS dataset: e
 
 ![Quality](docs/screenshots/05-quality.png)
 
+## Product summary
+
+- **Problem:** Sales, revenue operations (RevOps), marketing, and customer success teams can't agree on their numbers when HubSpot and Salesforce overwrite each other, billing changes never reach the CRM, and usage and support data sit in separate tools.
+- **User:** RevOps, SDRs, BDRs, and the sales managers who assign accounts. Account executives use the reconciled records, and customer success managers use the health scores.
+- **First version:** Four Python pipelines that clean outbound prospect lists, route buying and usage signals to an owner, reconcile CRM and billing records, and score customer health. The repo has 75 automated tests, and there's a [live Streamlit demo](https://wardline-gtm-portfolio.streamlit.app).
+- **Key decision:** CRM corrections are written as a dry-run list of field-by-field changes, and each one needs a person's approval before it can be sent to HubSpot or Salesforce. In the scenario this project is based on, the two CRMs kept overwriting each other, so another automatic sync would have made that worse. Reviewing changes takes longer, but RevOps can reject a bad one before it reaches either CRM.
+- **Data:** All source data is synthetic, generated with a fixed seed for a fictional cloud security company with 160 paying customers. Enrichment, email verification, and Slack alerts are simulated.
+- **Architecture:** Four Python pipelines read the raw data and write their results to files and DuckDB. Quality gates check the output files, and the Streamlit demo displays the DuckDB tables for review.
+
+### Why I made CRM corrections reviewable
+
+Each proposed correction shows the current value, the new value, which system it's based on, and the reason. Re-running the pipeline on the same inputs produces the same correction IDs. The connectors only send corrections whose latest decision is approved, and even then they need credentials and a flag that allows writes. After a successful write, the connector reads the record back and logs whether the fields match.
+
+There's one exception. The optional initial load of cleaned outbound contacts and companies into HubSpot doesn't need individual approvals. It still runs as a dry run by default, and it needs credentials and the write flag before sending anything.
+
+### How the pieces fit together
+
+The pipelines share the same raw data, and Builds 2 and 4 also reuse results from earlier pipelines.
+
+- **Shared data:** The generator creates the raw CSV files and an onboarding workbook, then loads the raw data into DuckDB. The pipelines leave those source files unchanged. All four pipelines match companies using one main domain per account and a map of alias domains, so branches and renamed companies are treated as the same account.
+- **Outbound cleanup (Build 1):** Removes personal emails, duplicates, existing customers, and contacts who aren't buyers, then fills in missing company details using simulated enrichment and assigns one BDR to each account. It exports separate files for Instantly and HubSpot.
+- **Signal routing (Build 2):** Reuses Build 1's BDR assignments to route trials, usage changes, and partner risk reports. Each routed signal gets a priority, an owner, and a follow-up deadline, and paying customers aren't sent to BDRs. It mainly runs on batches of files. A separate local service accepts one signed event at a time and uses the same routing rules.
+- **CRM and ARR reconciliation (Build 3):** Compares HubSpot with Salesforce and finds differences in billing. It uses Stripe's contract value when the customer has a Stripe subscription and keeps Salesforce's value for customers invoiced manually.
+- **Customer health (Build 4):** Combines the onboarding workbook, Zendesk tickets, and product usage into red, yellow, or green health ratings. It takes ARR from Build 3, so the revenue reported at risk matches the reconciled numbers.
+- **Storage:** Each pipeline saves its results as CSV or JSON files in `data/processed/` and loads them into DuckDB's processed tables. Dropped rows and suppressed signals get a reason code, which lets someone check why a record didn't go further.
+- **Quality gates and CI:** After all four pipelines run, 17 checks look at their output files. They include checks for duplicate BDR ownership, paying customers routed to BDRs, missing reason codes, dry-run status, and ARR mismatches between Builds 3 and 4. Several checks compare results to the expected totals for the fixed synthetic dataset. CI runs them before the tests, and a failed check fails the build.
+- **Streamlit demo:** The [demo](https://wardline-gtm-portfolio.streamlit.app) reads DuckDB and builds the dataset and warehouse on first load if they're missing. It has tabs for the outbound funnel, routed signals, CRM changes, customer health, and quality, and its quality tab runs the same checks. Approving or rejecting a change in the demo only adds an entry to a local DuckDB log. The demo doesn't send anything to HubSpot or Salesforce.
+
 ## End-to-End Architecture
 
 ```mermaid
@@ -192,6 +220,25 @@ After a GitHub push lands, pull the repo and run the quality gates again:
 ```bash
 python3 scripts/run_quality_gates.py
 ```
+
+## Proposed pilot metrics
+
+A proposed pilot would track:
+
+- The share of matched accounts that RevOps confirms refer to the same company, and the number of companies assigned to more than one BDR.
+- The share of routed signals that the assigned owner agrees are theirs, and the median time between a signal arriving and someone following up.
+- The share of proposed CRM corrections that reviewers approve or reject, and the time RevOps spends reconciling ARR before a forecast compared with their current process.
+- The share of red customer health flags that customer success managers find useful, and how many of those customers they contact before renewal.
+
+## Proposed roadmap
+
+These steps are proposed and haven't started. The order may change depending on which problems users raise first.
+
+1. **Talk to real users.** Interview RevOps, sales, and customer success staff at a company that uses both HubSpot and Salesforce. Ask which disagreements cost them the most time, which system they trust for each CRM and billing field, and how many alerts their reps can reasonably handle. Also ask who would be responsible for approving CRM corrections. Use their answers to pick the first pipeline to pilot.
+
+2. **Run a careful pilot.** Start with a read-only copy of one team's data and run the CRM and ARR reconciliation, or whichever pipeline the interviews point to. Keep all corrections in dry-run mode and compare the results with the team's own records. Add quality checks that work on any dataset, such as matching rates and missing required fields, since the current checks rely in part on the synthetic dataset's fixed totals. Only after reviewers agree with the results, apply a small batch of approved corrections in a sandbox CRM. Before starting, agree with the team on what results would justify moving to the next step, and pause if the pipelines drop records without a reason or send existing customers to a BDR.
+
+3. **Build the next version.** Replace the manual file exports used for this pilot with scheduled imports from the team's actual systems, including their onboarding tracker. Connect routed alerts to a Slack test channel before sending any to the whole team. Add a way to record which alerts people act on or dismiss, such as a customer success manager marking a churn warning as a false alarm. Use that feedback to adjust routing and customer health rules. Extend the pilot to the other pipelines only once the first one is running reliably and the team agrees on who maintains it.
 
 ## Design Principles
 
