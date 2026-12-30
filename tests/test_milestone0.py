@@ -20,7 +20,12 @@ def test_generator_is_repeatable(tmp_path: Path) -> None:
     second = tmp_path / "b"
     generate_pack(first, seed=42)
     generate_pack(second, seed=42)
-    for name in ("salesforce_accounts.csv", "inbound_signups.csv", "hubspot_contacts.csv"):
+    for name in (
+        "salesforce_accounts.csv",
+        "inbound_signups.csv",
+        "hubspot_contacts.csv",
+        "marcus_implementation_tracker.xlsx",
+    ):
         assert _hash_file(first / name) == _hash_file(second / name)
 
 

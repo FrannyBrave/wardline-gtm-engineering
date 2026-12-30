@@ -8,6 +8,7 @@ build/
 .venv/
 venv/
 .env
+.streamlit/secrets.toml
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/

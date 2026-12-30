@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Generate synthetic data
+        run: python scripts/generate_synthetic_data.py --seed 42
+      - name: Run Build 1
+        run: python scripts/run_build1.py
+      - name: Run Build 2
+        run: python scripts/run_build2.py
+      - name: Run Build 3
+        run: python scripts/run_build3.py
+      - name: Run Build 4
+        run: python scripts/run_build4.py
+      - name: Run tests
+        run: python -m pytest -q

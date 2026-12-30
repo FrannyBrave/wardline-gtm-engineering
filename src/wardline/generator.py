@@ -8,9 +8,12 @@ from __future__ import annotations
 import csv
 import json
 import random
+import re
 from dataclasses import dataclass, field
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
+from io import BytesIO
 from pathlib import Path
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 import pandas as pd
 from openpyxl import Workbook
@@ -47,6 +50,15 @@ CLOUDS = ("AWS", "GCP", "Azure")
 AES = ("Priya Shah", "Jonah Ellis", "Camila Ruiz", "Ben Okonkwo", "Hannah Cho", "Luis Ortega")
 BDRS = ("Maya Chen", "Owen Blake", "Sofia Patel")
 CSMS = ("Marcus Hale", "Elena Voss", "Riley Nguyen")
+
+# Fixed workbook metadata so regenerated xlsx files hash the same across runs.
+XLSX_CREATED = datetime(2026, 12, 22, 0, 0, 0)
+XLSX_ZIP_TIME = (2026, 12, 22, 0, 0, 0)
+XLSX_CREATOR = "Wardline synthetic generator"
+XLSX_W3C_TIME = "2026-12-22T00:00:00Z"
+_CORE_MODIFIED_RE = re.compile(
+    r"(<dcterms:modified[^>]*>)[^<]+(</dcterms:modified>)"
+)
 
 # Canonical duplicate groups. First record is the "primary" Salesforce account.
 DUPLICATE_GROUPS = (
@@ -1026,6 +1038,34 @@ def build_zendesk(companies: list[Company], rng: random.Random) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def save_reproducible_workbook(wb: Workbook, path: Path) -> None:
+    """Write an xlsx with fixed document properties and zip timestamps."""
+    wb.properties.creator = XLSX_CREATOR
+    wb.properties.lastModifiedBy = XLSX_CREATOR
+    wb.properties.created = XLSX_CREATED
+    wb.properties.modified = XLSX_CREATED
+
+    buffer = BytesIO()
+    wb.save(buffer)
+    buffer.seek(0)
+
+    with ZipFile(buffer, "r") as source, ZipFile(path, "w") as dest:
+        for info in source.infolist():
+            payload = source.read(info.filename)
+            # openpyxl stamps dcterms:modified with the save clock, even when
+            # workbook properties were set beforehand.
+            if info.filename == "docProps/core.xml":
+                text = payload.decode("utf-8")
+                payload = _CORE_MODIFIED_RE.sub(
+                    rf"\g<1>{XLSX_W3C_TIME}\g<2>",
+                    text,
+                ).encode("utf-8")
+            stamped = ZipInfo(filename=info.filename, date_time=XLSX_ZIP_TIME)
+            stamped.compress_type = ZIP_DEFLATED
+            stamped.external_attr = info.external_attr
+            dest.writestr(stamped, payload)
+
+
 def write_marcus_tracker(companies: list[Company], raw_dir: Path, rng: random.Random) -> tuple[Path, Path]:
     customers = [c for c in companies if c.is_customer]
     wb = Workbook()
@@ -1132,7 +1172,7 @@ def write_marcus_tracker(companies: list[Company], raw_dir: Path, rng: random.Ra
 
     xlsx_path = raw_dir / "marcus_implementation_tracker.xlsx"
     csv_path = raw_dir / "marcus_implementation_tracker.csv"
-    wb.save(xlsx_path)
+    save_reproducible_workbook(wb, xlsx_path)
 
     # Messy CSV export: extra title rows, inconsistent header casing, blank rows.
     with csv_path.open("w", newline="") as fh:
