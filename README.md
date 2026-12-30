@@ -1,7 +1,7 @@
 # Wardline GTM Engineering Portfolio
 
 ![CI](https://github.com/FrannyBrave/wardline-gtm-engineering/actions/workflows/ci.yml/badge.svg)
-![Tests](https://img.shields.io/badge/tests-68%20passed-brightgreen)
+![Tests](https://img.shields.io/badge/tests-75%20passed-brightgreen)
 ![Python](https://img.shields.io/badge/python-3.12-blue)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
@@ -79,7 +79,7 @@ pipelines/build1/      Enrichment and outbound
 pipelines/build2/      Signal router and alerting
 pipelines/build3/      CRM and revenue reconciliation
 pipelines/build4/      Onboarding tracker and churn early-warning
-scripts/               generate, builds, quality gates, CRM approve, HubSpot sync, Salesforce sync
+scripts/               generate, builds, quality gates, webhook intake, CRM approve, HubSpot sync, Salesforce sync
 data/raw/              Shared messy source pack
 data/processed/        Pipeline CSVs and JSON payloads
 data/reference/        Canonical domain alias map
@@ -87,7 +87,7 @@ data/wardline.duckdb   Local warehouse, rebuilt by the scripts
 docs/                  Company brief, data dictionary, milestone notes
 docs/screenshots/      README image slots for the demo
 app.py                 Streamlit demo over the DuckDB warehouse
-tests/                 Milestone 0, Builds 1 through 4, and quality gate checks
+tests/                 Milestone 0, Builds 1 through 4, quality gates, and webhook checks
 ```
 
 ## Quick Start
@@ -103,7 +103,7 @@ python3 scripts/run_quality_gates.py
 python3 -m pytest -q
 ```
 
-`pytest` builds the DuckDB warehouse if it is missing, so a fresh clone can run tests without a separate generate step. After a full run, pytest should report 68 passed. The quality gate script writes `data/processed/quality_report.json` and exits with a nonzero code if any gate fails.
+`pytest` builds the DuckDB warehouse if it is missing, so a fresh clone can run tests without a separate generate step. After a full run, pytest should report 75 passed. The quality gate script writes `data/processed/quality_report.json` and exits with a nonzero code if any gate fails.
 
 Copy `.env.example` to `.env` only if you later add a live key. The pipelines stay on mocks when those names are empty.
 
@@ -157,6 +157,19 @@ HubSpot upserts on company domain and contact email, so a rerun updates the same
 4. Copy `.env.example` to `.env`. Set `SALESFORCE_USERNAME`, `SALESFORCE_PASSWORD`, and `SALESFORCE_SECURITY_TOKEN`. Leave `SALESFORCE_ALLOW_WRITES=false` until you are ready to write.
 5. Approve one Salesforce patch in the Streamlit demo or with `python3 scripts/approve_patch.py --patch-id patch:xxxx --approve`.
 6. Run `python3 scripts/sync_salesforce.py`. Then set `SALESFORCE_ALLOW_WRITES=true` and run `python3 scripts/sync_salesforce.py --apply`.
+
+## Signed webhook intake
+
+Build 2 can also accept one event at a time. The local service checks an HMAC-SHA256 signature, rejects a stale timestamp, and rejects a duplicate idempotency key. An accepted event uses the same Build 2 routing rules. Batch Build 2 files stay unchanged. Webhook rows go to `processed.webhook_routed_signals`.
+
+Set `WEBHOOK_HMAC_SECRET` in `.env` before you start the service. If that name is empty, the service refuses intake.
+
+```bash
+python3 scripts/run_webhook.py
+python3 scripts/send_signed_events.py
+```
+
+The sample script sends a prospect signup, a Team sixth-server usage event, and a pricing-page visit. The usage event stays with CS and AE. It does not go to a BDR.
 
 ## Quality gates
 
