@@ -1,0 +1,15 @@
+Wardline sandbox run. Synthetic data only.
+  Mode:             dry_run
+  Accounts:         5
+    afterglow.dev
+    apploy.co
+    arcadia.net
+    bluepeak.dev
+    cinder.com
+  Enriched rows:    14
+  Routed signals:   8
+  Patch preview:    7
+  Approvals logged: 0
+  CRM writes:       0 of 10
+  Note:             dry-run default. Pass --apply to write.
+  Run log:          /agent/repos/wardline-gtm-engineering/data/processed/sandbox_run_log.jsonl
