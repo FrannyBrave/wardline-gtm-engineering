@@ -76,6 +76,10 @@ def load_hubspot_export(processed_dir: Path = PROCESSED_DIR) -> pd.DataFrame:
     return pd.read_csv(path)
 
 
+def _under_write_cap(written: int, max_writes: int | None) -> bool:
+    return max_writes is None or written < max_writes
+
+
 def planned_hubspot_upserts(export: pd.DataFrame) -> dict:
     companies = (
         export.drop_duplicates("Company Domain Name")
@@ -103,10 +107,14 @@ def sync_build1_to_hubspot(
     processed_dir: Path = PROCESSED_DIR,
     db_path: Path = DUCKDB_PATH,
     client: HubSpotClient | None = None,
+    domains: set[str] | None = None,
+    max_writes: int | None = None,
 ) -> dict:
     load_env()
     prepare_demo_warehouse(db_path)
     export = load_hubspot_export(processed_dir)
+    if domains is not None:
+        export = export[export["Company Domain Name"].astype(str).isin(domains)].reset_index(drop=True)
     plan = planned_hubspot_upserts(export)
     summary = {
         "mode": "dry_run",
@@ -142,6 +150,9 @@ def sync_build1_to_hubspot(
         if not hubspot.writes_enabled:
             raise HubSpotWritesDisabledError("HubSpot writes are disabled.")
         for payload in plan["companies"]:
+            if not _under_write_cap(summary["written"], max_writes):
+                summary["skipped_reason"] = "write cap reached"
+                break
             domain = payload["domain"]
             record, action = hubspot.upsert_company(domain, payload)
             company_ids[domain] = str(record["id"])
@@ -160,6 +171,9 @@ def sync_build1_to_hubspot(
             summary["matched" if matched else "mismatched"] += 1
 
         for payload in plan["contacts"]:
+            if not _under_write_cap(summary["written"], max_writes):
+                summary["skipped_reason"] = "write cap reached"
+                break
             email = payload["email"]
             record, action = hubspot.upsert_contact(email, payload)
             domain = ""
@@ -210,10 +224,14 @@ def sync_approved_hubspot_patches(
     apply: bool = False,
     db_path: Path = DUCKDB_PATH,
     client: HubSpotClient | None = None,
+    domains: set[str] | None = None,
+    max_writes: int | None = None,
 ) -> dict:
     load_env()
     prepare_demo_warehouse(db_path)
     approved = approved_hubspot_patches(db_path)
+    if domains is not None and not approved.empty:
+        approved = approved[approved["canonical_domain"].astype(str).isin(domains)].reset_index(drop=True)
     summary = {
         "mode": "dry_run",
         "approved_patches": int(len(approved)),
@@ -238,6 +256,9 @@ def sync_approved_hubspot_patches(
     summary["mode"] = "apply"
     try:
         for row in approved.itertuples(index=False):
+            if not _under_write_cap(summary["written"], max_writes):
+                summary["skipped_reason"] = "write cap reached"
+                break
             field = HS_PATCH_FIELDS.get(str(row.field), str(row.field))
             value = str(row.after_value)
             if field == "lifecyclestage":

@@ -23,6 +23,8 @@ def offline_crm_defaults(monkeypatch) -> None:
         "APOLLO_MAX_CALLS_PER_RUN",
         "WATERFALL_PROVIDERS",
         "WEBHOOK_HMAC_SECRET",
+        "SLACK_WEBHOOK_URL",
+        "SANDBOX_MAX_WRITES",
     ):
         monkeypatch.setenv(name, "")
     monkeypatch.setenv("HUBSPOT_ALLOW_WRITES", "false")

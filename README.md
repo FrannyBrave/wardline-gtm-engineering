@@ -1,7 +1,7 @@
 # Wardline GTM Engineering Portfolio
 
 ![CI](https://github.com/FrannyBrave/wardline-gtm-engineering/actions/workflows/ci.yml/badge.svg)
-![Tests](https://img.shields.io/badge/tests-90%20passed-brightgreen)
+![Tests](https://img.shields.io/badge/tests-96%20passed-brightgreen)
 ![Python](https://img.shields.io/badge/python-3.12-blue)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
@@ -14,6 +14,14 @@ Live demo: https://wardline-gtm-portfolio.streamlit.app
 ![Wardline demo walkthrough](docs/screenshots/demo.gif)
 
 The demo shows the four GTM pipelines running on a synthetic B2B SaaS dataset: enrichment and outbound cleanup, buying-signal routing, CRM reconciliation, and churn risk scoring.
+
+## Real sandbox run
+
+A local sandbox run takes 5 synthetic accounts through enrichment, signal routing, and a dry-run CRM patch preview. Real HubSpot and Salesforce writes happen only with `--apply` and keys in `.env`. Setup steps are in [docs/sandbox-run.md](docs/sandbox-run.md).
+
+```bash
+python3 scripts/run_sandbox_demo.py
+```
 
 ## How a GTM team would use this
 
@@ -50,7 +58,7 @@ The demo shows the four GTM pipelines running on a synthetic B2B SaaS dataset: e
 
 - **Problem:** Sales, revenue operations (RevOps), marketing, and customer success teams can't agree on their numbers when HubSpot and Salesforce overwrite each other, billing changes never reach the CRM, and usage and support data sit in separate tools.
 - **User:** RevOps, SDRs, BDRs, and the sales managers who assign accounts. Account executives use the reconciled records, and customer success managers use the health scores.
-- **First version:** Four Python pipelines that clean outbound prospect lists, route buying and usage signals to an owner, reconcile CRM and billing records, and score customer health. The repo has 90 automated tests, and there's a [live Streamlit demo](https://wardline-gtm-portfolio.streamlit.app).
+- **First version:** Four Python pipelines that clean outbound prospect lists, route buying and usage signals to an owner, reconcile CRM and billing records, and score customer health. The repo has 96 automated tests, and there's a [live Streamlit demo](https://wardline-gtm-portfolio.streamlit.app).
 - **Key decision:** CRM corrections are written as a dry-run list of field-by-field changes, and each one needs a person's approval before it can be sent to HubSpot or Salesforce. In the scenario this project is based on, the two CRMs kept overwriting each other, so another automatic sync would have made that worse. Reviewing changes takes longer, but RevOps can reject a bad one before it reaches either CRM.
 - **Data:** All source data is synthetic, generated with a fixed seed for a fictional cloud security company with 160 paying customers. Enrichment, email verification, and Slack alerts are simulated.
 - **Architecture:** Four Python pipelines read the raw data and write their results to files and DuckDB. Quality gates check the output files, and the Streamlit demo displays the DuckDB tables for review.
@@ -111,15 +119,15 @@ pipelines/build1/      Enrichment and outbound
 pipelines/build2/      Signal router and alerting
 pipelines/build3/      CRM and revenue reconciliation
 pipelines/build4/      Onboarding tracker and churn early-warning
-scripts/               generate, builds, quality gates, webhook intake, MCP server, CRM approve, HubSpot sync, Salesforce sync
+scripts/               generate, builds, quality gates, webhook intake, MCP server, CRM approve, HubSpot sync, Salesforce sync, sandbox demo
 data/raw/              Shared messy source pack
 data/processed/        Pipeline CSVs and JSON payloads
 data/reference/        Canonical domain alias map
 data/wardline.duckdb   Local warehouse, rebuilt by the scripts
-docs/                  Company brief, data dictionary, milestone notes
+docs/                  Company brief, data dictionary, milestone notes, sandbox run
 docs/screenshots/      Screenshots and a short GIF of the Streamlit demo
 app.py                 Streamlit demo over the DuckDB warehouse
-tests/                 Milestone 0, Builds 1 through 4, quality gates, webhook checks, MCP tools, and Apollo adapter
+tests/                 Milestone 0, Builds 1 through 4, quality gates, webhook checks, MCP tools, Apollo adapter, and sandbox run
 ```
 
 ## Quick Start
@@ -135,7 +143,7 @@ python3 scripts/run_quality_gates.py
 python3 -m pytest -q
 ```
 
-`pytest` builds the DuckDB warehouse if it is missing, so a fresh clone can run tests without a separate generate step. After a full run, pytest should report 90 passed. The quality gate script writes `data/processed/quality_report.json` and exits with a nonzero code if any gate fails.
+`pytest` builds the DuckDB warehouse if it is missing, so a fresh clone can run tests without a separate generate step. After a full run, pytest should report 96 passed. The quality gate script writes `data/processed/quality_report.json` and exits with a nonzero code if any gate fails.
 
 Copy `.env.example` to `.env` only if you later add a live key. The pipelines stay on mocks when those names are empty.
 
