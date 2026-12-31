@@ -23,6 +23,63 @@ A local sandbox run takes 5 synthetic accounts through enrichment, signal routin
 python3 scripts/run_sandbox_demo.py
 ```
 
+## Live sandbox run
+
+This is a real run against a HubSpot test account, a Salesforce Developer Edition org, and a Slack test channel. All records are synthetic.
+
+Dry run:
+
+```bash
+python3 scripts/run_sandbox_demo.py
+```
+
+Live run:
+
+```bash
+python3 scripts/run_sandbox_demo.py --apply --max-writes 20
+```
+
+Files in `docs/sandbox-run/`:
+
+- [dry-run-log.txt](docs/sandbox-run/dry-run-log.txt)
+- [dry-run-log.png](docs/sandbox-run/dry-run-log.png)
+- [apply-terminal.png](docs/sandbox-run/apply-terminal.png)
+- [hubspot-company.png](docs/sandbox-run/hubspot-company.png)
+- [hubspot-contact.png](docs/sandbox-run/hubspot-contact.png)
+- [salesforce-account.png](docs/sandbox-run/salesforce-account.png)
+- [slack-test.png](docs/sandbox-run/slack-test.png)
+
+![Dry-run terminal](docs/sandbox-run/dry-run-log.png)
+
+The dry run previews patches with zero CRM writes.
+
+![Apply terminal](docs/sandbox-run/apply-terminal.png)
+
+The apply run writes with approvals logged and a write cap, and every write is read back.
+
+![HubSpot company](docs/sandbox-run/hubspot-company.png)
+
+The HubSpot company has the custom `wardline_industry` property set.
+
+![HubSpot contact](docs/sandbox-run/hubspot-contact.png)
+
+The HubSpot contact has the custom properties set and is linked to its company.
+
+![Salesforce account](docs/sandbox-run/salesforce-account.png)
+
+The Salesforce account was upserted on the `Company_Key__c` external ID with Plan Tier and Contract Value.
+
+![Slack test channel](docs/sandbox-run/slack-test.png)
+
+The alert reached the Slack test channel.
+
+What broke and how I fixed it:
+
+- The HubSpot association endpoint was swapped for the v4 default association.
+- The external ID was removed from the Salesforce upsert body, since it is already in the URL.
+- SOAP `login()` is disabled by default in new Salesforce orgs and now needs the Use Any API Auth permission, with OAuth client credentials as the planned replacement.
+- The write cap was raised so Salesforce was not starved after HubSpot used it up.
+
 ## How a GTM team would use this
 
 - RevOps runs Build 1 before a BDR sequence starts. The output is a verified buyer list, plus a drop log that shows why each rejected row left the funnel.
