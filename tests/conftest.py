@@ -20,6 +20,8 @@ def offline_crm_defaults(monkeypatch) -> None:
         "SALESFORCE_PASSWORD",
         "SALESFORCE_SECURITY_TOKEN",
         "APOLLO_API_KEY",
+        "APOLLO_MAX_CALLS_PER_RUN",
+        "WATERFALL_PROVIDERS",
         "WEBHOOK_HMAC_SECRET",
     ):
         monkeypatch.setenv(name, "")

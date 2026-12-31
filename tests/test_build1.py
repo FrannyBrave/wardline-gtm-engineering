@@ -211,3 +211,7 @@ def test_build1_pipeline_on_shared_dataset(tmp_path: Path) -> None:
     assert "EXISTING_CUSTOMER" in set(rejections["reason_code"])
     decisions = pd.read_csv(processed_dir / "build1_row_decisions.csv")
     assert len(decisions) == 520
+    log = pd.read_csv(processed_dir / "build1_enrichment_log.csv")
+    assert not log.empty
+    assert set(log.columns) == {"email", "canonical_domain", "field", "provider", "filled_at", "apollo_calls"}
+    assert int(log["apollo_calls"].max()) == 0
