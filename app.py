@@ -226,6 +226,7 @@ def render_sidebar() -> None:
         "All data is synthetic and no keys are needed."
     )
     st.sidebar.markdown("[GitHub repository](https://github.com/FrannyBrave/wardline-gtm-engineering)")
+    st.sidebar.markdown("[Live sandbox run: HubSpot, Salesforce, Slack](https://github.com/FrannyBrave/wardline-gtm-engineering#live-sandbox-run)")
     st.sidebar.caption("Built by Francesca Djoufack")
 
 
