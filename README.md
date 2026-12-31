@@ -1,7 +1,7 @@
 # Wardline GTM Engineering Portfolio
 
 ![CI](https://github.com/FrannyBrave/wardline-gtm-engineering/actions/workflows/ci.yml/badge.svg)
-![Tests](https://img.shields.io/badge/tests-75%20passed-brightgreen)
+![Tests](https://img.shields.io/badge/tests-84%20passed-brightgreen)
 ![Python](https://img.shields.io/badge/python-3.12-blue)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
@@ -50,7 +50,7 @@ The demo shows the four GTM pipelines running on a synthetic B2B SaaS dataset: e
 
 - **Problem:** Sales, revenue operations (RevOps), marketing, and customer success teams can't agree on their numbers when HubSpot and Salesforce overwrite each other, billing changes never reach the CRM, and usage and support data sit in separate tools.
 - **User:** RevOps, SDRs, BDRs, and the sales managers who assign accounts. Account executives use the reconciled records, and customer success managers use the health scores.
-- **First version:** Four Python pipelines that clean outbound prospect lists, route buying and usage signals to an owner, reconcile CRM and billing records, and score customer health. The repo has 75 automated tests, and there's a [live Streamlit demo](https://wardline-gtm-portfolio.streamlit.app).
+- **First version:** Four Python pipelines that clean outbound prospect lists, route buying and usage signals to an owner, reconcile CRM and billing records, and score customer health. The repo has 84 automated tests, and there's a [live Streamlit demo](https://wardline-gtm-portfolio.streamlit.app).
 - **Key decision:** CRM corrections are written as a dry-run list of field-by-field changes, and each one needs a person's approval before it can be sent to HubSpot or Salesforce. In the scenario this project is based on, the two CRMs kept overwriting each other, so another automatic sync would have made that worse. Reviewing changes takes longer, but RevOps can reject a bad one before it reaches either CRM.
 - **Data:** All source data is synthetic, generated with a fixed seed for a fictional cloud security company with 160 paying customers. Enrichment, email verification, and Slack alerts are simulated.
 - **Architecture:** Four Python pipelines read the raw data and write their results to files and DuckDB. Quality gates check the output files, and the Streamlit demo displays the DuckDB tables for review.
@@ -106,12 +106,12 @@ flowchart TD
 ## Repository Structure
 
 ```
-src/wardline/          Milestone 0 generator, validator, DuckDB loader
+src/wardline/          Milestone 0 generator, validator, DuckDB loader, read-only MCP server
 pipelines/build1/      Enrichment and outbound
 pipelines/build2/      Signal router and alerting
 pipelines/build3/      CRM and revenue reconciliation
 pipelines/build4/      Onboarding tracker and churn early-warning
-scripts/               generate, builds, quality gates, webhook intake, CRM approve, HubSpot sync, Salesforce sync
+scripts/               generate, builds, quality gates, webhook intake, MCP server, CRM approve, HubSpot sync, Salesforce sync
 data/raw/              Shared messy source pack
 data/processed/        Pipeline CSVs and JSON payloads
 data/reference/        Canonical domain alias map
@@ -119,7 +119,7 @@ data/wardline.duckdb   Local warehouse, rebuilt by the scripts
 docs/                  Company brief, data dictionary, milestone notes
 docs/screenshots/      Screenshots and a short GIF of the Streamlit demo
 app.py                 Streamlit demo over the DuckDB warehouse
-tests/                 Milestone 0, Builds 1 through 4, quality gates, and webhook checks
+tests/                 Milestone 0, Builds 1 through 4, quality gates, webhook checks, and MCP tools
 ```
 
 ## Quick Start
@@ -135,7 +135,7 @@ python3 scripts/run_quality_gates.py
 python3 -m pytest -q
 ```
 
-`pytest` builds the DuckDB warehouse if it is missing, so a fresh clone can run tests without a separate generate step. After a full run, pytest should report 75 passed. The quality gate script writes `data/processed/quality_report.json` and exits with a nonzero code if any gate fails.
+`pytest` builds the DuckDB warehouse if it is missing, so a fresh clone can run tests without a separate generate step. After a full run, pytest should report 84 passed. The quality gate script writes `data/processed/quality_report.json` and exits with a nonzero code if any gate fails.
 
 Copy `.env.example` to `.env` only if you later add a live key. The pipelines stay on mocks when those names are empty.
 
@@ -202,6 +202,39 @@ python3 scripts/send_signed_events.py
 ```
 
 The sample script sends a prospect signup, a Team sixth-server usage event, and a pricing-page visit. The usage event stays with CS and AE. It does not go to a BDR.
+
+## Read-only MCP server
+
+The MCP server lets Claude Desktop or Claude Code ask questions about the local warehouse. It speaks JSON-RPC 2.0 over stdio. Every tool opens DuckDB read-only. No tool writes the warehouse, the approvals log, or a CRM. Build the warehouse first with the Quick Start commands.
+
+```bash
+python3 scripts/run_mcp_server.py
+```
+
+Claude Desktop config, using the full path to this clone:
+
+```json
+{
+  "mcpServers": {
+    "wardline": {
+      "command": "python3",
+      "args": ["/absolute/path/to/wardline-gtm-engineering/scripts/run_mcp_server.py"]
+    }
+  }
+}
+```
+
+Claude Code:
+
+```bash
+claude mcp add wardline -- python3 /absolute/path/to/wardline-gtm-engineering/scripts/run_mcp_server.py
+```
+
+Example questions:
+
+- Show the account 360 for Aperture Pay.
+- List the Red customers with the most ARR at risk.
+- Which routed signals belong to Camila Ruiz since Dec 22, 2026?
 
 ## Quality gates
 
