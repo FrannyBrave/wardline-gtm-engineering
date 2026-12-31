@@ -43,7 +43,7 @@ PRIORITY_COLORS = {"P1": RED, "P2": GOLD, "P3": TEAL}
 HEALTH_COLORS = {"Red": RED, "Yellow": GOLD, "Green": GREEN}
 
 REASON_LABELS = {
-    "ICP_TITLE": "ICP title",
+    "ICP_TITLE": "Title outside ICP",
     "PERSONAL_EMAIL": "Personal email",
     "NON_BUYER_PERSONA": "Non-buyer persona",
     "EXISTING_CUSTOMER": "Existing customer",
@@ -111,6 +111,19 @@ st.set_page_config(
     page_title="Wardline GTM Engineering Demo",
     page_icon="🛡️",
     layout="wide",
+)
+st.markdown(
+    """
+    <style>
+    [data-testid="stCaptionContainer"],
+    [data-testid="stCaptionContainer"] p,
+    .stCaption {
+        color: #3A4650 !important;
+        opacity: 1 !important;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
 )
 
 
@@ -226,7 +239,7 @@ def render_sidebar() -> None:
         "All data is synthetic and no keys are needed."
     )
     st.sidebar.markdown("[GitHub repository](https://github.com/FrannyBrave/wardline-gtm-engineering)")
-    st.sidebar.markdown("[Live sandbox run: HubSpot, Salesforce, Slack](https://github.com/FrannyBrave/wardline-gtm-engineering#live-sandbox-run)")
+    st.sidebar.markdown("[Live sandbox run (HubSpot, Salesforce, Slack)](https://github.com/FrannyBrave/wardline-gtm-engineering#live-sandbox-run)")
     st.sidebar.caption("Built by Francesca Djoufack")
 
 
@@ -257,7 +270,7 @@ def render_overview(db_path: str) -> None:
     builds = st.columns(2)
     with builds[0]:
         st.markdown("**Build 1. Outbound funnel**")
-        st.caption("What this proves: only verified buyers leave the list, and no company has two BDRs.")
+        st.caption("What this proves: only verified buyers make it onto the final list, and no company has two BDRs.")
         stages = pd.DataFrame(cached_funnel_stages())
         fig = go.Figure(
             go.Funnel(
@@ -442,7 +455,10 @@ def render_signals(db_path: str) -> None:
         table,
         width="stretch",
         hide_index=True,
-        column_config={"SLA": st.column_config.DateColumn("SLA", format="MMM D, YYYY")},
+        column_config={
+            "SLA": st.column_config.DateColumn("SLA", format="MMM D, YYYY"),
+            "Why it routed": st.column_config.TextColumn("Why it routed", width=1280),
+        },
     )
 
 
@@ -493,6 +509,7 @@ def _readable_drivers(value: object) -> str:
 def _readable_why(text: object) -> str:
     rendered = str(text)
     replacements = {
+        "net_new_prospect": "Net new prospect",
         **SIGNAL_LABELS,
         **DESTINATION_LABELS,
         "paying_customer": "paying customer",
@@ -684,7 +701,7 @@ def render_health(db_path: str) -> None:
         st.plotly_chart(laid_out, width="stretch")
 
     scores = ["All", "Red", "Yellow", "Green"]
-    score = st.selectbox("Health score", scores)
+    score = st.selectbox("Health", scores)
     view = health if score == "All" else health[health["health_score"] == score]
     table = pd.DataFrame(
         {
@@ -705,7 +722,7 @@ def render_health(db_path: str) -> None:
             "Renewal": st.column_config.DateColumn("Renewal", format="MMM D, YYYY"),
             "ARR at risk": st.column_config.NumberColumn("ARR at risk", format="$%,.0f"),
             "Health": st.column_config.TextColumn("Health", width="small"),
-            "Drivers": st.column_config.TextColumn("Drivers", width="large"),
+            "Drivers": st.column_config.TextColumn("Drivers", width=780),
         },
     )
 
