@@ -108,7 +108,7 @@ GATE_LABELS = {
 MONEY_GATES = {"build3_trustworthy_arr", "build4_true_arr_at_risk"}
 
 st.set_page_config(
-    page_title="Wardline GTM Engineering Demo",
+    page_title="Wardline GTM Engine",
     page_icon="🛡️",
     layout="wide",
 )
@@ -729,7 +729,7 @@ def render_health(db_path: str) -> None:
 
 def main() -> None:
     render_sidebar()
-    st.title("Wardline GTM Engineering Demo")
+    st.title("Wardline GTM Engine")
     st.write(
         "This app reads the local DuckDB warehouse built from the synthetic Wardline pack. "
         "No HubSpot, Salesforce, or Apollo keys are required."
