@@ -121,7 +121,6 @@ def sync_approved_salesforce_patches(
             upsert_fields = {
                 "Name": str(seed["account_name"]) if seed is not None else company_key,
                 "Website": str(row.canonical_domain),
-                "Company_Key__c": company_key,
                 field: row.after_value if field != "Contract_Value__c" else float(row.after_value),
             }
             salesforce.upsert_account(company_key, upsert_fields)

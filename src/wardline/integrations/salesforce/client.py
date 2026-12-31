@@ -189,7 +189,7 @@ class SalesforceClient:
             if response.status_code == 404:
                 raise SalesforceNotFoundError("Salesforce record was not found.", status_code=404)
             raise SalesforceError(
-                f"Salesforce request failed with status {response.status_code}.",
+                f"Salesforce request failed with status {response.status_code}: {response.text[:500]}",
                 status_code=response.status_code,
                 ambiguous=not safe_to_repeat and response.status_code >= 500,
             )

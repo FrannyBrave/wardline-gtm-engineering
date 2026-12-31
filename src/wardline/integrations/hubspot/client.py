@@ -118,10 +118,7 @@ class HubSpotClient:
 
     def associate_contact_to_company(self, contact_id: str, company_id: str) -> None:
         self._ensure_writes_allowed("associate_contact_to_company")
-        path = (
-            f"/crm/objects/{self._api_version}/contacts/{contact_id}/associations/companies/"
-            f"{company_id}/{CONTACT_TO_COMPANY}"
-        )
+        path = f"/crm/v4/objects/contact/{contact_id}/associations/default/company/{company_id}"
         self._request("PUT", path, idempotent=True)
 
     def upsert_company(self, domain: str, properties: dict[str, str]) -> tuple[dict[str, Any], str]:
