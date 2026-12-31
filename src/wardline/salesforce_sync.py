@@ -57,10 +57,14 @@ def sync_approved_salesforce_patches(
     db_path: Path = DUCKDB_PATH,
     raw_dir: Path = RAW_DIR,
     client: SalesforceClient | None = None,
+    domains: set[str] | None = None,
+    max_writes: int | None = None,
 ) -> dict:
     load_env()
     prepare_demo_warehouse(db_path)
     approved = approved_salesforce_patches(db_path)
+    if domains is not None and not approved.empty:
+        approved = approved[approved["canonical_domain"].astype(str).isin(domains)].reset_index(drop=True)
     summary = {
         "mode": "dry_run",
         "approved_patches": int(len(approved)),
@@ -97,6 +101,9 @@ def sync_approved_salesforce_patches(
             raise SalesforceWritesDisabledError("Salesforce writes are disabled.")
         salesforce.login()
         for row in approved.itertuples(index=False):
+            if max_writes is not None and summary["written"] >= max_writes:
+                summary["skipped_reason"] = "write cap reached"
+                break
             company_key = str(row.object_id)
             field = SF_PATCH_FIELDS.get(str(row.field))
             if not field:

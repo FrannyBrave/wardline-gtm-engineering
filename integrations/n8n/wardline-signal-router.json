@@ -1,0 +1,100 @@
+{
+  "name": "Wardline signal router",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "wardline-signup",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "webhook-signed-signup",
+      "name": "Signed test signup",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [0, 0],
+      "webhookId": "wardline-signup"
+    },
+    {
+      "parameters": {
+        "jsCode": "const crypto = require('crypto');\nconst secret = 'REPLACE_WITH_WEBHOOK_HMAC_SECRET';\nconst headers = $input.first().json.headers || {};\nconst bodyObject = $input.first().json.body || $input.first().json;\nconst body = Buffer.from(JSON.stringify(bodyObject));\nconst timestamp = String(headers['x-wardline-timestamp'] || headers['X-Wardline-Timestamp'] || '');\nconst signature = String(headers['x-wardline-signature'] || headers['X-Wardline-Signature'] || '');\nconst expected = crypto.createHmac('sha256', secret).update(timestamp + '.' + body.toString('utf8')).digest('hex');\nif (!secret || secret === 'REPLACE_WITH_WEBHOOK_HMAC_SECRET') {\n  throw new Error('Set the Wardline HMAC credential placeholder before running this workflow.');\n}\nif (!timestamp || !signature || expected !== signature) {\n  throw new Error('Signed test signup was rejected.');\n}\nreturn [{\n  json: {\n    body: bodyObject,\n    rawBody: body.toString('utf8'),\n    timestamp,\n    signature\n  }\n}];"
+      },
+      "id": "verify-hmac",
+      "name": "Verify Wardline signature",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [260, 0]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8080/webhooks/build2",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "name": "X-Wardline-Timestamp",
+              "value": "={{ $json.timestamp }}"
+            },
+            {
+              "name": "X-Wardline-Signature",
+              "value": "={{ $json.signature }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.rawBody }}",
+        "options": {}
+      },
+      "id": "post-wardline-intake",
+      "name": "Post to Wardline intake",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [520, 0]
+    },
+    {
+      "parameters": {
+        "resource": "message",
+        "operation": "post",
+        "channel": "#wardline-sandbox-test",
+        "text": "={{ '[' + $json.routed[0].priority + '] ' + $json.routed[0].canonical_account_name + ' owner ' + $json.routed[0].owner + ' SLA ' + $json.routed[0].sla_deadline }}",
+        "otherOptions": {}
+      },
+      "id": "slack-routed-alert",
+      "name": "Post routed alert",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2.2,
+      "position": [780, 0],
+      "credentials": {
+        "slackApi": {
+          "id": "REPLACE_WITH_N8N_SLACK_CREDENTIAL_ID",
+          "name": "Wardline Slack test channel"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Signed test signup": {
+      "main": [[{ "node": "Verify Wardline signature", "type": "main", "index": 0 }]]
+    },
+    "Verify Wardline signature": {
+      "main": [[{ "node": "Post to Wardline intake", "type": "main", "index": 0 }]]
+    },
+    "Post to Wardline intake": {
+      "main": [[{ "node": "Post routed alert", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "pinData": {},
+  "tags": []
+}
