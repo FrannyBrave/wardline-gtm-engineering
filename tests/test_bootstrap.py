@@ -81,6 +81,7 @@ def test_ensure_local_data_keeps_existing_warehouse(tmp_path: Path) -> None:
         "build1_rejection_suppression_log.csv",
         "build1_row_decisions.csv",
         "build1_funnel_summary.json",
+        "build1_enrichment_log.csv",
         "build2_routed_signals.csv",
         "build2_slack_alerts.json",
         "build2_suppression_log.csv",

@@ -24,7 +24,7 @@ from pipelines.build1.domains import (
     resolve_canonical_domain,
 )
 from pipelines.build1.emails import is_personal_email, is_valid_email, mock_verify_email, normalize_email
-from pipelines.build1.enrich import build_salesforce_truth, waterfall_enrich_frame
+from pipelines.build1.enrich import EnrichmentRun, build_salesforce_truth, waterfall_enrich_frame
 from pipelines.build1.export import write_outputs
 from pipelines.build1.filters import (
     assign_bdr_owners,
@@ -123,10 +123,19 @@ def run_build1(
     working = pd.DataFrame(kept_after_suppress)
     after_customer_suppression = int(len(working))
 
-    if working.empty:
-        enriched = working
-    else:
-        enriched = waterfall_enrich_frame(working, truth)
+    enrichment_run = EnrichmentRun()
+    try:
+        if working.empty:
+            enriched = working
+        else:
+            enriched = waterfall_enrich_frame(working, truth, enrichment_run=enrichment_run)
+    finally:
+        enrichment_run.close()
+    processed_dir.mkdir(parents=True, exist_ok=True)
+    pd.DataFrame(
+        enrichment_run.log,
+        columns=["email", "canonical_domain", "field", "provider", "filled_at", "apollo_calls"],
+    ).to_csv(processed_dir / "build1_enrichment_log.csv", index=False)
 
     verified_rows: list[dict] = []
     for row in enriched.to_dict(orient="records"):

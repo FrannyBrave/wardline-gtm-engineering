@@ -1,7 +1,7 @@
 # Wardline GTM Engineering Portfolio
 
 ![CI](https://github.com/FrannyBrave/wardline-gtm-engineering/actions/workflows/ci.yml/badge.svg)
-![Tests](https://img.shields.io/badge/tests-84%20passed-brightgreen)
+![Tests](https://img.shields.io/badge/tests-90%20passed-brightgreen)
 ![Python](https://img.shields.io/badge/python-3.12-blue)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
@@ -50,7 +50,7 @@ The demo shows the four GTM pipelines running on a synthetic B2B SaaS dataset: e
 
 - **Problem:** Sales, revenue operations (RevOps), marketing, and customer success teams can't agree on their numbers when HubSpot and Salesforce overwrite each other, billing changes never reach the CRM, and usage and support data sit in separate tools.
 - **User:** RevOps, SDRs, BDRs, and the sales managers who assign accounts. Account executives use the reconciled records, and customer success managers use the health scores.
-- **First version:** Four Python pipelines that clean outbound prospect lists, route buying and usage signals to an owner, reconcile CRM and billing records, and score customer health. The repo has 84 automated tests, and there's a [live Streamlit demo](https://wardline-gtm-portfolio.streamlit.app).
+- **First version:** Four Python pipelines that clean outbound prospect lists, route buying and usage signals to an owner, reconcile CRM and billing records, and score customer health. The repo has 90 automated tests, and there's a [live Streamlit demo](https://wardline-gtm-portfolio.streamlit.app).
 - **Key decision:** CRM corrections are written as a dry-run list of field-by-field changes, and each one needs a person's approval before it can be sent to HubSpot or Salesforce. In the scenario this project is based on, the two CRMs kept overwriting each other, so another automatic sync would have made that worse. Reviewing changes takes longer, but RevOps can reject a bad one before it reaches either CRM.
 - **Data:** All source data is synthetic, generated with a fixed seed for a fictional cloud security company with 160 paying customers. Enrichment, email verification, and Slack alerts are simulated.
 - **Architecture:** Four Python pipelines read the raw data and write their results to files and DuckDB. Quality gates check the output files, and the Streamlit demo displays the DuckDB tables for review.
@@ -119,7 +119,7 @@ data/wardline.duckdb   Local warehouse, rebuilt by the scripts
 docs/                  Company brief, data dictionary, milestone notes
 docs/screenshots/      Screenshots and a short GIF of the Streamlit demo
 app.py                 Streamlit demo over the DuckDB warehouse
-tests/                 Milestone 0, Builds 1 through 4, quality gates, webhook checks, and MCP tools
+tests/                 Milestone 0, Builds 1 through 4, quality gates, webhook checks, MCP tools, and Apollo adapter
 ```
 
 ## Quick Start
@@ -135,9 +135,13 @@ python3 scripts/run_quality_gates.py
 python3 -m pytest -q
 ```
 
-`pytest` builds the DuckDB warehouse if it is missing, so a fresh clone can run tests without a separate generate step. After a full run, pytest should report 84 passed. The quality gate script writes `data/processed/quality_report.json` and exits with a nonzero code if any gate fails.
+`pytest` builds the DuckDB warehouse if it is missing, so a fresh clone can run tests without a separate generate step. After a full run, pytest should report 90 passed. The quality gate script writes `data/processed/quality_report.json` and exits with a nonzero code if any gate fails.
 
 Copy `.env.example` to `.env` only if you later add a live key. The pipelines stay on mocks when those names are empty.
+
+## Optional Apollo enrichment
+
+Build 1 stays on the mock Apollo, Clearbit, and ZoomInfo waterfall unless `APOLLO_API_KEY` is set. With a key, Apollo People Match runs only for a row that still has a blank field after Salesforce. Clearbit and ZoomInfo stay mocked. `WATERFALL_PROVIDERS` sets the order. `APOLLO_MAX_CALLS_PER_RUN` defaults to 25. After that cap, later rows stay on the mock. Each filled field is written to `data/processed/build1_enrichment_log.csv` with the provider, time, and Apollo call count. Tests and CI never call Apollo. A live run can change titles, so buyer counts can differ from the seed-42 mock totals.
 
 ## Streamlit demo
 

@@ -16,7 +16,7 @@ What it does:
 2. Drop personal emails and log every dropped row with a reason code
 3. Canonicalize domains and collapse parent/subsidiary aliases from Salesforce
 4. Suppress existing customers on canonical domain
-5. Fill remaining gaps from Salesforce, then a mock Apollo → Clearbit → ZoomInfo waterfall
+5. Fill remaining gaps from Salesforce, then a mock Apollo, Clearbit, and ZoomInfo waterfall. Live Apollo runs only when APOLLO_API_KEY is set.
 6. Verify emails, drop non-buyer personas, score ICP fit, and assign one BDR owner per canonical account
 7. Write Instantly and HubSpot files, a rejection/suppression audit log, and DuckDB `processed` tables
 
