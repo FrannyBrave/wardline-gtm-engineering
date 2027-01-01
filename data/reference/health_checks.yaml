@@ -1,0 +1,44 @@
+# Thresholds for health checks that work on any day.
+# Day 0 quality gates still use the fixed synthetic totals. These checks do not.
+# warn fires first. fail is the level that pages and fails the daily job.
+
+slack_channel: "#gtm-pipeline-health"
+runbook_url: "https://github.com/FrannyBrave/wardline-gtm-engineering/blob/main/docs/runbook.md"
+alerts_file: "data/processed/health_alerts.jsonl"
+staleness_hours: 26
+
+checks:
+  data_freshness:
+    severity: fail
+    last_success_warn_hours: 20
+    last_success_fail_hours: 26
+    source_warn_days: 1
+    source_fail_days: 2
+    runbook_anchor: "a-data-freshness-alert"
+  row_count_anomaly:
+    severity: fail
+    warn_pct: 25
+    fail_pct: 50
+    trailing_runs: 7
+    min_history: 2
+    runbook_anchor: "a-failed-daily-run"
+  crm_match_rate:
+    severity: fail
+    warn_below: 0.90
+    fail_below: 0.70
+    runbook_anchor: "a-salesforce-or-hubspot-sync-failure"
+  stale_approval_count:
+    severity: fail
+    warn_above: 0
+    fail_above: 5
+    runbook_anchor: "a-stale-approval"
+  overdue_followup_count:
+    severity: fail
+    warn_above: 0
+    fail_above: 500
+    runbook_anchor: "overdue-follow-up-tasks"
+  sync_failure_rate:
+    severity: fail
+    warn_above: 0.05
+    fail_above: 0.20
+    runbook_anchor: "a-salesforce-or-hubspot-sync-failure"
