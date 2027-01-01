@@ -25,6 +25,16 @@ STATUS_OPEN = "open"
 STATUS_COMPLETED = "completed"
 STATUS_OVERDUE = "overdue"
 P1 = "P1"
+SANDBOX_FALLBACK_NOTE = (
+    "Sandbox note: routed to the demo user because this rep has no Salesforce user."
+)
+ROLE_LABELS = {
+    "bdr": "BDR",
+    "ae": "Account executive",
+    "csm": "Customer success manager",
+    "csm_ae": "Customer success and account executive",
+    "nurture_log": "Nurture log",
+}
 
 FOLLOWUP_COLUMNS = [
     "signal_id",
@@ -95,6 +105,29 @@ def resolve_owner_id(owner: object, owner_map: dict | None = None, default_user_
     return fallback, "fallback"
 
 
+def owner_map_entry(owner: object, owner_map: dict | None = None) -> dict:
+    mapping = owner_map if owner_map is not None else load_owner_map()
+    owners = mapping.get("owners") or {}
+    for key in owner_lookup_keys(owner):
+        entry = owners.get(key)
+        if isinstance(entry, dict) and entry:
+            return entry
+        if isinstance(entry, str) and entry.strip():
+            return {"salesforce_user_id": entry.strip()}
+    return {}
+
+
+def resolve_owner_role(owner: object, owner_map: dict | None = None, fallback_role: object = "") -> str:
+    entry = owner_map_entry(owner, owner_map)
+    role = _text(entry.get("role"))
+    if role:
+        return ROLE_LABELS.get(role, role)
+    fallback = _text(fallback_role)
+    if fallback:
+        return ROLE_LABELS.get(fallback, fallback)
+    return "rep"
+
+
 def resolve_manager(owner: object, owner_map: dict | None = None) -> tuple[str, str]:
     mapping = owner_map if owner_map is not None else load_owner_map()
     default_channel = _text(mapping.get("default_manager_channel")) or DEFAULT_MANAGER_CHANNEL
@@ -144,7 +177,27 @@ def task_url(task_id: str, instance_url: str = "") -> str:
     return f"{host}/lightning/r/Task/{task_id}/view"
 
 
-def task_description(signal: dict) -> str:
+def task_subject(signal: dict) -> str:
+    account = _text(signal.get("canonical_account_name")) or _text(signal.get("canonical_domain"))
+    owner = _text(signal.get("owner")) or "unassigned"
+    return f"P1: {_text(signal.get('signal_type'))} at {account} (rep: {owner})"
+
+
+def assigned_rep_line(signal: dict, owner_source: str, owner_map: dict | None = None) -> str:
+    name = _text(signal.get("owner")) or "unassigned"
+    role = resolve_owner_role(signal.get("owner"), owner_map, signal.get("owner_role"))
+    line = f"Assigned rep: {name}, {role}."
+    if owner_source == "fallback":
+        return f"{line} {SANDBOX_FALLBACK_NOTE}"
+    return line
+
+
+def task_description(
+    signal: dict,
+    *,
+    owner_source: str = "fallback",
+    owner_map: dict | None = None,
+) -> str:
     account = _text(signal.get("canonical_account_name")) or _text(signal.get("canonical_domain"))
     why = (
         f"{_text(signal.get('signal_type'))} on a {_text(signal.get('account_status'))} account "
@@ -167,6 +220,7 @@ def task_description(signal: dict) -> str:
     if title:
         details.append(f"Title: {title}")
     return (
+        f"{assigned_rep_line(signal, owner_source, owner_map)}\n"
         f"Why it routed: {why}\n"
         f"Signal details: {'; '.join(details)}\n"
         f"Expected action: {_text(signal.get('recommended_next_step'))}\n"
@@ -205,22 +259,23 @@ def plan_p1_tasks(
     reference_dir: Path = REFERENCE_DIR,
     default_user_id: str | None = None,
     instance_url: str = "",
+    owner_map: dict | None = None,
 ) -> pd.DataFrame:
-    owner_map = load_owner_map(reference_dir)
+    mapping = owner_map if owner_map is not None else load_owner_map(reference_dir)
     fallback_user = default_user_id if default_user_id is not None else default_salesforce_user_id()
     accounts = account_ids_by_domain(raw_dir)
     rows: list[dict] = []
     for signal in p1_signals(routed).to_dict(orient="records"):
         signal_id = _text(signal.get("signal_id"))
         account = _text(signal.get("canonical_account_name")) or _text(signal.get("canonical_domain"))
-        owner_id, owner_source = resolve_owner_id(signal.get("owner"), owner_map, fallback_user)
+        owner_id, owner_source = resolve_owner_id(signal.get("owner"), mapping, fallback_user)
         task_id = dry_run_task_id(signal_id)
         rows.append(
             {
                 "signal_id": signal_id,
                 "signal_key": signal_id,
-                "subject": f"P1: {_text(signal.get('signal_type'))} at {account}",
-                "description": task_description(signal),
+                "subject": task_subject(signal),
+                "description": task_description(signal, owner_source=owner_source, owner_map=mapping),
                 "activity_date": activity_date_from_sla(signal.get("sla_deadline")),
                 "priority": TASK_PRIORITY,
                 "status": TASK_STATUS_OPEN,
@@ -292,12 +347,17 @@ def attach_followup_status(
         for row in tasks.to_dict(orient="records"):
             lookup[_text(row.get("signal_id"))] = row
     statuses = []
+    reps = []
     for row in out.to_dict(orient="records"):
         if _text(row.get("priority")) != P1:
             statuses.append("")
+            reps.append("")
             continue
-        statuses.append(followup_status(lookup.get(_text(row.get("signal_id"))), as_of=as_of))
+        task = lookup.get(_text(row.get("signal_id")))
+        statuses.append(followup_status(task, as_of=as_of))
+        reps.append(_text((task or {}).get("owner")) or _text(row.get("owner")))
     out["followup_status"] = statuses
+    out["followup_rep"] = reps
     return out
 
 

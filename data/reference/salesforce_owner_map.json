@@ -1,17 +1,167 @@
 {
   "default_manager_channel": "#gtm-sla-escalation",
   "owners": {
-    "Maya Chen": {"salesforce_user_id": "", "manager": "SDR lead", "manager_channel": "#sdr-managers"},
-    "Owen Blake": {"salesforce_user_id": "", "manager": "SDR lead", "manager_channel": "#sdr-managers"},
-    "Sofia Patel": {"salesforce_user_id": "", "manager": "SDR lead", "manager_channel": "#sdr-managers"},
-    "Ben Okonkwo": {"salesforce_user_id": "", "manager": "Sales manager", "manager_channel": "#sales-managers"},
-    "Camila Ruiz": {"salesforce_user_id": "", "manager": "Sales manager", "manager_channel": "#sales-managers"},
-    "Hannah Cho": {"salesforce_user_id": "", "manager": "Sales manager", "manager_channel": "#sales-managers"},
-    "Jonah Ellis": {"salesforce_user_id": "", "manager": "Sales manager", "manager_channel": "#sales-managers"},
-    "Luis Ortega": {"salesforce_user_id": "", "manager": "Sales manager", "manager_channel": "#sales-managers"},
-    "Priya Shah": {"salesforce_user_id": "", "manager": "Sales manager", "manager_channel": "#sales-managers"},
-    "Elena Voss": {"salesforce_user_id": "", "manager": "CS manager", "manager_channel": "#cs-managers"},
-    "Marcus Hale": {"salesforce_user_id": "", "manager": "CS manager", "manager_channel": "#cs-managers"},
-    "Riley Nguyen": {"salesforce_user_id": "", "manager": "CS manager", "manager_channel": "#cs-managers"}
+    "Maya Chen": {
+      "salesforce_user_id": "",
+      "role": "BDR",
+      "manager": "SDR lead",
+      "manager_channel": "#sdr-managers"
+    },
+    "Owen Blake": {
+      "salesforce_user_id": "",
+      "role": "BDR",
+      "manager": "SDR lead",
+      "manager_channel": "#sdr-managers"
+    },
+    "Sofia Patel": {
+      "salesforce_user_id": "",
+      "role": "BDR",
+      "manager": "SDR lead",
+      "manager_channel": "#sdr-managers"
+    },
+    "Ben Okonkwo": {
+      "salesforce_user_id": "",
+      "role": "Account executive",
+      "manager": "Sales manager",
+      "manager_channel": "#sales-managers"
+    },
+    "Camila Ruiz": {
+      "salesforce_user_id": "",
+      "role": "Account executive",
+      "manager": "Sales manager",
+      "manager_channel": "#sales-managers"
+    },
+    "Hannah Cho": {
+      "salesforce_user_id": "",
+      "role": "Account executive",
+      "manager": "Sales manager",
+      "manager_channel": "#sales-managers"
+    },
+    "Jonah Ellis": {
+      "salesforce_user_id": "",
+      "role": "Account executive",
+      "manager": "Sales manager",
+      "manager_channel": "#sales-managers"
+    },
+    "Luis Ortega": {
+      "salesforce_user_id": "",
+      "role": "Account executive",
+      "manager": "Sales manager",
+      "manager_channel": "#sales-managers"
+    },
+    "Priya Shah": {
+      "salesforce_user_id": "",
+      "role": "Account executive",
+      "manager": "Sales manager",
+      "manager_channel": "#sales-managers"
+    },
+    "Elena Voss": {
+      "salesforce_user_id": "",
+      "role": "Customer success manager",
+      "manager": "CS manager",
+      "manager_channel": "#cs-managers"
+    },
+    "Marcus Hale": {
+      "salesforce_user_id": "",
+      "role": "Customer success manager",
+      "manager": "CS manager",
+      "manager_channel": "#cs-managers"
+    },
+    "Riley Nguyen": {
+      "salesforce_user_id": "",
+      "role": "Customer success manager",
+      "manager": "CS manager",
+      "manager_channel": "#cs-managers"
+    },
+    "Elena Voss / Ben Okonkwo": {
+      "salesforce_user_id": "",
+      "role": "Customer success and account executive",
+      "manager": "CS manager",
+      "manager_channel": "#cs-managers"
+    },
+    "Elena Voss / Camila Ruiz": {
+      "salesforce_user_id": "",
+      "role": "Customer success and account executive",
+      "manager": "CS manager",
+      "manager_channel": "#cs-managers"
+    },
+    "Elena Voss / Hannah Cho": {
+      "salesforce_user_id": "",
+      "role": "Customer success and account executive",
+      "manager": "CS manager",
+      "manager_channel": "#cs-managers"
+    },
+    "Elena Voss / Jonah Ellis": {
+      "salesforce_user_id": "",
+      "role": "Customer success and account executive",
+      "manager": "CS manager",
+      "manager_channel": "#cs-managers"
+    },
+    "Elena Voss / Luis Ortega": {
+      "salesforce_user_id": "",
+      "role": "Customer success and account executive",
+      "manager": "CS manager",
+      "manager_channel": "#cs-managers"
+    },
+    "Marcus Hale / Ben Okonkwo": {
+      "salesforce_user_id": "",
+      "role": "Customer success and account executive",
+      "manager": "CS manager",
+      "manager_channel": "#cs-managers"
+    },
+    "Marcus Hale / Camila Ruiz": {
+      "salesforce_user_id": "",
+      "role": "Customer success and account executive",
+      "manager": "CS manager",
+      "manager_channel": "#cs-managers"
+    },
+    "Marcus Hale / Hannah Cho": {
+      "salesforce_user_id": "",
+      "role": "Customer success and account executive",
+      "manager": "CS manager",
+      "manager_channel": "#cs-managers"
+    },
+    "Marcus Hale / Luis Ortega": {
+      "salesforce_user_id": "",
+      "role": "Customer success and account executive",
+      "manager": "CS manager",
+      "manager_channel": "#cs-managers"
+    },
+    "Marcus Hale / Priya Shah": {
+      "salesforce_user_id": "",
+      "role": "Customer success and account executive",
+      "manager": "CS manager",
+      "manager_channel": "#cs-managers"
+    },
+    "Riley Nguyen / Ben Okonkwo": {
+      "salesforce_user_id": "",
+      "role": "Customer success and account executive",
+      "manager": "CS manager",
+      "manager_channel": "#cs-managers"
+    },
+    "Riley Nguyen / Hannah Cho": {
+      "salesforce_user_id": "",
+      "role": "Customer success and account executive",
+      "manager": "CS manager",
+      "manager_channel": "#cs-managers"
+    },
+    "Riley Nguyen / Jonah Ellis": {
+      "salesforce_user_id": "",
+      "role": "Customer success and account executive",
+      "manager": "CS manager",
+      "manager_channel": "#cs-managers"
+    },
+    "Riley Nguyen / Luis Ortega": {
+      "salesforce_user_id": "",
+      "role": "Customer success and account executive",
+      "manager": "CS manager",
+      "manager_channel": "#cs-managers"
+    },
+    "Riley Nguyen / Priya Shah": {
+      "salesforce_user_id": "",
+      "role": "Customer success and account executive",
+      "manager": "CS manager",
+      "manager_channel": "#cs-managers"
+    }
   }
 }

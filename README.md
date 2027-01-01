@@ -1,7 +1,7 @@
 # Wardline GTM Engineering Portfolio
 
 ![CI](https://github.com/FrannyBrave/wardline-gtm-engineering/actions/workflows/ci.yml/badge.svg)
-![Tests](https://img.shields.io/badge/tests-135%20passed-brightgreen)
+![Tests](https://img.shields.io/badge/tests-138%20passed-brightgreen)
 ![Python](https://img.shields.io/badge/python-3.12-blue)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
@@ -112,7 +112,7 @@ What broke and how I fixed it:
 
 - **Problem:** Sales, revenue operations (RevOps), marketing, and customer success teams can't agree on their numbers when HubSpot and Salesforce overwrite each other, billing changes never reach the CRM, and usage and support data sit in separate tools.
 - **User:** RevOps, SDRs, BDRs, and the sales managers who assign accounts. Account executives use the reconciled records, and customer success managers use the health scores.
-- **First version:** Four Python pipelines that clean outbound prospect lists, route buying and usage signals to an owner, reconcile CRM and billing records, and score customer health. The repo has 135 automated tests, and there's a [live Streamlit demo](https://wardline-gtm-portfolio.streamlit.app).
+- **First version:** Four Python pipelines that clean outbound prospect lists, route buying and usage signals to an owner, reconcile CRM and billing records, and score customer health. The repo has 138 automated tests, and there's a [live Streamlit demo](https://wardline-gtm-portfolio.streamlit.app).
 - **Key decision:** CRM corrections are written as a dry-run list of field-by-field changes, and each one needs a person's approval before it can be sent to HubSpot or Salesforce. In the scenario this project is based on, the two CRMs kept overwriting each other, so another automatic sync would have made that worse. Reviewing changes takes longer, but RevOps can reject a bad one before it reaches either CRM.
 - **Data:** All source data is synthetic, generated with a fixed seed for a fictional cloud security company with 160 paying customers. Enrichment, email verification, and Slack alerts are simulated.
 - **Architecture:** Four Python pipelines read the raw data and write their results to files and DuckDB. Quality gates check the output files, and the Streamlit demo displays the DuckDB tables for review.
@@ -198,7 +198,7 @@ python3 scripts/run_quality_gates.py
 python3 -m pytest -q
 ```
 
-`pytest` builds the DuckDB warehouse if it is missing, so a fresh clone can run tests without a separate generate step. After a full run, pytest should report 135 passed. The quality gate script writes `data/processed/quality_report.json` and exits with a nonzero code if any gate fails.
+`pytest` builds the DuckDB warehouse if it is missing, so a fresh clone can run tests without a separate generate step. After a full run, pytest should report 138 passed. The quality gate script writes `data/processed/quality_report.json` and exits with a nonzero code if any gate fails.
 
 Copy `.env.example` to `.env` only if you later add a live key. The pipelines stay on mocks when those names are empty.
 
@@ -323,9 +323,9 @@ To restore for real, set `SALESFORCE_ALLOW_WRITES=true` and pass `--apply`.
 
 ## Rep follow-up and SLA escalation
 
-Each P1 routed signal can become a Salesforce Task. The owner sees it in their Salesforce task queue. The Subject is `P1: <signal_type> at <account>`. The Description has why it routed, the signal details, and the expected action. The due date comes from the SLA. Priority is High. Status starts as Not Started. The Task is linked to the matching Account when that Account exists.
+Each P1 routed signal can become a Salesforce Task. The owner sees it in their Salesforce task queue. The Subject is `P1: <signal_type> at <account> (rep: <name>)`. The Description starts with the assigned rep name and role, then why it routed, the signal details, and the expected action. The due date comes from the SLA. Priority is High. Status starts as Not Started. The Task is linked to the matching Account when that Account exists.
 
-Synthetic rep names are not Salesforce users. `data/reference/salesforce_owner_map.json` maps a Wardline owner to a Salesforce user Id. Leave the Id blank to use `SALESFORCE_DEFAULT_USER_ID` from `.env`. Each run logs which owner the Task went to.
+`data/reference/salesforce_owner_map.json` maps each Wardline owner name to a Salesforce user Id, with the rep role and manager used on the Task and for SLA escalation. Leave `salesforce_user_id` blank in a sandbox and the Task falls back to `SALESFORCE_DEFAULT_USER_ID`, while the Subject and Description still name the Wardline rep. To map a real user, create a Salesforce Platform user in the Developer Edition org under Setup, Users, Users, New User, then paste that user's Id into the map.
 
 Reruns use `Wardline_Signal_Key__c` on Task, so the same signal does not create a second Task. After each write the connector reads the Task back and logs the result. Dry-run is the default. Writes need `--apply`, credentials, and `SALESFORCE_ALLOW_WRITES=true`. The write cap still applies.
 
@@ -342,7 +342,7 @@ python3 scripts/sync_salesforce_tasks.py --apply --max-writes 10
 python3 scripts/escalate_overdue_tasks.py --as-of 2026-12-23
 ```
 
-The Streamlit Routed signals tab shows a Follow-up status column from the dry-run Task list. It needs no keys.
+The Streamlit Routed signals tab shows a Follow-up status column from the dry-run Task list, including the Wardline rep name. It needs no keys.
 
 ## Signed webhook intake
 
