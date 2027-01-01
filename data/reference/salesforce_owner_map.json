@@ -1,0 +1,17 @@
+{
+  "default_manager_channel": "#gtm-sla-escalation",
+  "owners": {
+    "Maya Chen": {"salesforce_user_id": "", "manager": "SDR lead", "manager_channel": "#sdr-managers"},
+    "Owen Blake": {"salesforce_user_id": "", "manager": "SDR lead", "manager_channel": "#sdr-managers"},
+    "Sofia Patel": {"salesforce_user_id": "", "manager": "SDR lead", "manager_channel": "#sdr-managers"},
+    "Ben Okonkwo": {"salesforce_user_id": "", "manager": "Sales manager", "manager_channel": "#sales-managers"},
+    "Camila Ruiz": {"salesforce_user_id": "", "manager": "Sales manager", "manager_channel": "#sales-managers"},
+    "Hannah Cho": {"salesforce_user_id": "", "manager": "Sales manager", "manager_channel": "#sales-managers"},
+    "Jonah Ellis": {"salesforce_user_id": "", "manager": "Sales manager", "manager_channel": "#sales-managers"},
+    "Luis Ortega": {"salesforce_user_id": "", "manager": "Sales manager", "manager_channel": "#sales-managers"},
+    "Priya Shah": {"salesforce_user_id": "", "manager": "Sales manager", "manager_channel": "#sales-managers"},
+    "Elena Voss": {"salesforce_user_id": "", "manager": "CS manager", "manager_channel": "#cs-managers"},
+    "Marcus Hale": {"salesforce_user_id": "", "manager": "CS manager", "manager_channel": "#cs-managers"},
+    "Riley Nguyen": {"salesforce_user_id": "", "manager": "CS manager", "manager_channel": "#cs-managers"}
+  }
+}

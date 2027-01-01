@@ -75,6 +75,23 @@ def outbound_funnel(db_path: Path = DUCKDB_PATH) -> dict:
     }
 
 
+def followup_tasks(db_path: Path = DUCKDB_PATH) -> pd.DataFrame:
+    try:
+        return _query(
+            db_path,
+            """
+            SELECT *
+            FROM processed.build2_followup_tasks
+            ORDER BY canonical_domain, signal_id
+            """,
+        )
+    except duckdb.Error:
+        from wardline.followup import plan_p1_tasks
+
+        signals = _query(db_path, "SELECT * FROM processed.build2_routed_signals")
+        return plan_p1_tasks(signals)
+
+
 def routed_signals(db_path: Path = DUCKDB_PATH) -> pd.DataFrame:
     frame = _query(
         db_path,

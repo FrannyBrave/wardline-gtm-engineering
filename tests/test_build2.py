@@ -93,6 +93,7 @@ def test_build2_idempotent_rerun(tmp_path: Path) -> None:
             "build2_routed_signals.csv",
             "build2_suppression_log.csv",
             "build2_slack_alerts.json",
+            "build2_followup_tasks.csv",
         )
     }
     summary2 = run_build2(
@@ -148,6 +149,11 @@ def test_slack_alert_payloads_are_valid(tmp_path: Path) -> None:
             assert field in alert
         assert alert["priority"] in {"P1", "P2", "P3"}
         assert str(alert["channel"]).startswith("#")
+        if alert["priority"] == "P1":
+            assert alert.get("salesforce_task_url")
+            assert alert["salesforce_task_url"] in alert["text"]
+        else:
+            assert "salesforce_task_url" not in alert
 
 
 def test_build2_does_not_rewrite_build1_outputs(tmp_path: Path) -> None:

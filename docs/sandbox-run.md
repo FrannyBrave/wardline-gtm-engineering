@@ -21,6 +21,7 @@ SALESFORCE_USERNAME=
 SALESFORCE_PASSWORD=
 SALESFORCE_SECURITY_TOKEN=
 SALESFORCE_ALLOW_WRITES=false
+SALESFORCE_DEFAULT_USER_ID=
 WEBHOOK_HMAC_SECRET=
 APOLLO_API_KEY=
 SLACK_WEBHOOK_URL=
@@ -43,7 +44,7 @@ Screenshot placeholder: HubSpot private app scopes.
 ## Salesforce Developer Edition org
 
 1. Sign up for a free Salesforce Developer Edition org.
-2. Create these Account custom fields: `Company_Key__c` (text, external ID, unique), `Plan_Tier__c` (text), `Contract_Value__c` (number, 18 digits, 2 decimal places).
+2. Create these Account custom fields: `Company_Key__c` (text, external ID, unique), `Plan_Tier__c` (text), `Contract_Value__c` (number, 18 digits, 2 decimal places). For P1 follow-up Tasks, also create `Wardline_Signal_Key__c` on Task (text, external ID, unique).
 3. Reset your security token from Settings if the org asks for one.
 4. Put `SALESFORCE_USERNAME`, `SALESFORCE_PASSWORD`, and `SALESFORCE_SECURITY_TOKEN` in `.env`. Leave `SALESFORCE_ALLOW_WRITES=false` until you are ready to write.
 

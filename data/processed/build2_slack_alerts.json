@@ -13,7 +13,8 @@
     "recommended_next_step": "Open an account-save review with the CSM and AE; do not send to cold outbound.",
     "account_status": "paying_customer",
     "routing_destination": "account_save_alert",
-    "text": "[P1] Acme Health \u00b7 partner_risk_finding \u00b7 owner Marcus Hale / Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Acme Health \u00b7 partner_risk_finding \u00b7 owner Marcus Hale / Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:a6a3a1c33b7d933d/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:a6a3a1c33b7d933d/view"
   },
   {
     "signal_id": "inbound:455fcf3c812d0165",
@@ -29,7 +30,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Afterglow Financial \u00b7 free_trial \u00b7 owner Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Afterglow Financial \u00b7 free_trial \u00b7 owner Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:455fcf3c812d0165/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:455fcf3c812d0165/view"
   },
   {
     "signal_id": "inbound:12028972a2c0b57f",
@@ -45,7 +47,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Arcadia Financial \u00b7 free_cloud_security_check \u00b7 owner Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Arcadia Financial \u00b7 free_cloud_security_check \u00b7 owner Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:12028972a2c0b57f/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:12028972a2c0b57f/view"
   },
   {
     "signal_id": "inbound:f787ae96436e43d3",
@@ -61,7 +64,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Bellwether Labs \u00b7 free_cloud_security_check \u00b7 owner Luis Ortega \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Bellwether Labs \u00b7 free_cloud_security_check \u00b7 owner Luis Ortega \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:f787ae96436e43d3/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:f787ae96436e43d3/view"
   },
   {
     "signal_id": "inbound:7bd1db4b3e550951",
@@ -77,7 +81,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Bricklane Pay \u00b7 free_cloud_security_check \u00b7 owner Ben Okonkwo \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Bricklane Pay \u00b7 free_cloud_security_check \u00b7 owner Ben Okonkwo \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:7bd1db4b3e550951/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:7bd1db4b3e550951/view"
   },
   {
     "signal_id": "inbound:bd284b9c3dfd81db",
@@ -93,7 +98,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "net_new_prospect",
     "routing_destination": "net_new_routing",
-    "text": "[P1] Cardinalpay Financial \u00b7 free_trial \u00b7 owner Sofia Patel \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Cardinalpay Financial \u00b7 free_trial \u00b7 owner Sofia Patel \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:bd284b9c3dfd81db/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:bd284b9c3dfd81db/view"
   },
   {
     "signal_id": "partner:409b2ec2001e147f",
@@ -109,7 +115,8 @@
     "recommended_next_step": "Open an account-save review with the CSM and AE; do not send to cold outbound.",
     "account_status": "paying_customer",
     "routing_destination": "account_save_alert",
-    "text": "[P1] Cinder Labs \u00b7 partner_risk_finding \u00b7 owner Marcus Hale / Hannah Cho \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Cinder Labs \u00b7 partner_risk_finding \u00b7 owner Marcus Hale / Hannah Cho \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:409b2ec2001e147f/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:409b2ec2001e147f/view"
   },
   {
     "signal_id": "snowflake:d552cdeb8720d1f4",
@@ -125,7 +132,8 @@
     "recommended_next_step": "AE and CSM should open a Team-to-Growth expansion conversation today.",
     "account_status": "paying_customer",
     "routing_destination": "expansion_alert",
-    "text": "[P1] Cinder Labs \u00b7 expansion_sixth_server \u00b7 owner Marcus Hale / Hannah Cho \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Cinder Labs \u00b7 expansion_sixth_server \u00b7 owner Marcus Hale / Hannah Cho \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-snowflake:d552cdeb8720d1f4/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-snowflake:d552cdeb8720d1f4/view"
   },
   {
     "signal_id": "inbound:9febeb6c7ac18a62",
@@ -141,7 +149,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Cloudmere Labs \u00b7 free_trial \u00b7 owner Jonah Ellis \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Cloudmere Labs \u00b7 free_trial \u00b7 owner Jonah Ellis \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:9febeb6c7ac18a62/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:9febeb6c7ac18a62/view"
   },
   {
     "signal_id": "inbound:557d39d7e4e96566",
@@ -157,7 +166,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "net_new_prospect",
     "routing_destination": "net_new_routing",
-    "text": "[P1] Dollarhive Financial \u00b7 free_cloud_security_check \u00b7 owner Owen Blake \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Dollarhive Financial \u00b7 free_cloud_security_check \u00b7 owner Owen Blake \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:557d39d7e4e96566/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:557d39d7e4e96566/view"
   },
   {
     "signal_id": "partner:e7fda91828881c04",
@@ -173,7 +183,8 @@
     "recommended_next_step": "Open an account-save review with the CSM and AE; do not send to cold outbound.",
     "account_status": "paying_customer",
     "routing_destination": "account_save_alert",
-    "text": "[P1] Driftwood Financial \u00b7 partner_risk_finding \u00b7 owner Elena Voss / Hannah Cho \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Driftwood Financial \u00b7 partner_risk_finding \u00b7 owner Elena Voss / Hannah Cho \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:e7fda91828881c04/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:e7fda91828881c04/view"
   },
   {
     "signal_id": "inbound:7373a2af68832cd6",
@@ -189,7 +200,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "net_new_prospect",
     "routing_destination": "net_new_routing",
-    "text": "[P1] Edgekit Financial \u00b7 free_trial \u00b7 owner Owen Blake \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Edgekit Financial \u00b7 free_trial \u00b7 owner Owen Blake \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:7373a2af68832cd6/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:7373a2af68832cd6/view"
   },
   {
     "signal_id": "partner:ef0df9f1ab2cf248",
@@ -205,7 +217,8 @@
     "recommended_next_step": "Open an account-save review with the CSM and AE; do not send to cold outbound.",
     "account_status": "paying_customer",
     "routing_destination": "account_save_alert",
-    "text": "[P1] Elmstreet Labs \u00b7 partner_risk_finding \u00b7 owner Marcus Hale / Ben Okonkwo \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Elmstreet Labs \u00b7 partner_risk_finding \u00b7 owner Marcus Hale / Ben Okonkwo \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:ef0df9f1ab2cf248/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:ef0df9f1ab2cf248/view"
   },
   {
     "signal_id": "inbound:61f25bce614139e5",
@@ -221,7 +234,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Glasswing Labs \u00b7 free_cloud_security_check \u00b7 owner Hannah Cho \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Glasswing Labs \u00b7 free_cloud_security_check \u00b7 owner Hannah Cho \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:61f25bce614139e5/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:61f25bce614139e5/view"
   },
   {
     "signal_id": "inbound:709e517144db79cd",
@@ -237,7 +251,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "net_new_prospect",
     "routing_destination": "net_new_routing",
-    "text": "[P1] Gridmint Cloud \u00b7 free_cloud_security_check \u00b7 owner Maya Chen \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Gridmint Cloud \u00b7 free_cloud_security_check \u00b7 owner Maya Chen \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:709e517144db79cd/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:709e517144db79cd/view"
   },
   {
     "signal_id": "partner:25f2ef364cc9daba",
@@ -253,7 +268,8 @@
     "recommended_next_step": "Open an account-save review with the CSM and AE; do not send to cold outbound.",
     "account_status": "paying_customer",
     "routing_destination": "account_save_alert",
-    "text": "[P1] HarborPay \u00b7 partner_risk_finding \u00b7 owner Elena Voss / Jonah Ellis \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] HarborPay \u00b7 partner_risk_finding \u00b7 owner Elena Voss / Jonah Ellis \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:25f2ef364cc9daba/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:25f2ef364cc9daba/view"
   },
   {
     "signal_id": "inbound:2834af48c8462118",
@@ -269,7 +285,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Hartwell Systems \u00b7 free_cloud_security_check \u00b7 owner Hannah Cho \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Hartwell Systems \u00b7 free_cloud_security_check \u00b7 owner Hannah Cho \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:2834af48c8462118/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:2834af48c8462118/view"
   },
   {
     "signal_id": "inbound:8235c0140c53371a",
@@ -285,7 +302,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "net_new_prospect",
     "routing_destination": "net_new_routing",
-    "text": "[P1] Invoicely \u00b7 free_cloud_security_check \u00b7 owner Sofia Patel \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Invoicely \u00b7 free_cloud_security_check \u00b7 owner Sofia Patel \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:8235c0140c53371a/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:8235c0140c53371a/view"
   },
   {
     "signal_id": "partner:66578b262b7e775d",
@@ -301,7 +319,8 @@
     "recommended_next_step": "Open an account-save review with the CSM and AE; do not send to cold outbound.",
     "account_status": "paying_customer",
     "routing_destination": "account_save_alert",
-    "text": "[P1] Ironwood \u00b7 partner_risk_finding \u00b7 owner Riley Nguyen / Hannah Cho \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Ironwood \u00b7 partner_risk_finding \u00b7 owner Riley Nguyen / Hannah Cho \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:66578b262b7e775d/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:66578b262b7e775d/view"
   },
   {
     "signal_id": "inbound:1d29c31b72caec29",
@@ -317,7 +336,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Jadeite Systems \u00b7 free_cloud_security_check \u00b7 owner Jonah Ellis \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Jadeite Systems \u00b7 free_cloud_security_check \u00b7 owner Jonah Ellis \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:1d29c31b72caec29/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:1d29c31b72caec29/view"
   },
   {
     "signal_id": "inbound:f98ed21270c93e05",
@@ -333,7 +353,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Jensen \u00b7 free_cloud_security_check \u00b7 owner Ben Okonkwo \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Jensen \u00b7 free_cloud_security_check \u00b7 owner Ben Okonkwo \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:f98ed21270c93e05/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:f98ed21270c93e05/view"
   },
   {
     "signal_id": "inbound:f10d28bc10c280d0",
@@ -349,7 +370,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "net_new_prospect",
     "routing_destination": "net_new_routing",
-    "text": "[P1] Jetledger Health \u00b7 free_cloud_security_check \u00b7 owner Sofia Patel \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Jetledger Health \u00b7 free_cloud_security_check \u00b7 owner Sofia Patel \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:f10d28bc10c280d0/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:f10d28bc10c280d0/view"
   },
   {
     "signal_id": "inbound:4352a25e116fed21",
@@ -365,7 +387,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Jollyroger HQ \u00b7 free_cloud_security_check \u00b7 owner Hannah Cho \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Jollyroger HQ \u00b7 free_cloud_security_check \u00b7 owner Hannah Cho \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:4352a25e116fed21/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:4352a25e116fed21/view"
   },
   {
     "signal_id": "partner:f096db0d346f00a2",
@@ -381,7 +404,8 @@
     "recommended_next_step": "Open an account-save review with the CSM and AE; do not send to cold outbound.",
     "account_status": "paying_customer",
     "routing_destination": "account_save_alert",
-    "text": "[P1] Keel Pay \u00b7 partner_risk_finding \u00b7 owner Riley Nguyen / Priya Shah \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Keel Pay \u00b7 partner_risk_finding \u00b7 owner Riley Nguyen / Priya Shah \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:f096db0d346f00a2/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:f096db0d346f00a2/view"
   },
   {
     "signal_id": "inbound:176e7bedf45562fb",
@@ -397,7 +421,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Kindling Pay \u00b7 free_cloud_security_check \u00b7 owner Jonah Ellis \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Kindling Pay \u00b7 free_cloud_security_check \u00b7 owner Jonah Ellis \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:176e7bedf45562fb/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:176e7bedf45562fb/view"
   },
   {
     "signal_id": "inbound:25349c950124f0cb",
@@ -413,7 +438,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Maddox Systems \u00b7 free_cloud_security_check \u00b7 owner Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Maddox Systems \u00b7 free_cloud_security_check \u00b7 owner Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:25349c950124f0cb/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:25349c950124f0cb/view"
   },
   {
     "signal_id": "inbound:230e248dbead7ebb",
@@ -429,7 +455,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Mintclear \u00b7 free_trial \u00b7 owner Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Mintclear \u00b7 free_trial \u00b7 owner Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:230e248dbead7ebb/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:230e248dbead7ebb/view"
   },
   {
     "signal_id": "inbound:9281b78dda0970a2",
@@ -445,7 +472,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Mintclear \u00b7 free_cloud_security_check \u00b7 owner Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Mintclear \u00b7 free_cloud_security_check \u00b7 owner Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:9281b78dda0970a2/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:9281b78dda0970a2/view"
   },
   {
     "signal_id": "partner:99c53a2dcc192fbc",
@@ -461,7 +489,8 @@
     "recommended_next_step": "Share the partner finding with the assigned owner and offer a cloud security check.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Mintclear \u00b7 partner_risk_finding \u00b7 owner Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Mintclear \u00b7 partner_risk_finding \u00b7 owner Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:99c53a2dcc192fbc/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:99c53a2dcc192fbc/view"
   },
   {
     "signal_id": "inbound:74d33ab9b2278298",
@@ -477,7 +506,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Moonridge \u00b7 free_cloud_security_check \u00b7 owner Ben Okonkwo \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Moonridge \u00b7 free_cloud_security_check \u00b7 owner Ben Okonkwo \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:74d33ab9b2278298/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:74d33ab9b2278298/view"
   },
   {
     "signal_id": "inbound:e2676b6c4436a3be",
@@ -493,7 +523,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Nightwatch \u00b7 free_cloud_security_check \u00b7 owner Hannah Cho \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Nightwatch \u00b7 free_cloud_security_check \u00b7 owner Hannah Cho \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:e2676b6c4436a3be/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:e2676b6c4436a3be/view"
   },
   {
     "signal_id": "partner:e37717973743e76d",
@@ -509,7 +540,8 @@
     "recommended_next_step": "Open an account-save review with the CSM and AE; do not send to cold outbound.",
     "account_status": "paying_customer",
     "routing_destination": "account_save_alert",
-    "text": "[P1] Northstar Payments \u00b7 partner_risk_finding \u00b7 owner Marcus Hale / Hannah Cho \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Northstar Payments \u00b7 partner_risk_finding \u00b7 owner Marcus Hale / Hannah Cho \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:e37717973743e76d/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:e37717973743e76d/view"
   },
   {
     "signal_id": "partner:07f4fafd5577d956",
@@ -525,7 +557,8 @@
     "recommended_next_step": "Open an account-save review with the CSM and AE; do not send to cold outbound.",
     "account_status": "paying_customer",
     "routing_destination": "account_save_alert",
-    "text": "[P1] Northwind Labs \u00b7 partner_risk_finding \u00b7 owner Riley Nguyen / Priya Shah \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Northwind Labs \u00b7 partner_risk_finding \u00b7 owner Riley Nguyen / Priya Shah \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:07f4fafd5577d956/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:07f4fafd5577d956/view"
   },
   {
     "signal_id": "inbound:4a0fd90047d7d0db",
@@ -541,7 +574,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Oakline \u00b7 free_cloud_security_check \u00b7 owner Priya Shah \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Oakline \u00b7 free_cloud_security_check \u00b7 owner Priya Shah \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:4a0fd90047d7d0db/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:4a0fd90047d7d0db/view"
   },
   {
     "signal_id": "inbound:72ecf248bb25d05d",
@@ -557,7 +591,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Oakline \u00b7 free_cloud_security_check \u00b7 owner Priya Shah \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Oakline \u00b7 free_cloud_security_check \u00b7 owner Priya Shah \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:72ecf248bb25d05d/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:72ecf248bb25d05d/view"
   },
   {
     "signal_id": "partner:ff42c73876daf6c2",
@@ -573,7 +608,8 @@
     "recommended_next_step": "Share the partner finding with the assigned owner and offer a cloud security check.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Oakline \u00b7 partner_risk_finding \u00b7 owner Priya Shah \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Oakline \u00b7 partner_risk_finding \u00b7 owner Priya Shah \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:ff42c73876daf6c2/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:ff42c73876daf6c2/view"
   },
   {
     "signal_id": "partner:61aef47e9a0eb4ac",
@@ -589,7 +625,8 @@
     "recommended_next_step": "Open an account-save review with the CSM and AE; do not send to cold outbound.",
     "account_status": "paying_customer",
     "routing_destination": "account_save_alert",
-    "text": "[P1] Orchard Pay \u00b7 partner_risk_finding \u00b7 owner Elena Voss / Luis Ortega \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Orchard Pay \u00b7 partner_risk_finding \u00b7 owner Elena Voss / Luis Ortega \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:61aef47e9a0eb4ac/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:61aef47e9a0eb4ac/view"
   },
   {
     "signal_id": "inbound:1534740ae05c0a07",
@@ -605,7 +642,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Ortega Financial \u00b7 free_cloud_security_check \u00b7 owner Ben Okonkwo \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Ortega Financial \u00b7 free_cloud_security_check \u00b7 owner Ben Okonkwo \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:1534740ae05c0a07/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:1534740ae05c0a07/view"
   },
   {
     "signal_id": "inbound:de4018fa92150486",
@@ -621,7 +659,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Paperkite \u00b7 free_cloud_security_check \u00b7 owner Ben Okonkwo \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Paperkite \u00b7 free_cloud_security_check \u00b7 owner Ben Okonkwo \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:de4018fa92150486/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:de4018fa92150486/view"
   },
   {
     "signal_id": "inbound:e1cecb812b73f05c",
@@ -637,7 +676,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Paredes Systems \u00b7 free_cloud_security_check \u00b7 owner Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Paredes Systems \u00b7 free_cloud_security_check \u00b7 owner Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:e1cecb812b73f05c/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:e1cecb812b73f05c/view"
   },
   {
     "signal_id": "inbound:a0106cdb73926030",
@@ -653,7 +693,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Peregrine Cloud \u00b7 free_cloud_security_check \u00b7 owner Ben Okonkwo \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Peregrine Cloud \u00b7 free_cloud_security_check \u00b7 owner Ben Okonkwo \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:a0106cdb73926030/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:a0106cdb73926030/view"
   },
   {
     "signal_id": "inbound:04985d80f071b168",
@@ -669,7 +710,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Quickbeam Financial \u00b7 free_trial \u00b7 owner Ben Okonkwo \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Quickbeam Financial \u00b7 free_trial \u00b7 owner Ben Okonkwo \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:04985d80f071b168/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:04985d80f071b168/view"
   },
   {
     "signal_id": "inbound:977eda406863609e",
@@ -685,7 +727,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Quietwater Pay \u00b7 free_trial \u00b7 owner Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Quietwater Pay \u00b7 free_trial \u00b7 owner Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:977eda406863609e/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:977eda406863609e/view"
   },
   {
     "signal_id": "partner:c8e7ed047762f39e",
@@ -701,7 +744,8 @@
     "recommended_next_step": "Open an account-save review with the CSM and AE; do not send to cold outbound.",
     "account_status": "paying_customer",
     "routing_destination": "account_save_alert",
-    "text": "[P1] Quillstack \u00b7 partner_risk_finding \u00b7 owner Elena Voss / Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Quillstack \u00b7 partner_risk_finding \u00b7 owner Elena Voss / Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:c8e7ed047762f39e/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:c8e7ed047762f39e/view"
   },
   {
     "signal_id": "snowflake:e551cb21fac7f9a8",
@@ -717,7 +761,8 @@
     "recommended_next_step": "AE and CSM should open a Team-to-Growth expansion conversation today.",
     "account_status": "paying_customer",
     "routing_destination": "expansion_alert",
-    "text": "[P1] Quillstack \u00b7 expansion_sixth_server \u00b7 owner Elena Voss / Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Quillstack \u00b7 expansion_sixth_server \u00b7 owner Elena Voss / Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-snowflake:e551cb21fac7f9a8/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-snowflake:e551cb21fac7f9a8/view"
   },
   {
     "signal_id": "inbound:648a964f2885b7f0",
@@ -733,7 +778,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Ramos Labs \u00b7 free_cloud_security_check \u00b7 owner Luis Ortega \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Ramos Labs \u00b7 free_cloud_security_check \u00b7 owner Luis Ortega \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:648a964f2885b7f0/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:648a964f2885b7f0/view"
   },
   {
     "signal_id": "partner:991b949e26377ad9",
@@ -749,7 +795,8 @@
     "recommended_next_step": "Share the partner finding with the assigned owner and offer a cloud security check.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Riverbank \u00b7 partner_risk_finding \u00b7 owner Jonah Ellis \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Riverbank \u00b7 partner_risk_finding \u00b7 owner Jonah Ellis \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:991b949e26377ad9/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:991b949e26377ad9/view"
   },
   {
     "signal_id": "inbound:5286fb36f937a522",
@@ -765,7 +812,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Salazar Health \u00b7 free_cloud_security_check \u00b7 owner Jonah Ellis \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Salazar Health \u00b7 free_cloud_security_check \u00b7 owner Jonah Ellis \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:5286fb36f937a522/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:5286fb36f937a522/view"
   },
   {
     "signal_id": "inbound:52e6ab74d3f3faf9",
@@ -781,7 +829,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Snowline Health \u00b7 free_trial \u00b7 owner Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Snowline Health \u00b7 free_trial \u00b7 owner Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:52e6ab74d3f3faf9/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:52e6ab74d3f3faf9/view"
   },
   {
     "signal_id": "inbound:33a4e36208e4fea3",
@@ -797,7 +846,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "net_new_prospect",
     "routing_destination": "net_new_routing",
-    "text": "[P1] Spendwise Cloud \u00b7 free_cloud_security_check \u00b7 owner Owen Blake \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Spendwise Cloud \u00b7 free_cloud_security_check \u00b7 owner Owen Blake \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:33a4e36208e4fea3/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:33a4e36208e4fea3/view"
   },
   {
     "signal_id": "partner:168d5feaea320eef",
@@ -813,7 +863,8 @@
     "recommended_next_step": "Open an account-save review with the CSM and AE; do not send to cold outbound.",
     "account_status": "paying_customer",
     "routing_destination": "account_save_alert",
-    "text": "[P1] Tidepool Systems \u00b7 partner_risk_finding \u00b7 owner Marcus Hale / Priya Shah \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Tidepool Systems \u00b7 partner_risk_finding \u00b7 owner Marcus Hale / Priya Shah \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:168d5feaea320eef/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:168d5feaea320eef/view"
   },
   {
     "signal_id": "partner:8cc752efa7ccadee",
@@ -829,7 +880,8 @@
     "recommended_next_step": "Open an account-save review with the CSM and AE; do not send to cold outbound.",
     "account_status": "paying_customer",
     "routing_destination": "account_save_alert",
-    "text": "[P1] Truewire \u00b7 partner_risk_finding \u00b7 owner Riley Nguyen / Jonah Ellis \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Truewire \u00b7 partner_risk_finding \u00b7 owner Riley Nguyen / Jonah Ellis \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:8cc752efa7ccadee/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:8cc752efa7ccadee/view"
   },
   {
     "signal_id": "snowflake:37679f99d902ba6f",
@@ -845,7 +897,8 @@
     "recommended_next_step": "AE and CSM should open a Team-to-Growth expansion conversation today.",
     "account_status": "paying_customer",
     "routing_destination": "expansion_alert",
-    "text": "[P1] Truewire \u00b7 expansion_sixth_server \u00b7 owner Riley Nguyen / Jonah Ellis \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Truewire \u00b7 expansion_sixth_server \u00b7 owner Riley Nguyen / Jonah Ellis \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-snowflake:37679f99d902ba6f/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-snowflake:37679f99d902ba6f/view"
   },
   {
     "signal_id": "inbound:7ba4858605c1f701",
@@ -861,7 +914,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Umbrella Cloud \u00b7 free_trial \u00b7 owner Jonah Ellis \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Umbrella Cloud \u00b7 free_trial \u00b7 owner Jonah Ellis \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:7ba4858605c1f701/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:7ba4858605c1f701/view"
   },
   {
     "signal_id": "inbound:ac7c85ff539193b7",
@@ -877,7 +931,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Umbrella Cloud \u00b7 free_trial \u00b7 owner Jonah Ellis \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Umbrella Cloud \u00b7 free_trial \u00b7 owner Jonah Ellis \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:ac7c85ff539193b7/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:ac7c85ff539193b7/view"
   },
   {
     "signal_id": "inbound:1cf46906fc1def24",
@@ -893,7 +948,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "net_new_prospect",
     "routing_destination": "net_new_routing",
-    "text": "[P1] Vaultly Labs \u00b7 free_cloud_security_check \u00b7 owner Maya Chen \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Vaultly Labs \u00b7 free_cloud_security_check \u00b7 owner Maya Chen \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:1cf46906fc1def24/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:1cf46906fc1def24/view"
   },
   {
     "signal_id": "partner:14eda32795deae9b",
@@ -909,7 +965,8 @@
     "recommended_next_step": "Open an account-save review with the CSM and AE; do not send to cold outbound.",
     "account_status": "paying_customer",
     "routing_destination": "account_save_alert",
-    "text": "[P1] VividOps \u00b7 partner_risk_finding \u00b7 owner Riley Nguyen / Luis Ortega \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] VividOps \u00b7 partner_risk_finding \u00b7 owner Riley Nguyen / Luis Ortega \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:14eda32795deae9b/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:14eda32795deae9b/view"
   },
   {
     "signal_id": "inbound:519ed33acb4a75fd",
@@ -925,7 +982,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Windermere HQ \u00b7 free_trial \u00b7 owner Priya Shah \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Windermere HQ \u00b7 free_trial \u00b7 owner Priya Shah \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:519ed33acb4a75fd/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:519ed33acb4a75fd/view"
   },
   {
     "signal_id": "inbound:681a1adb16f0e661",
@@ -941,7 +999,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Xu Cloud \u00b7 free_trial \u00b7 owner Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Xu Cloud \u00b7 free_trial \u00b7 owner Camila Ruiz \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:681a1adb16f0e661/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:681a1adb16f0e661/view"
   },
   {
     "signal_id": "partner:f5eb547fd13c998f",
@@ -957,7 +1016,8 @@
     "recommended_next_step": "Open an account-save review with the CSM and AE; do not send to cold outbound.",
     "account_status": "paying_customer",
     "routing_destination": "account_save_alert",
-    "text": "[P1] Yellowfin Health \u00b7 partner_risk_finding \u00b7 owner Riley Nguyen / Jonah Ellis \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Yellowfin Health \u00b7 partner_risk_finding \u00b7 owner Riley Nguyen / Jonah Ellis \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:f5eb547fd13c998f/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-partner:f5eb547fd13c998f/view"
   },
   {
     "signal_id": "inbound:c1ccb82ea36c6fff",
@@ -973,7 +1033,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "open_opportunity",
     "routing_destination": "open_opportunity_routing",
-    "text": "[P1] Youngblood Labs \u00b7 free_cloud_security_check \u00b7 owner Ben Okonkwo \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Youngblood Labs \u00b7 free_cloud_security_check \u00b7 owner Ben Okonkwo \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:c1ccb82ea36c6fff/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:c1ccb82ea36c6fff/view"
   },
   {
     "signal_id": "inbound:7c98373424344357",
@@ -989,7 +1050,8 @@
     "recommended_next_step": "Call the trial or security-check contact today and book a working session.",
     "account_status": "net_new_prospect",
     "routing_destination": "net_new_routing",
-    "text": "[P1] Zincworks \u00b7 free_cloud_security_check \u00b7 owner Sofia Patel \u00b7 SLA 2026-12-22T17:00:00-06:00"
+    "text": "[P1] Zincworks \u00b7 free_cloud_security_check \u00b7 owner Sofia Patel \u00b7 SLA 2026-12-22T17:00:00-06:00 \u00b7 task https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:7c98373424344357/view",
+    "salesforce_task_url": "https://wardline.example.my.salesforce.com/lightning/r/Task/dry-run-inbound:7c98373424344357/view"
   },
   {
     "signal_id": "partner:3c79ed7f063292c3",
@@ -999,7 +1061,7 @@
     "canonical_account": "Aperture Pay",
     "canonical_domain": "aperture.net",
     "signal_type": "partner_risk_finding",
-    "cloud_provider": "unknown",
+    "cloud_provider": NaN,
     "icp_tier": "ICP",
     "sla_deadline": "2026-12-23T09:00:00-06:00",
     "recommended_next_step": "Open an account-save review with the CSM and AE; do not send to cold outbound.",
@@ -1015,7 +1077,7 @@
     "canonical_account": "Aperture Pay",
     "canonical_domain": "aperture.net",
     "signal_type": "high_usage_spike",
-    "cloud_provider": "unknown",
+    "cloud_provider": NaN,
     "icp_tier": "ICP",
     "sla_deadline": "2026-12-23T09:00:00-06:00",
     "recommended_next_step": "Review sustained high scan volume with the CSM and AE for expansion or coverage risk.",
@@ -1623,7 +1685,7 @@
     "canonical_account": "Thornfield Pay",
     "canonical_domain": "thornfield.com",
     "signal_type": "high_usage_spike",
-    "cloud_provider": "unknown",
+    "cloud_provider": NaN,
     "icp_tier": "ICP",
     "sla_deadline": "2026-12-23T09:00:00-06:00",
     "recommended_next_step": "Review sustained high scan volume with the CSM and AE for expansion or coverage risk.",

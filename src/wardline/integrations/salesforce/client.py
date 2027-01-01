@@ -11,6 +11,7 @@ import time
 import xml.etree.ElementTree as ET
 from collections.abc import Callable
 from typing import Any
+from urllib.parse import quote
 from xml.sax.saxutils import escape
 
 import httpx
@@ -71,6 +72,10 @@ class SalesforceClient:
     @property
     def writes_enabled(self) -> bool:
         return self._allow_writes
+
+    @property
+    def instance_url(self) -> str:
+        return self._instance_url
 
     def login(self) -> None:
         if not self._username or not self._password:
@@ -139,6 +144,58 @@ class SalesforceClient:
     def update_account(self, account_id: str, fields: dict[str, Any]) -> None:
         self._ensure_writes_allowed("update_account")
         self._request("PATCH", f"/sobjects/Account/{account_id}", json=fields)
+
+    def query(self, soql: str) -> list[dict[str, Any]]:
+        data = self._request("GET", "/query", params={"q": soql})
+        return list(data.get("records") or [])
+
+    def get_account_by_domain(self, domain: str) -> dict[str, Any] | None:
+        safe = domain.replace(chr(39), "")
+        soql = (
+            "SELECT Id, Name, Website, Company_Key__c FROM Account "
+            f"WHERE Website = '{safe}' OR Website = 'https://{safe}' OR Website = 'http://{safe}' "
+            "LIMIT 1"
+        )
+        records = self.query(soql)
+        return records[0] if records else None
+
+    def get_task_by_signal_key(self, signal_key: str) -> dict[str, Any] | None:
+        safe = signal_key.replace(chr(39), "")
+        soql = (
+            "SELECT Id, Subject, Description, ActivityDate, Priority, Status, WhatId, OwnerId, "
+            "Wardline_Signal_Key__c "
+            f"FROM Task WHERE Wardline_Signal_Key__c = '{safe}' LIMIT 1"
+        )
+        records = self.query(soql)
+        return records[0] if records else None
+
+    def get_task(self, task_id: str) -> dict[str, Any]:
+        return self._request(
+            "GET",
+            f"/sobjects/Task/{task_id}",
+            params={
+                "fields": "Id,Subject,Description,ActivityDate,Priority,Status,WhatId,OwnerId,Wardline_Signal_Key__c"
+            },
+        )
+
+    def upsert_task(self, signal_key: str, fields: dict[str, Any]) -> dict[str, Any]:
+        self._ensure_writes_allowed("upsert_task")
+        encoded = quote(signal_key, safe="")
+        path = f"/sobjects/Task/Wardline_Signal_Key__c/{encoded}"
+        body = {key: value for key, value in fields.items() if key != "Wardline_Signal_Key__c"}
+        self._request("PATCH", path, json=body)
+        found = self.get_task_by_signal_key(signal_key)
+        if not found:
+            raise SalesforceNotFoundError(f"Task {signal_key} was not found after upsert.")
+        return found
+
+    def list_open_wardline_tasks(self) -> list[dict[str, Any]]:
+        soql = (
+            "SELECT Id, Subject, Description, ActivityDate, Priority, Status, WhatId, OwnerId, "
+            "Wardline_Signal_Key__c FROM Task "
+            "WHERE Wardline_Signal_Key__c != null AND Status != 'Completed'"
+        )
+        return self.query(soql)
 
     def _ensure_writes_allowed(self, operation: str) -> None:
         if not self._allow_writes:
