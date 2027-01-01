@@ -1,7 +1,7 @@
 # Wardline GTM Engineering Portfolio
 
 ![CI](https://github.com/FrannyBrave/wardline-gtm-engineering/actions/workflows/ci.yml/badge.svg)
-![Tests](https://img.shields.io/badge/tests-122%20passed-brightgreen)
+![Tests](https://img.shields.io/badge/tests-135%20passed-brightgreen)
 ![Python](https://img.shields.io/badge/python-3.12-blue)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
@@ -112,7 +112,7 @@ What broke and how I fixed it:
 
 - **Problem:** Sales, revenue operations (RevOps), marketing, and customer success teams can't agree on their numbers when HubSpot and Salesforce overwrite each other, billing changes never reach the CRM, and usage and support data sit in separate tools.
 - **User:** RevOps, SDRs, BDRs, and the sales managers who assign accounts. Account executives use the reconciled records, and customer success managers use the health scores.
-- **First version:** Four Python pipelines that clean outbound prospect lists, route buying and usage signals to an owner, reconcile CRM and billing records, and score customer health. The repo has 122 automated tests, and there's a [live Streamlit demo](https://wardline-gtm-portfolio.streamlit.app).
+- **First version:** Four Python pipelines that clean outbound prospect lists, route buying and usage signals to an owner, reconcile CRM and billing records, and score customer health. The repo has 135 automated tests, and there's a [live Streamlit demo](https://wardline-gtm-portfolio.streamlit.app).
 - **Key decision:** CRM corrections are written as a dry-run list of field-by-field changes, and each one needs a person's approval before it can be sent to HubSpot or Salesforce. In the scenario this project is based on, the two CRMs kept overwriting each other, so another automatic sync would have made that worse. Reviewing changes takes longer, but RevOps can reject a bad one before it reaches either CRM.
 - **Data:** All source data is synthetic, generated with a fixed seed for a fictional cloud security company with 160 paying customers. Enrichment, email verification, and Slack alerts are simulated.
 - **Architecture:** Four Python pipelines read the raw data and write their results to files and DuckDB. Quality gates check the output files, and the Streamlit demo displays the DuckDB tables for review.
@@ -179,7 +179,7 @@ data/processed/        Pipeline CSVs and JSON payloads
 data/reference/        Canonical domain alias map
 data/wardline.duckdb   Local warehouse, rebuilt by the scripts
 data/state/            Durable approvals, sync log, follow-up state, and run history
-docs/                  Company brief, data dictionary, milestone notes, sandbox run
+docs/                  Company brief, data dictionary, milestone notes, sandbox run, runbook
 docs/screenshots/      Screenshots and a short GIF of the Streamlit demo
 app.py                 Streamlit demo over the DuckDB warehouse
 tests/                 Milestone 0, Builds 1 through 4, quality gates, webhook checks, MCP tools, Apollo adapter, and sandbox run
@@ -198,7 +198,7 @@ python3 scripts/run_quality_gates.py
 python3 -m pytest -q
 ```
 
-`pytest` builds the DuckDB warehouse if it is missing, so a fresh clone can run tests without a separate generate step. After a full run, pytest should report 122 passed. The quality gate script writes `data/processed/quality_report.json` and exits with a nonzero code if any gate fails.
+`pytest` builds the DuckDB warehouse if it is missing, so a fresh clone can run tests without a separate generate step. After a full run, pytest should report 135 passed. The quality gate script writes `data/processed/quality_report.json` and exits with a nonzero code if any gate fails.
 
 Copy `.env.example` to `.env` only if you later add a live key. The pipelines stay on mocks when those names are empty.
 
@@ -213,7 +213,7 @@ python3 -m pip install -r requirements.txt
 python3 -m streamlit run app.py
 ```
 
-The app reads the DuckDB warehouse. On first load it generates the synthetic pack if the warehouse is missing, then caches it. No keys are required. Each tab starts with a plain-English caption. Approve and Reject on the CRM tab write an append-only local log. Demo mode never sends a patch to HubSpot or Salesforce. The Quality tab shows the named gates and whether each one passed. The Daily runs tab shows run history. If the local state store is empty, it uses the bundled dry-run example.
+The app reads the DuckDB warehouse. On first load it generates the synthetic pack if the warehouse is missing, then caches it. No keys are required. Each tab starts with a plain-English caption. Approve and Reject on the CRM tab write an append-only local log. Demo mode never sends a patch to HubSpot or Salesforce. The Quality tab shows the named day 0 gates and whether each one passed. The Daily runs tab shows run history. The System health tab shows the latest health checks and a runbook link. If the local state store is empty, those tabs use the bundled dry-run examples.
 
 To deploy on Streamlit Community Cloud, point the app at this repo and `app.py`. Leave secrets empty. The live demo URL is at the top of this README.
 
@@ -392,7 +392,7 @@ Example questions:
 
 ## Daily run
 
-The daily job keeps the four pipelines running on fresh synthetic data. Day 0 is the Dec 22, 2026 snapshot. Each later day adds a small seeded batch: new inbound leads, usage events, a partner file for that date, a few Stripe and Salesforce drifts, and a few new tickets.
+The daily job keeps the four pipelines running on fresh synthetic data. Day 0 is the Dec 22, 2026 snapshot. Each later day adds a small seeded batch: new inbound leads, usage events, a partner file for that date, a few Stripe and Salesforce drifts, and a few new tickets. Day 0 quality gates still use the fixed synthetic totals. Later days use invariant checks and the any-day health checks.
 
 Approvals, the sync log, follow-up task state, watermarks, and run history live in `data/state/wardline_state.duckdb`. Regenerating the warehouse does not delete that file.
 
@@ -417,6 +417,20 @@ python3 scripts/run_daily.py --as-of 2026-12-23 --dry-run
 
 Run history is stored in the state store. The Streamlit Daily runs tab reads that store, or the bundled dry-run file `data/processed/daily_runs_demo.json` when the store is empty.
 
+## Monitoring and runbook
+
+Each daily run records the run ID, status, duration, row counts, alerts, patches, and error details in the state store. After the run, health checks look at freshness, row-count change, CRM match rate, stale approvals, overdue follow-up tasks, and sync failure rate. Thresholds are in `data/reference/health_checks.yaml`.
+
+If a run fails, a check hits a fail line, or there is no successful run in 26 hours, Wardline writes one alert. Slack is used only when `SLACK_WEBHOOK_URL` or `SLACK_BOT_TOKEN` is set. Otherwise the alert goes to `data/processed/health_alerts.jsonl` and the job summary. The same problem does not alert on every run. A recovery message is sent when it clears.
+
+```bash
+python3 scripts/run_daily.py --as-of 2026-12-22 --dry-run
+python3 scripts/run_health_checks.py --as-of 2026-12-22
+python3 scripts/simulate_failure.py --simulate-failure missing-day-file
+```
+
+The simulate script uses a temp workspace. It prints the alert and the runbook link. The runbook is [docs/runbook.md](docs/runbook.md). The Streamlit System health tab shows the latest checks. If the state store is empty, it uses `data/processed/system_health_demo.json`.
+
 ## Quality gates
 
 After Builds 1 through 4, run:
@@ -425,7 +439,7 @@ After Builds 1 through 4, run:
 python3 scripts/run_quality_gates.py
 ```
 
-The script checks the headline numbers from the synthetic seed-42 pack. Build 1 must keep 520 rows in, 216 verified buyers, 96 accounts, 0 BDR collisions, and a reason code on every decision. Build 2 must account for 368 of 368 source units and send 0 paying customers to a BDR. Build 3 must keep 268 dry-run patches, $8,264,000 Trustworthy ARR, and 32 drifted accounts. Build 4 must score 160 customers, report $1,139,000 True ARR at Risk, and match Build 3 with 0 ARR mismatches.
+These gates are for day 0 only. They check the headline numbers from the synthetic seed-42 pack. Build 1 must keep 520 rows in, 216 verified buyers, 96 accounts, 0 BDR collisions, and a reason code on every decision. Build 2 must account for 368 of 368 source units and send 0 paying customers to a BDR. Build 3 must keep 268 dry-run patches, $8,264,000 Trustworthy ARR, and 32 drifted accounts. Build 4 must score 160 customers, report $1,139,000 True ARR at Risk, and match Build 3 with 0 ARR mismatches. Later daily runs use invariant checks and the health checks in the monitoring section.
 
 CI runs the same gates after the four builds and before pytest. The Streamlit Quality tab shows the same pass or fail table. All of this stays offline.
 

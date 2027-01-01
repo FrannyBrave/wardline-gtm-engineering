@@ -29,6 +29,7 @@ from wardline.demo import (
     record_approval,
     routed_signals,
     stale_patches,
+    system_health_report,
     trustworthy_arr,
 )
 from wardline.followup import attach_followup_status
@@ -144,11 +145,15 @@ VIEW_CAPTIONS = {
     ),
     "quality": (
         "A pipeline is only useful if the headline numbers stay honest. "
-        "This screen shows the named checks on the latest outputs and whether each check passed."
+        "This screen shows the named day 0 checks on the latest outputs and whether each check passed. Those day 0 checks use the fixed synthetic totals."
     ),
     "daily": (
         "A GTM team needs the pipelines to run on fresh data without repeating yesterday's work. "
         "This screen shows each daily run and how many records were new versus skipped."
+    ),
+    "system": (
+        "A silent pipeline failure is easy to miss. "
+        "This screen shows the latest health checks, whether each one passed, and the runbook section to open if it did not."
     ),
 }
 MONEY_GATES = {"build3_trustworthy_arr", "build4_true_arr_at_risk"}
@@ -913,6 +918,10 @@ def render_daily() -> None:
             "Errors": runs["errors"].fillna(""),
         }
     )
+    if "duration_seconds" in runs.columns:
+        history.insert(3, "Duration seconds", runs["duration_seconds"])
+    if "rows_in" in runs.columns:
+        history.insert(4, "Rows in", runs["rows_in"])
     st.subheader("Run history")
     st.dataframe(history, width="stretch", hide_index=True)
     if stats.empty:
@@ -936,6 +945,45 @@ def render_daily() -> None:
     st.dataframe(table, width="stretch", hide_index=True)
 
 
+def render_system_health() -> None:
+    render_view_caption("system")
+    st.caption(
+        "How to read this: Pass means the check is inside its window. "
+        "Warn means someone should look today. Fail means the daily job should stop and the runbook link is the next step. "
+        "These checks work on any day. The Quality tab still shows the day 0 fixed synthetic totals."
+    )
+    report, source = system_health_report()
+    if source == "bundled":
+        st.caption("The local state store is empty, so this view shows the bundled health example.")
+    elif source == "empty":
+        st.info("No health checks yet. Run python3 scripts/run_daily.py --as-of 2026-12-22 to record one.")
+        return
+    checks = report.get("checks") or []
+    cols = st.columns(3)
+    cols[0].metric("Fail", int(report.get("fail_count") or 0))
+    cols[1].metric("Warn", int(report.get("warn_count") or 0))
+    cols[2].metric("Result", "Pass" if report.get("passed", True) else "Fail")
+    if report.get("run_id"):
+        st.caption(f"Latest run ID: {report['run_id']}")
+    rows = [
+        {
+            "Check": str(check.get("name") or check.get("check_name") or ""),
+            "Result": str(check.get("status") or "").capitalize(),
+            "Detail": str(check.get("detail") or ""),
+            "Runbook": str(check.get("runbook") or ""),
+        }
+        for check in checks
+    ]
+    st.dataframe(
+        rows,
+        width="stretch",
+        hide_index=True,
+        column_config={
+            "Runbook": st.column_config.LinkColumn("Runbook", display_text="Open runbook section"),
+        },
+    )
+
+
 def main() -> None:
     render_sidebar()
     st.title("Wardline GTM Engine")
@@ -944,7 +992,7 @@ def main() -> None:
         "No HubSpot, Salesforce, or Apollo keys are required."
     )
     db_path = load_warehouse()
-    overview, outbound, signals, patches, health, quality, daily = st.tabs(
+    overview, outbound, signals, patches, health, quality, daily, system = st.tabs(
         [
             "Overview",
             "Outbound funnel",
@@ -953,6 +1001,7 @@ def main() -> None:
             "Churn health",
             "Quality",
             "Daily runs",
+            "System health",
         ]
     )
     with overview:
@@ -969,6 +1018,8 @@ def main() -> None:
         render_quality()
     with daily:
         render_daily()
+    with system:
+        render_system_health()
 
 
 if __name__ == "__main__":

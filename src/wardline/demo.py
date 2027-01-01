@@ -507,6 +507,42 @@ def daily_run_history(
     return pd.DataFrame(), pd.DataFrame(), "empty"
 
 
+def system_health_report(
+    state_path: Path | None = None,
+    demo_path: Path | None = None,
+) -> tuple[dict, str]:
+    """Return the latest health checks. Fall back to bundled example data."""
+    from wardline.config import HEALTH_DEMO_PATH, STATE_DB_PATH
+    from wardline.health import load_health_config, runbook_link
+    from wardline.state import read_health_checks
+
+    state_path = Path(state_path or STATE_DB_PATH)
+    demo_path = Path(demo_path or HEALTH_DEMO_PATH)
+    checks = read_health_checks(state_path)
+    config = load_health_config()
+    if not checks.empty:
+        rows = checks.to_dict(orient="records")
+        for row in rows:
+            row["runbook"] = runbook_link(config, str(row.get("runbook_anchor") or ""))
+        fail_count = sum(1 for row in rows if str(row.get("status")) == "fail")
+        warn_count = sum(1 for row in rows if str(row.get("status")) == "warn")
+        return {
+            "run_id": str(rows[0].get("run_id") or ""),
+            "checks": rows,
+            "fail_count": fail_count,
+            "warn_count": warn_count,
+            "passed": fail_count == 0,
+        }, "state"
+    if demo_path.exists():
+        payload = json.loads(demo_path.read_text(encoding="utf-8"))
+        rows = list(payload.get("checks") or [])
+        for row in rows:
+            row["runbook"] = runbook_link(config, str(row.get("runbook_anchor") or ""))
+        payload["checks"] = rows
+        return payload, "bundled"
+    return {"checks": [], "fail_count": 0, "warn_count": 0, "passed": True}, "empty"
+
+
 def stale_patches(db_path: Path = DUCKDB_PATH) -> pd.DataFrame:
     patches = patch_plan(db_path)
     if patches.empty:

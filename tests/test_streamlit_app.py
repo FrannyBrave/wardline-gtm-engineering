@@ -36,5 +36,6 @@ def test_streamlit_app_renders_every_tab_with_caption() -> None:
         "Churn health",
         "Quality",
         "Daily runs",
+        "System health",
     ):
         assert name in tab_labels

@@ -157,5 +157,7 @@ def test_daily_workflow_yaml_has_cron_and_dispatch() -> None:
     assert "workflow_dispatch" in triggers
     assert "as_of" in triggers["workflow_dispatch"]["inputs"]
     text = path.read_text(encoding="utf-8")
-    assert "secrets." not in text
     assert "--dry-run" in text
+    assert "health_summary.md" in text
+    assert "daily-run-report" in text
+    assert "if: always()" in text

@@ -241,6 +241,7 @@ def run_quality_gates(
     failed = [gate for gate in gates if not gate["pass"]]
     return {
         "synthetic": True,
+        "scope": "day0_fixed_totals",
         "passed": not failed,
         "gate_count": len(gates),
         "failed_count": len(failed),
@@ -343,6 +344,7 @@ def run_daily_quality_gates(
     failed = [gate for gate in gates if not gate["pass"]]
     return {
         "synthetic": True,
+        "scope": "daily_invariants",
         "passed": not failed,
         "gate_count": len(gates),
         "failed_count": len(failed),
@@ -358,7 +360,13 @@ def write_quality_report(report: dict[str, Any], processed_dir: Path = PROCESSED
 
 
 def format_quality_report(report: dict[str, Any]) -> str:
-    lines = ["Wardline quality gates. Synthetic data only."]
+    scope = report.get("scope") or ""
+    if scope == "day0_fixed_totals":
+        lines = ["Wardline quality gates. Day 0 fixed synthetic totals. Synthetic data only."]
+    elif scope == "daily_invariants":
+        lines = ["Wardline daily quality gates. Invariant checks, not day 0 totals. Synthetic data only."]
+    else:
+        lines = ["Wardline quality gates. Synthetic data only."]
     for gate in report["gates"]:
         status = "PASS" if gate["pass"] else "FAIL"
         lines.append(

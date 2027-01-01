@@ -1,0 +1,72 @@
+{
+  "synthetic": true,
+  "note": "Bundled health check example for the Streamlit demo when the local state store is empty.",
+  "run_id": "82f41ea6-9c5b-42ac-b5ad-bc7482c7a54e",
+  "as_of": "2026-12-24",
+  "checked_at": "2027-01-01T06:49:23.440",
+  "passed": true,
+  "fail_count": 0,
+  "warn_count": 1,
+  "checks": [
+    {
+      "name": "data_freshness",
+      "status": "pass",
+      "severity": "fail",
+      "actual": {"last_success_hours": 0.1, "source_age_days": 0},
+      "warn_threshold": {"last_success_hours": 20, "source_age_days": 1},
+      "fail_threshold": {"last_success_hours": 26, "source_age_days": 2},
+      "detail": "last successful run 0.1 hours ago. newest source record 2026-12-24 is 0 day(s) before as-of.",
+      "runbook_anchor": "a-data-freshness-alert"
+    },
+    {
+      "name": "row_count_anomaly",
+      "status": "pass",
+      "severity": "fail",
+      "actual": {"rows_in": 2249, "trailing_average": 2231.0, "pct_change": 0.8},
+      "warn_threshold": 25,
+      "fail_threshold": 50,
+      "detail": "rows in 2249 versus trailing average 2231.0 (0.8% change)",
+      "runbook_anchor": "a-failed-daily-run"
+    },
+    {
+      "name": "crm_match_rate",
+      "status": "pass",
+      "severity": "fail",
+      "actual": 0.9625,
+      "warn_threshold": 0.9,
+      "fail_threshold": 0.7,
+      "detail": "CRM match rate 96.3%",
+      "runbook_anchor": "a-salesforce-or-hubspot-sync-failure"
+    },
+    {
+      "name": "stale_approval_count",
+      "status": "pass",
+      "severity": "fail",
+      "actual": 0,
+      "warn_threshold": 0,
+      "fail_threshold": 5,
+      "detail": "0 stale approvals",
+      "runbook_anchor": "a-stale-approval"
+    },
+    {
+      "name": "overdue_followup_count",
+      "status": "warn",
+      "severity": "fail",
+      "actual": 62,
+      "warn_threshold": 0,
+      "fail_threshold": 500,
+      "detail": "62 overdue follow-up tasks",
+      "runbook_anchor": "overdue-follow-up-tasks"
+    },
+    {
+      "name": "sync_failure_rate",
+      "status": "pass",
+      "severity": "fail",
+      "actual": 0,
+      "warn_threshold": 0.05,
+      "fail_threshold": 0.2,
+      "detail": "no CRM sync rows yet",
+      "runbook_anchor": "a-salesforce-or-hubspot-sync-failure"
+    }
+  ]
+}

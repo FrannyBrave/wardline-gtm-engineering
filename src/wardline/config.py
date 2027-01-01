@@ -13,6 +13,12 @@ STATE_DIR = DATA_DIR / "state"
 STATE_DB_PATH = STATE_DIR / "wardline_state.duckdb"
 DAILY_FEED_PATH = RAW_DIR / "daily_feed.json"
 DAILY_RUNS_DEMO_PATH = PROCESSED_DIR / "daily_runs_demo.json"
+HEALTH_CHECKS_PATH = REFERENCE_DIR / "health_checks.yaml"
+HEALTH_DEMO_PATH = PROCESSED_DIR / "system_health_demo.json"
+HEALTH_REPORT_PATH = PROCESSED_DIR / "health_report.json"
+HEALTH_SUMMARY_PATH = PROCESSED_DIR / "health_summary.md"
+HEALTH_ALERTS_PATH = PROCESSED_DIR / "health_alerts.jsonl"
+RUNBOOK_PATH = REPO_ROOT / "docs" / "runbook.md"
 
 SEED = 42
 AS_OF_DATE = date(2026, 12, 22)

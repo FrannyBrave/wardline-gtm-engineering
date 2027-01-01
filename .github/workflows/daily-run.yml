@@ -13,6 +13,9 @@ on:
 jobs:
   daily:
     runs-on: ubuntu-latest
+    env:
+      SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+      SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,16 +36,36 @@ jobs:
       - name: Run daily pipelines dry-run
         run: python scripts/run_daily.py --as-of "${{ steps.asof.outputs.as_of }}" --dry-run --summary-path data/processed/daily_run_summary.json
       - name: Write job summary
+        if: always()
         run: |
           echo "## Wardline daily run" >> "$GITHUB_STEP_SUMMARY"
           echo "" >> "$GITHUB_STEP_SUMMARY"
           echo "Synthetic data only. Dry-run. No CRM writes." >> "$GITHUB_STEP_SUMMARY"
           echo "" >> "$GITHUB_STEP_SUMMARY"
-          echo '```' >> "$GITHUB_STEP_SUMMARY"
-          python -c "import json; from pathlib import Path; print(Path('data/processed/daily_run_summary.json').read_text())" >> "$GITHUB_STEP_SUMMARY"
-          echo '```' >> "$GITHUB_STEP_SUMMARY"
-      - name: Upload run summary
+          if [ -f data/processed/health_summary.md ]; then
+            cat data/processed/health_summary.md >> "$GITHUB_STEP_SUMMARY"
+            echo "" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          if [ -f data/processed/health_alerts.jsonl ]; then
+            echo "### Local alerts" >> "$GITHUB_STEP_SUMMARY"
+            echo "" >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+            cat data/processed/health_alerts.jsonl >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+          fi
+          if [ -f data/processed/daily_run_summary.json ]; then
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+            python -c "import json; from pathlib import Path; print(Path('data/processed/daily_run_summary.json').read_text())" >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Upload run report
+        if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: daily-run-summary
-          path: data/processed/daily_run_summary.json
+          name: daily-run-report
+          path: |
+            data/processed/daily_run_summary.json
+            data/processed/health_report.json
+            data/processed/health_summary.md
+            data/processed/health_alerts.jsonl
+          if-no-files-found: warn

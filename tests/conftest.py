@@ -24,6 +24,7 @@ def offline_crm_defaults(monkeypatch) -> None:
         "WATERFALL_PROVIDERS",
         "WEBHOOK_HMAC_SECRET",
         "SLACK_WEBHOOK_URL",
+        "SLACK_BOT_TOKEN",
         "SANDBOX_MAX_WRITES",
         "SALESFORCE_DEFAULT_USER_ID",
     ):

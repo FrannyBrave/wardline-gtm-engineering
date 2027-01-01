@@ -25,6 +25,9 @@ data/processed/build1_enrichment_log.csv
 data/processed/sandbox_run_log.jsonl
 data/processed/build2_sla_escalations.json
 data/processed/daily_run_summary.json
+data/processed/health_report.json
+data/processed/health_summary.md
+data/processed/health_alerts.jsonl
 data/state/
 data/raw/daily_feed.json
 data/raw/partner_risk_20*.csv
