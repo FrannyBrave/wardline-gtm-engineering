@@ -8,11 +8,14 @@ import pandas as pd
 from pipelines.build2.alerts import slack_payload
 from pipelines.build2.run import run_build2
 from wardline.followup import (
+    SANDBOX_FALLBACK_NOTE,
     attach_followup_status,
     build_escalation_alerts,
     followup_status,
+    load_owner_map,
     overdue_tasks,
     plan_p1_tasks,
+    resolve_manager,
     resolve_owner_id,
     salesforce_task_fields,
 )
@@ -109,7 +112,10 @@ def test_p1_task_payload_has_required_fields() -> None:
     assert len(tasks) == 62
     sample = tasks.iloc[0]
     signal = p1[p1["signal_id"] == sample["signal_id"]].iloc[0]
-    assert sample["subject"] == f"P1: {signal['signal_type']} at {signal['canonical_account_name']}"
+    assert sample["subject"] == (
+        f"P1: {signal['signal_type']} at {signal['canonical_account_name']} (rep: {signal['owner']})"
+    )
+    assert sample["description"].startswith("Assigned rep:")
     assert "Why it routed:" in sample["description"]
     assert "Signal details:" in sample["description"]
     assert "Expected action:" in sample["description"]
@@ -144,6 +150,68 @@ def test_owner_falls_back_to_sandbox_user_when_unmapped() -> None:
     )
     assert combined_id == "005MARCUS"
     assert combined_source == "mapped"
+
+
+def test_task_subject_and_description_keep_rep_when_fallback_used() -> None:
+    routed = pd.read_csv(PROCESSED / "build2_routed_signals.csv")
+    tasks = plan_p1_tasks(routed, raw_dir=RAW, reference_dir=REFERENCE, default_user_id="005SANDBOX")
+    assert not tasks.empty
+    assert set(tasks["owner_source"]) == {"fallback"}
+    sample = tasks.iloc[0]
+    owner = str(sample["owner"])
+    owner_map = load_owner_map(REFERENCE)
+    role = owner_map["owners"][owner]["role"]
+    assert sample["subject"].endswith(f"(rep: {owner})")
+    assert sample["description"].startswith(f"Assigned rep: {owner}, {role}.")
+    assert SANDBOX_FALLBACK_NOTE in sample["description"]
+    assert sample["description"].splitlines()[0].startswith("Assigned rep:")
+
+
+def test_task_subject_and_description_omit_sandbox_note_when_mapped() -> None:
+    routed = pd.read_csv(PROCESSED / "build2_routed_signals.csv")
+    owner_map = load_owner_map(REFERENCE)
+    mapped = {
+        "default_manager_channel": owner_map["default_manager_channel"],
+        "owners": {
+            name: {**entry, "salesforce_user_id": "005MAPPEDUSER001"}
+            for name, entry in owner_map["owners"].items()
+        },
+    }
+    tasks = plan_p1_tasks(
+        routed,
+        raw_dir=RAW,
+        reference_dir=REFERENCE,
+        default_user_id="005SANDBOX",
+        owner_map=mapped,
+    )
+    assert not tasks.empty
+    assert set(tasks["owner_source"]) == {"mapped"}
+    sample = tasks.iloc[0]
+    owner = str(sample["owner"])
+    role = mapped["owners"][owner]["role"]
+    assert sample["subject"] == (
+        f"P1: {sample['signal_type']} at {sample['canonical_account_name']} (rep: {owner})"
+    )
+    assert sample["description"].startswith(f"Assigned rep: {owner}, {role}.")
+    assert SANDBOX_FALLBACK_NOTE not in sample["description"]
+    assert sample["owner_id"] == "005MAPPEDUSER001"
+
+
+def test_every_owner_in_the_data_appears_in_the_map() -> None:
+    routed = pd.read_csv(PROCESSED / "build2_routed_signals.csv")
+    owner_map = load_owner_map(REFERENCE)
+    mapped_names = set(owner_map["owners"])
+    data_owners = {str(value).strip() for value in routed["owner"].dropna() if str(value).strip()}
+    missing = sorted(data_owners - mapped_names)
+    assert missing == []
+    for name in sorted(data_owners):
+        entry = owner_map["owners"][name]
+        assert entry["role"]
+        assert entry["manager"]
+        assert entry["salesforce_user_id"] == ""
+        manager, channel = resolve_manager(name, owner_map)
+        assert manager == entry["manager"]
+        assert channel == entry["manager_channel"]
 
 
 def test_task_sync_dry_run_does_not_write(tmp_path: Path) -> None:
@@ -264,6 +332,8 @@ def test_streamlit_followup_status_uses_dry_run_tasks() -> None:
     other = view[view["priority"] != "P1"]
     assert set(p1["followup_status"]) == {"open"}
     assert set(other["followup_status"]) == {""}
+    assert set(p1["followup_rep"]) == set(p1["owner"])
+    assert set(other["followup_rep"]) == {""}
     overdue_view = attach_followup_status(routed, tasks, as_of="2026-12-23")
     assert set(overdue_view.loc[overdue_view["priority"] == "P1", "followup_status"]) == {"overdue"}
 
