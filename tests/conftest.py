@@ -25,6 +25,7 @@ def offline_crm_defaults(monkeypatch) -> None:
         "WEBHOOK_HMAC_SECRET",
         "SLACK_WEBHOOK_URL",
         "SANDBOX_MAX_WRITES",
+        "SALESFORCE_DEFAULT_USER_ID",
     ):
         monkeypatch.setenv(name, "")
     monkeypatch.setenv("HUBSPOT_ALLOW_WRITES", "false")

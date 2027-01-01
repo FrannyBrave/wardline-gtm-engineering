@@ -34,7 +34,7 @@ What it does:
 2. Resolve every signal to a canonical account using Build 1 domain aliases
 3. Score priority (`P1`/`P2`/`P3`) and route with deterministic `signal_id` keys
 4. Send customer expansion and partner-risk spikes to AE/CSM, never to cold BDR outbound
-5. Write routed signals, Slack alert payloads, and a suppression log
+5. Write routed signals, Slack alert payloads, a suppression log, and a dry-run Salesforce Task for each P1 signal
 
 ## Build 3 — CRM and revenue reconciliation
 

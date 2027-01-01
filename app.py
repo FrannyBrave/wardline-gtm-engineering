@@ -14,11 +14,12 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT))
 
-from wardline.config import DUCKDB_PATH
+from wardline.config import AS_OF_DATE, DUCKDB_PATH
 from wardline.demo import (
     account_names,
     approval_log,
     customer_health,
+    followup_tasks,
     funnel_stages,
     outbound_funnel,
     patch_plan,
@@ -28,6 +29,7 @@ from wardline.demo import (
     routed_signals,
     trustworthy_arr,
 )
+from wardline.followup import attach_followup_status
 from wardline.quality import run_quality_gates
 
 NAVY = "#0F4C5C"
@@ -192,6 +194,11 @@ def cached_funnel_stages() -> list[dict]:
 @st.cache_data
 def cached_signals(db_path: str):
     return routed_signals(Path(db_path))
+
+
+@st.cache_data
+def cached_followup_tasks(db_path: str):
+    return followup_tasks(Path(db_path))
 
 
 @st.cache_data
@@ -398,9 +405,11 @@ def render_signals(db_path: str) -> None:
     st.caption(
         "How to read this: each row is one buying signal. "
         "Owner and SLA say who acts and by when. "
+        "Follow-up status is the dry-run Salesforce task for each P1 signal. "
         "Why it routed there is the rule that kept a customer out of cold outbound."
     )
     signals = cached_signals(db_path).copy()
+    signals = attach_followup_status(signals, cached_followup_tasks(db_path), as_of=AS_OF_DATE)
     signals["Destination"] = signals["routing_destination"].map(lambda value: label(DESTINATION_LABELS, value))
     signals["Owner role"] = signals["owner_role"].map(lambda value: label(ROLE_LABELS, value))
     signals["Signal"] = signals["signal_type"].map(lambda value: label(SIGNAL_LABELS, value))
@@ -447,6 +456,7 @@ def render_signals(db_path: str) -> None:
             "Owner": view["owner"],
             "Owner role": view["Owner role"],
             "SLA": pd.to_datetime(view["sla_deadline"], errors="coerce"),
+            "Follow-up status": view["followup_status"].replace("", "n/a"),
             "Destination": view["Destination"],
             "Why it routed": view["why_routed"].map(_readable_why),
         }

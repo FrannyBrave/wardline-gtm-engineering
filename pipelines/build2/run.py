@@ -29,6 +29,7 @@ from pipelines.build2.route import (
 )
 from pipelines.build2.warehouse import load_build2_into_duckdb
 from wardline.config import DUCKDB_PATH, PROCESSED_DIR, RAW_DIR, REFERENCE_DIR
+from wardline.followup import FOLLOWUP_TASKS_NAME, plan_p1_tasks, write_followup_tasks
 
 ROUTED_COLUMNS = [
     "signal_id",
@@ -134,7 +135,9 @@ def run_build2(
     routed_out = routed[ROUTED_COLUMNS] if not routed.empty else pd.DataFrame(columns=ROUTED_COLUMNS)
     routed_out.to_csv(processed_dir / "build2_routed_signals.csv", index=False)
     suppressed.to_csv(processed_dir / "build2_suppression_log.csv", index=False)
-    alerts = build_slack_alerts(routed_out)
+    followup_tasks = plan_p1_tasks(routed_out, raw_dir=raw_dir, reference_dir=reference_dir)
+    write_followup_tasks(processed_dir / FOLLOWUP_TASKS_NAME, followup_tasks)
+    alerts = build_slack_alerts(routed_out, followup_tasks)
     write_slack_alerts(processed_dir / "build2_slack_alerts.json", alerts)
 
     if load_warehouse:
@@ -159,6 +162,7 @@ def run_build2(
         "unaccounted_source_units": int(len(expected - accounted)),
         "owner_collisions": owner_collision_count(routed_out),
         "slack_alerts": int(len(alerts)),
+        "p1_followup_tasks": int(len(followup_tasks)),
         "invalid_slack_alerts": int(sum(1 for alert in alerts if not alert_is_valid(alert))),
         "duplicate_signal_ids": int(routed_out["signal_id"].duplicated().sum()) if not routed_out.empty else 0,
         "by_source": routed_out["source_system"].value_counts().to_dict() if not routed_out.empty else {},
@@ -187,6 +191,7 @@ def print_summary(summary: dict) -> None:
     print(f"  Routed signals:                   {summary['routed_signals']}")
     print(f"  Suppression / log rows:           {summary['suppressed_rows']}")
     print(f"  Slack alerts:                     {summary['slack_alerts']}")
+    print(f"  P1 follow-up tasks:               {summary['p1_followup_tasks']}")
     print(f"  Source units accounted:           {summary['accounted_source_units']} / {summary['source_units']}")
     print(f"  Unaccounted source units:         {summary['unaccounted_source_units']}")
     print(f"  Owner collisions:                 {summary['owner_collisions']}")

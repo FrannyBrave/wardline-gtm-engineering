@@ -56,6 +56,8 @@ def test_writes_are_refused_by_default() -> None:
     client = make_client(handler)
     with pytest.raises(SalesforceWritesDisabledError):
         client.upsert_account("maple", {"Plan_Tier__c": "Growth"})
+    with pytest.raises(SalesforceWritesDisabledError):
+        client.upsert_task("inbound:abc", {"Subject": "P1: free_trial at Maple"})
     client.close()
 
 
@@ -126,3 +128,40 @@ def test_upsert_patches_external_id_then_reads_back() -> None:
     client.close()
     assert record["Id"] == "001maple"
     assert any(item.startswith("PATCH ") and item.endswith("/sobjects/Account/Company_Key__c/maple") for item in methods)
+
+
+def test_upsert_task_patches_external_id_then_reads_back() -> None:
+    methods: list[str] = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        methods.append(f"{request.method} {request.url.path}")
+        if request.url.path.endswith("/Soap/u/59.0"):
+            return httpx.Response(200, text=LOGIN_XML)
+        if request.method == "PATCH":
+            body = request.content.decode("utf-8")
+            assert "Wardline_Signal_Key__c" not in body
+            return httpx.Response(204)
+        if request.url.path.endswith("/query"):
+            return httpx.Response(
+                200,
+                json={
+                    "records": [
+                        {
+                            "Id": "00Tmaple",
+                            "Subject": "P1: free_trial at Maple",
+                            "Wardline_Signal_Key__c": "inbound:abc",
+                            "Status": "Not Started",
+                        }
+                    ]
+                },
+            )
+        raise AssertionError(f"unexpected {request.method} {request.url.path}")
+
+    client = make_client(handler, allow_writes=True)
+    record = client.upsert_task(
+        "inbound:abc",
+        {"Subject": "P1: free_trial at Maple", "Wardline_Signal_Key__c": "inbound:abc", "Priority": "High"},
+    )
+    client.close()
+    assert record["Id"] == "00Tmaple"
+    assert any("Wardline_Signal_Key__c" in item for item in methods)

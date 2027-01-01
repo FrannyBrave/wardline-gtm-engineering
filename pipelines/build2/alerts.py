@@ -29,9 +29,17 @@ CHANNEL_BY_DESTINATION = {
 }
 
 
-def slack_payload(signal: dict) -> dict:
+def slack_payload(signal: dict, task: dict | None = None) -> dict:
     destination = str(signal.get("routing_destination") or "")
-    return {
+    task_url = str((task or {}).get("salesforce_task_url") or "").strip()
+    text = (
+        f"[{signal.get('priority')}] {signal.get('canonical_account_name')} · "
+        f"{signal.get('signal_type')} · owner {signal.get('owner')} · "
+        f"SLA {signal.get('sla_deadline')}"
+    )
+    if task_url:
+        text = f"{text} · task {task_url}"
+    payload = {
         "signal_id": signal.get("signal_id"),
         "channel": CHANNEL_BY_DESTINATION.get(destination, "#gtm-speed-to-lead"),
         "recipient": signal.get("owner"),
@@ -45,18 +53,24 @@ def slack_payload(signal: dict) -> dict:
         "recommended_next_step": signal.get("recommended_next_step"),
         "account_status": signal.get("account_status"),
         "routing_destination": destination,
-        "text": (
-            f"[{signal.get('priority')}] {signal.get('canonical_account_name')} · "
-            f"{signal.get('signal_type')} · owner {signal.get('owner')} · "
-            f"SLA {signal.get('sla_deadline')}"
-        ),
+        "text": text,
     }
+    if task_url:
+        payload["salesforce_task_url"] = task_url
+    return payload
 
 
-def build_slack_alerts(routed: pd.DataFrame) -> list[dict]:
+def build_slack_alerts(routed: pd.DataFrame, tasks: pd.DataFrame | None = None) -> list[dict]:
     if routed.empty:
         return []
-    alerts = [slack_payload(row) for row in routed.to_dict(orient="records")]
+    lookup = {}
+    if tasks is not None and not tasks.empty:
+        for row in tasks.to_dict(orient="records"):
+            lookup[str(row.get("signal_id") or "")] = row
+    alerts = [
+        slack_payload(row, lookup.get(str(row.get("signal_id") or "")))
+        for row in routed.to_dict(orient="records")
+    ]
     alerts.sort(key=lambda item: (str(item["priority"]), str(item["canonical_domain"]), str(item["signal_id"])))
     return alerts
 

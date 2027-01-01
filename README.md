@@ -1,7 +1,7 @@
 # Wardline GTM Engineering Portfolio
 
 ![CI](https://github.com/FrannyBrave/wardline-gtm-engineering/actions/workflows/ci.yml/badge.svg)
-![Tests](https://img.shields.io/badge/tests-96%20passed-brightgreen)
+![Tests](https://img.shields.io/badge/tests-106%20passed-brightgreen)
 ![Python](https://img.shields.io/badge/python-3.12-blue)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
@@ -81,7 +81,7 @@ What broke and how I fixed it:
 
 - RevOps runs Build 1 before a BDR sequence starts. The output is a verified buyer list, plus a drop log that shows why each rejected row left the funnel.
 - The SDR lead uses Build 1 as well. One owner per canonical account is the check that two reps will not pitch the same company.
-- RevOps or the SDR lead runs Build 2 when a trial, usage spike, or partner risk file arrives. The route names the owner, the SLA, and why that signal went there.
+- RevOps or the SDR lead runs Build 2 when a trial, usage spike, or partner risk file arrives. The route names the owner, the SLA, and why that signal went there. Each P1 signal can become a Salesforce Task in the owner's queue. A missed SLA is flagged to the owner's manager.
 - RevOps runs Build 3 before a forecast or board pack. The dry-run patch plan shows which CRM field to trust, and the ARR table shows where Stripe and Salesforce drifted.
 - CS runs Build 4 in the weekly health review. Red accounts come with the drivers behind the score, so a CSM can pick a save play before renewal.
 
@@ -112,7 +112,7 @@ What broke and how I fixed it:
 
 - **Problem:** Sales, revenue operations (RevOps), marketing, and customer success teams can't agree on their numbers when HubSpot and Salesforce overwrite each other, billing changes never reach the CRM, and usage and support data sit in separate tools.
 - **User:** RevOps, SDRs, BDRs, and the sales managers who assign accounts. Account executives use the reconciled records, and customer success managers use the health scores.
-- **First version:** Four Python pipelines that clean outbound prospect lists, route buying and usage signals to an owner, reconcile CRM and billing records, and score customer health. The repo has 96 automated tests, and there's a [live Streamlit demo](https://wardline-gtm-portfolio.streamlit.app).
+- **First version:** Four Python pipelines that clean outbound prospect lists, route buying and usage signals to an owner, reconcile CRM and billing records, and score customer health. The repo has 106 automated tests, and there's a [live Streamlit demo](https://wardline-gtm-portfolio.streamlit.app).
 - **Key decision:** CRM corrections are written as a dry-run list of field-by-field changes, and each one needs a person's approval before it can be sent to HubSpot or Salesforce. In the scenario this project is based on, the two CRMs kept overwriting each other, so another automatic sync would have made that worse. Reviewing changes takes longer, but RevOps can reject a bad one before it reaches either CRM.
 - **Data:** All source data is synthetic, generated with a fixed seed for a fictional cloud security company with 160 paying customers. Enrichment, email verification, and Slack alerts are simulated.
 - **Architecture:** Four Python pipelines read the raw data and write their results to files and DuckDB. Quality gates check the output files, and the Streamlit demo displays the DuckDB tables for review.
@@ -173,7 +173,7 @@ pipelines/build1/      Enrichment and outbound
 pipelines/build2/      Signal router and alerting
 pipelines/build3/      CRM and revenue reconciliation
 pipelines/build4/      Onboarding tracker and churn early-warning
-scripts/               generate, builds, quality gates, webhook intake, MCP server, CRM approve, HubSpot sync, Salesforce sync, sandbox demo
+scripts/               generate, builds, quality gates, webhook intake, MCP server, CRM approve, HubSpot sync, Salesforce sync, P1 tasks, SLA escalation, sandbox demo
 data/raw/              Shared messy source pack
 data/processed/        Pipeline CSVs and JSON payloads
 data/reference/        Canonical domain alias map
@@ -197,7 +197,7 @@ python3 scripts/run_quality_gates.py
 python3 -m pytest -q
 ```
 
-`pytest` builds the DuckDB warehouse if it is missing, so a fresh clone can run tests without a separate generate step. After a full run, pytest should report 96 passed. The quality gate script writes `data/processed/quality_report.json` and exits with a nonzero code if any gate fails.
+`pytest` builds the DuckDB warehouse if it is missing, so a fresh clone can run tests without a separate generate step. After a full run, pytest should report 106 passed. The quality gate script writes `data/processed/quality_report.json` and exits with a nonzero code if any gate fails.
 
 Copy `.env.example` to `.env` only if you later add a live key. The pipelines stay on mocks when those names are empty.
 
@@ -250,11 +250,34 @@ HubSpot upserts on company domain and contact email, so a rerun updates the same
 ### Salesforce Developer Edition org
 
 1. Sign up for a free Salesforce Developer Edition org.
-2. Create these Account custom fields: `Company_Key__c` (text, external ID, unique), `Plan_Tier__c` (text), `Contract_Value__c` (number, 18 digits, 2 decimal places).
+2. Create these Account custom fields: `Company_Key__c` (text, external ID, unique), `Plan_Tier__c` (text), `Contract_Value__c` (number, 18 digits, 2 decimal places). For P1 follow-up Tasks, also create `Wardline_Signal_Key__c` on Task (text, external ID, unique).
 3. Reset your security token from Settings if the org asks for one.
 4. Copy `.env.example` to `.env`. Set `SALESFORCE_USERNAME`, `SALESFORCE_PASSWORD`, and `SALESFORCE_SECURITY_TOKEN`. Leave `SALESFORCE_ALLOW_WRITES=false` until you are ready to write.
 5. Approve one Salesforce patch in the Streamlit demo or with `python3 scripts/approve_patch.py --patch-id patch:xxxx --approve`.
 6. Run `python3 scripts/sync_salesforce.py`. Then set `SALESFORCE_ALLOW_WRITES=true` and run `python3 scripts/sync_salesforce.py --apply`.
+
+## Rep follow-up and SLA escalation
+
+Each P1 routed signal can become a Salesforce Task. The owner sees it in their Salesforce task queue. The Subject is `P1: <signal_type> at <account>`. The Description has why it routed, the signal details, and the expected action. The due date comes from the SLA. Priority is High. Status starts as Not Started. The Task is linked to the matching Account when that Account exists.
+
+Synthetic rep names are not Salesforce users. `data/reference/salesforce_owner_map.json` maps a Wardline owner to a Salesforce user Id. Leave the Id blank to use `SALESFORCE_DEFAULT_USER_ID` from `.env`. Each run logs which owner the Task went to.
+
+Reruns use `Wardline_Signal_Key__c` on Task, so the same signal does not create a second Task. After each write the connector reads the Task back and logs the result. Dry-run is the default. Writes need `--apply`, credentials, and `SALESFORCE_ALLOW_WRITES=true`. The write cap still applies.
+
+When a P1 Task exists, the Slack alert payload includes the Task link.
+
+If a Task is still open after its due date, the escalation script lists it and writes a manager alert. The manager comes from the same config map. If no manager is mapped, the alert goes to `#gtm-sla-escalation`. Use `--as-of` to simulate today.
+
+Create this Task field by hand before a live write: `Wardline_Signal_Key__c` (text, external ID, unique).
+
+```bash
+python3 scripts/run_build2.py
+python3 scripts/sync_salesforce_tasks.py
+python3 scripts/sync_salesforce_tasks.py --apply --max-writes 10
+python3 scripts/escalate_overdue_tasks.py --as-of 2026-12-23
+```
+
+The Streamlit Routed signals tab shows a Follow-up status column from the dry-run Task list. It needs no keys.
 
 ## Signed webhook intake
 

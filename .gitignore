@@ -23,6 +23,7 @@ data/wardline.duckdb.wal
 data/processed/quality_report.json
 data/processed/build1_enrichment_log.csv
 data/processed/sandbox_run_log.jsonl
+data/processed/build2_sla_escalations.json
 
 # OS / editor
 .DS_Store

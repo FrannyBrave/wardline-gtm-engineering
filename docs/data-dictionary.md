@@ -54,6 +54,7 @@ All files below are synthetic and intentionally dirty. `_canonical_companies.csv
 | --- | --- |
 | `data/processed/build2_routed_signals.csv` | Deduped, scored, and routed buying/expansion signals |
 | `data/processed/build2_slack_alerts.json` | Mock Slack payloads for every routed signal |
+| `data/processed/build2_followup_tasks.csv` | Dry-run Salesforce Tasks for every P1 routed signal |
 | `data/processed/build2_suppression_log.csv` | Personal emails, non-ICP noise, unmatchable rows, and non-trigger usage evaluations |
 
 ## Build 3 outputs

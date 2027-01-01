@@ -44,6 +44,7 @@ REQUIRED_PROCESSED_FILES = (
     "build2_routed_signals.csv",
     "build2_slack_alerts.json",
     "build2_suppression_log.csv",
+    "build2_followup_tasks.csv",
     "build3_revenue_reconciliation.csv",
     "build3_sync_patch_plan.json",
     "build4_customer_health.csv",
@@ -54,6 +55,7 @@ REQUIRED_PROCESSED_TABLES = (
     "row_decisions",
     "rejection_suppression_log",
     "build2_routed_signals",
+    "build2_followup_tasks",
     "build3_sync_patch_plan",
     "build4_customer_health",
 )
