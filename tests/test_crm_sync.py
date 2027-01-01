@@ -78,12 +78,22 @@ class FakeSalesforce:
         self.writes_enabled = True
         self.accounts: dict[str, dict] = {}
         self.logins = 0
+        self.reads = 0
+        self.writes = 0
+        self.fail_keys: set[str] = set()
+        self.last_write_fields: dict[str, dict] = {}
 
     def close(self) -> None:
         return None
 
     def login(self) -> None:
         self.logins += 1
+
+    def _fail_if_needed(self, company_key: str) -> None:
+        if company_key in self.fail_keys:
+            from wardline.integrations.salesforce.errors import SalesforceError
+
+            raise SalesforceError("temporary Salesforce error", status_code=503)
 
     def upsert_account(self, company_key: str, fields: dict):
         current = self.accounts.get(company_key, {"Id": f"001{company_key}", "Company_Key__c": company_key})
@@ -92,7 +102,47 @@ class FakeSalesforce:
         return current
 
     def get_account_by_company_key(self, company_key: str):
-        return self.accounts.get(company_key)
+        self.reads += 1
+        self._fail_if_needed(company_key)
+        found = self.accounts.get(company_key)
+        return dict(found) if found else None
+
+    def get_account(self, account_id: str):
+        self.reads += 1
+        for record in self.accounts.values():
+            if str(record.get("Id")) == str(account_id):
+                self._fail_if_needed(str(record.get("Company_Key__c") or ""))
+                return dict(record)
+        raise AssertionError(account_id)
+
+    def update_account(self, account_id: str, fields: dict) -> None:
+        self.writes += 1
+        for company_key, record in self.accounts.items():
+            if str(record.get("Id")) == str(account_id):
+                self._fail_if_needed(company_key)
+                record.update(fields)
+                self.last_write_fields[company_key] = dict(fields)
+                return
+        raise AssertionError(account_id)
+
+
+SF_FIELDS = {"plan_tier": "Plan_Tier__c", "contract_value": "Contract_Value__c"}
+
+
+def seed_salesforce_account(fake: FakeSalesforce, patch, value=None) -> None:
+    company_key = str(patch["object_id"])
+    field = SF_FIELDS[str(patch["field"])]
+    current = fake.accounts.get(
+        company_key,
+        {
+            "Id": f"001{company_key}",
+            "Company_Key__c": company_key,
+            "Name": company_key,
+            "Website": str(patch["canonical_domain"]),
+        },
+    )
+    current[field] = patch["before_value"] if value is None else value
+    fake.accounts[company_key] = current
 
 
 def _copy_db(tmp_path: Path) -> Path:
@@ -163,12 +213,15 @@ def test_salesforce_writes_only_approved_patches_and_reads_back(tmp_path: Path) 
     record_approval(str(rejected["patch_id"]), "rejected", db_path)
 
     fake = FakeSalesforce()
+    seed_salesforce_account(fake, sf)
     summary = sync_approved_salesforce_patches(apply=True, db_path=db_path, client=fake)
     assert summary["approved_patches"] == 1
     assert summary["written"] == 1
     assert summary["matched"] == 1
     assert str(sf["object_id"]) in fake.accounts
     assert str(rejected["object_id"]) not in fake.accounts
+    written_fields = fake.last_write_fields[str(sf["object_id"])]
+    assert set(written_fields) == {SF_FIELDS[str(sf["field"])]}
     log = read_sync_log(db_path)
     assert len(log) == 1
     assert log.iloc[0]["result"] == "matched"

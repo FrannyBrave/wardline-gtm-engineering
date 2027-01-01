@@ -12,14 +12,29 @@ import pandas as pd
 
 from wardline.bootstrap import ensure_local_data
 from wardline.config import DUCKDB_PATH, PROCESSED_DIR
+from wardline.sync_log import ensure_sync_log
 
 APPROVALS_TABLE = "demo.crm_patch_approvals"
 VALID_DECISIONS = frozenset({"approved", "rejected"})
+STALE_DECISION = "stale"
+STALE_REASON = "STALE_LIVE_VALUE"
+APPROVAL_COLUMNS = (
+    "approval_id",
+    "decided_at",
+    "patch_id",
+    "decision",
+    "actor",
+    "note",
+    "expected_before_value",
+    "expected_after_value",
+    "reason_code",
+)
 
 
 def prepare_demo_warehouse(db_path: Path = DUCKDB_PATH) -> Path:
     ensure_local_data(db_path=db_path)
     ensure_approvals_table(db_path)
+    ensure_sync_log(db_path)
     return db_path
 
 
@@ -158,9 +173,15 @@ def patch_plan(db_path: Path = DUCKDB_PATH) -> pd.DataFrame:
     latest = latest_approvals(db_path)
     if latest.empty:
         frame["latest_decision"] = ""
+        frame["approved_before_value"] = ""
+        frame["stale_reason"] = ""
+        frame["live_value"] = ""
     else:
         frame = frame.merge(latest, on="patch_id", how="left")
         frame["latest_decision"] = frame["latest_decision"].fillna("")
+        frame["approved_before_value"] = frame["approved_before_value"].fillna("")
+        frame["stale_reason"] = frame["stale_reason"].fillna("")
+        frame["live_value"] = frame["live_value"].fillna("")
     return frame
 
 
@@ -269,8 +290,62 @@ def ensure_approvals_table(db_path: Path = DUCKDB_PATH) -> None:
             )
             """
         )
+        existing = {
+            str(row[0])
+            for row in con.execute(
+                """
+                SELECT column_name
+                FROM information_schema.columns
+                WHERE table_schema = 'demo' AND table_name = 'crm_patch_approvals'
+                """
+            ).fetchall()
+        }
+        extras = {
+            "expected_before_value": "VARCHAR",
+            "expected_after_value": "VARCHAR",
+            "reason_code": "VARCHAR",
+        }
+        for name, sql_type in extras.items():
+            if name not in existing:
+                con.execute(f"ALTER TABLE {APPROVALS_TABLE} ADD COLUMN {name} {sql_type}")
     finally:
         con.close()
+
+
+def _patch_row(patch_id: str, db_path: Path) -> pd.Series:
+    patches = patch_plan(db_path)
+    match = patches[patches["patch_id"].astype(str) == patch_id]
+    if match.empty:
+        raise ValueError(f"unknown patch_id: {patch_id}")
+    return match.iloc[0]
+
+
+def _insert_approval(row: dict, db_path: Path) -> dict:
+    ensure_approvals_table(db_path)
+    con = _connect(db_path, read_only=False)
+    try:
+        con.execute(
+            f"""
+            INSERT INTO {APPROVALS_TABLE}
+            (approval_id, decided_at, patch_id, decision, actor, note,
+             expected_before_value, expected_after_value, reason_code)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+            """,
+            [
+                row["approval_id"],
+                row["decided_at"],
+                row["patch_id"],
+                row["decision"],
+                row["actor"],
+                row["note"],
+                row["expected_before_value"],
+                row["expected_after_value"],
+                row["reason_code"],
+            ],
+        )
+    finally:
+        con.close()
+    return row
 
 
 def record_approval(
@@ -282,10 +357,13 @@ def record_approval(
 ) -> dict:
     if decision not in VALID_DECISIONS:
         raise ValueError(f"decision must be one of {sorted(VALID_DECISIONS)}")
-    patches = patch_plan(db_path)
-    if patch_id not in set(patches["patch_id"].astype(str)):
-        raise ValueError(f"unknown patch_id: {patch_id}")
-
+    patch = _patch_row(patch_id, db_path)
+    expected_before = str(patch["before_value"])
+    latest = latest_approval_row(patch_id, db_path)
+    if latest is not None and str(latest.get("decision") or "") == STALE_DECISION:
+        live_value = str(latest.get("expected_before_value") or "")
+        if live_value:
+            expected_before = live_value
     row = {
         "approval_id": str(uuid.uuid4()),
         "decided_at": datetime.now(timezone.utc).replace(tzinfo=None),
@@ -293,28 +371,39 @@ def record_approval(
         "decision": decision,
         "actor": actor,
         "note": note,
+        "expected_before_value": expected_before,
+        "expected_after_value": str(patch["after_value"]),
+        "reason_code": "",
     }
-    ensure_approvals_table(db_path)
-    con = _connect(db_path, read_only=False)
-    try:
-        con.execute(
-            f"""
-            INSERT INTO {APPROVALS_TABLE}
-            (approval_id, decided_at, patch_id, decision, actor, note)
-            VALUES (?, ?, ?, ?, ?, ?)
-            """,
-            [
-                row["approval_id"],
-                row["decided_at"],
-                row["patch_id"],
-                row["decision"],
-                row["actor"],
-                row["note"],
-            ],
-        )
-    finally:
-        con.close()
-    return row
+    return _insert_approval(row, db_path)
+
+
+def mark_patch_stale(
+    patch_id: str,
+    *,
+    live_value: object,
+    approved_before: object,
+    db_path: Path = DUCKDB_PATH,
+    actor: str = "salesforce_sync",
+) -> dict:
+    patch = _patch_row(patch_id, db_path)
+    live_text = "" if live_value is None else str(live_value)
+    before_text = "" if approved_before is None else str(approved_before)
+    row = {
+        "approval_id": str(uuid.uuid4()),
+        "decided_at": datetime.now(timezone.utc).replace(tzinfo=None),
+        "patch_id": patch_id,
+        "decision": STALE_DECISION,
+        "actor": actor,
+        "note": (
+            f"{STALE_REASON}: live value {live_text!r} no longer matches "
+            f"approved before value {before_text!r}. Approve again after review."
+        ),
+        "expected_before_value": live_text,
+        "expected_after_value": str(patch["after_value"]),
+        "reason_code": STALE_REASON,
+    }
+    return _insert_approval(row, db_path)
 
 
 def account_names(db_path: Path = DUCKDB_PATH) -> dict[str, str]:
@@ -336,11 +425,29 @@ def approval_log(db_path: Path = DUCKDB_PATH) -> pd.DataFrame:
     return _query(
         db_path,
         f"""
-        SELECT approval_id, decided_at, patch_id, decision, actor, note
+        SELECT {", ".join(APPROVAL_COLUMNS)}
         FROM {APPROVALS_TABLE}
         ORDER BY decided_at, approval_id
         """,
     )
+
+
+def latest_approval_row(patch_id: str, db_path: Path = DUCKDB_PATH) -> dict | None:
+    ensure_approvals_table(db_path)
+    frame = _query(
+        db_path,
+        f"""
+        SELECT {", ".join(APPROVAL_COLUMNS)}
+        FROM {APPROVALS_TABLE}
+        WHERE patch_id = ?
+        ORDER BY decided_at DESC, approval_id DESC
+        LIMIT 1
+        """,
+        [patch_id],
+    )
+    if frame.empty:
+        return None
+    return frame.iloc[0].to_dict()
 
 
 def latest_approvals(db_path: Path = DUCKDB_PATH) -> pd.DataFrame:
@@ -348,14 +455,29 @@ def latest_approvals(db_path: Path = DUCKDB_PATH) -> pd.DataFrame:
     return _query(
         db_path,
         f"""
-        SELECT patch_id, decision AS latest_decision
+        SELECT
+            patch_id,
+            decision AS latest_decision,
+            expected_before_value AS approved_before_value,
+            reason_code AS stale_reason,
+            CASE WHEN decision = '{STALE_DECISION}' THEN expected_before_value ELSE '' END AS live_value
         FROM (
             SELECT
                 patch_id,
                 decision,
+                expected_before_value,
+                reason_code,
                 ROW_NUMBER() OVER (PARTITION BY patch_id ORDER BY decided_at DESC, approval_id DESC) AS rn
             FROM {APPROVALS_TABLE}
         )
         WHERE rn = 1
         """,
     )
+
+
+def stale_patches(db_path: Path = DUCKDB_PATH) -> pd.DataFrame:
+    patches = patch_plan(db_path)
+    if patches.empty:
+        return patches
+    stale = patches[patches["latest_decision"] == STALE_DECISION]
+    return stale.reset_index(drop=True)

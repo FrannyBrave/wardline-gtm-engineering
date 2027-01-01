@@ -13,6 +13,28 @@ import pandas as pd
 from wardline.config import DUCKDB_PATH
 
 SYNC_LOG_TABLE = "demo.crm_sync_log"
+SYNC_LOG_COLUMNS = (
+    "log_id",
+    "logged_at",
+    "system",
+    "object_name",
+    "record_id",
+    "fields_changed",
+    "result",
+    "detail",
+    "run_id",
+    "patch_id",
+    "before_values",
+    "retryable",
+)
+
+
+def _json_text(value: dict | list | str | None) -> str:
+    if value is None:
+        return ""
+    if isinstance(value, str):
+        return value
+    return json.dumps(value, sort_keys=True)
 
 
 def ensure_sync_log(db_path: Path = DUCKDB_PATH) -> None:
@@ -33,6 +55,25 @@ def ensure_sync_log(db_path: Path = DUCKDB_PATH) -> None:
             )
             """
         )
+        existing = {
+            str(row[0])
+            for row in con.execute(
+                """
+                SELECT column_name
+                FROM information_schema.columns
+                WHERE table_schema = 'demo' AND table_name = 'crm_sync_log'
+                """
+            ).fetchall()
+        }
+        extras = {
+            "run_id": "VARCHAR",
+            "patch_id": "VARCHAR",
+            "before_values": "VARCHAR",
+            "retryable": "BOOLEAN",
+        }
+        for name, sql_type in extras.items():
+            if name not in existing:
+                con.execute(f"ALTER TABLE {SYNC_LOG_TABLE} ADD COLUMN {name} {sql_type}")
     finally:
         con.close()
 
@@ -46,27 +87,34 @@ def append_sync_log(
     result: str,
     detail: str = "",
     db_path: Path = DUCKDB_PATH,
+    run_id: str = "",
+    patch_id: str = "",
+    before_values: dict | list | str | None = None,
+    retryable: bool = False,
 ) -> dict:
     ensure_sync_log(db_path)
-    if not isinstance(fields_changed, str):
-        fields_changed = json.dumps(fields_changed, sort_keys=True)
     row = {
         "log_id": str(uuid.uuid4()),
         "logged_at": datetime.now(timezone.utc).replace(tzinfo=None),
         "system": system,
         "object_name": object_name,
         "record_id": record_id,
-        "fields_changed": fields_changed,
+        "fields_changed": _json_text(fields_changed),
         "result": result,
         "detail": detail,
+        "run_id": run_id,
+        "patch_id": patch_id,
+        "before_values": _json_text(before_values),
+        "retryable": bool(retryable),
     }
     con = duckdb.connect(str(db_path))
     try:
         con.execute(
             f"""
             INSERT INTO {SYNC_LOG_TABLE}
-            (log_id, logged_at, system, object_name, record_id, fields_changed, result, detail)
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+            (log_id, logged_at, system, object_name, record_id, fields_changed, result, detail,
+             run_id, patch_id, before_values, retryable)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
             """,
             [
                 row["log_id"],
@@ -77,6 +125,10 @@ def append_sync_log(
                 row["fields_changed"],
                 row["result"],
                 row["detail"],
+                row["run_id"],
+                row["patch_id"],
+                row["before_values"],
+                row["retryable"],
             ],
         )
     finally:
@@ -90,7 +142,7 @@ def read_sync_log(db_path: Path = DUCKDB_PATH) -> pd.DataFrame:
     try:
         return con.execute(
             f"""
-            SELECT log_id, logged_at, system, object_name, record_id, fields_changed, result, detail
+            SELECT {", ".join(SYNC_LOG_COLUMNS)}
             FROM {SYNC_LOG_TABLE}
             ORDER BY logged_at, log_id
             """
