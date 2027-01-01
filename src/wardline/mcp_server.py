@@ -359,7 +359,12 @@ def explain_patch(con: duckdb.DuckDBPyConnection, patch_id: Any) -> dict[str, An
     patch["before_value"] = _clean_json_value(patch.pop("current_value"))
     patch["after_value"] = _clean_json_value(patch.pop("proposed_value"))
     latest = ""
-    if _table_exists(con, "demo", "crm_patch_approvals"):
+    from wardline.demo import latest_approval_row
+
+    stored = latest_approval_row(patch_id.strip())
+    if stored:
+        latest = str(stored.get("decision") or "")
+    elif _table_exists(con, "demo", "crm_patch_approvals"):
         decisions = _rows(
             con,
             """

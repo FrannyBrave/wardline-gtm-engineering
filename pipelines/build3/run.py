@@ -13,7 +13,20 @@ from pipelines.build3.ingest import load_sources
 from pipelines.build3.patches import build_patch_plan, patch_is_valid, write_patch_plan
 from pipelines.build3.revenue import reconcile_revenue, revenue_totals
 from pipelines.build3.warehouse import load_build3_into_duckdb
-from wardline.config import DUCKDB_PATH, PROCESSED_DIR, RAW_DIR, REFERENCE_DIR
+from datetime import date
+
+from wardline.config import AS_OF_DATE, DUCKDB_PATH, PROCESSED_DIR, RAW_DIR, REFERENCE_DIR
+from wardline.demo import latest_approvals
+from wardline.incremental import delta_counts, fingerprint
+from wardline.state import (
+    classify_keys,
+    known_ids,
+    record_processed_keys,
+    remember_ids,
+    resolve_state_path,
+    set_watermark,
+)
+from wardline.sync_log import read_sync_log
 
 
 def run_build3(
@@ -22,8 +35,31 @@ def run_build3(
     reference_dir: Path = REFERENCE_DIR,
     db_path: Path = DUCKDB_PATH,
     load_warehouse: bool = True,
+    incremental: bool = False,
+    as_of: date | None = None,
+    state_path: Path | None = None,
 ) -> dict:
+    as_of = as_of or AS_OF_DATE
+    state_path = resolve_state_path(state_path or db_path)
     sources = load_sources(db_path, raw_dir, reference_dir)
+    source_keys: dict[str, str] = {}
+    for row in sources["salesforce_billing"].to_dict(orient="records"):
+        source_keys[f"billing:{row.get('company_key')}"] = fingerprint(
+            [row.get("sf_plan_tier"), row.get("sf_contract_value")]
+        )
+    for row in sources["stripe_subscriptions"].to_dict(orient="records"):
+        source_keys[f"stripe:{row.get('company_key')}"] = fingerprint(
+            [row.get("plan_tier"), row.get("annual_contract_value")]
+        )
+    for row in sources["crm_sync_conflicts"].to_dict(orient="records"):
+        source_keys[f"conflict:{row.get('salesforce_account_id')}:{row.get('hubspot_company_id')}"] = fingerprint(
+            [row.get("salesforce_status"), row.get("hubspot_status"), row.get("conflict")]
+        )
+    classified = classify_keys("build3", source_keys, state_path) if incremental else {
+        "new": list(source_keys),
+        "changed": [],
+        "skipped": [],
+    }
     alias_map = load_alias_map(sources["salesforce_accounts"], sources["domain_aliases"])
 
     crm = reconcile_crm(
@@ -52,7 +88,36 @@ def run_build3(
     crm.to_csv(processed_dir / "build3_crm_reconciliation.csv", index=False)
     revenue.to_csv(processed_dir / "build3_revenue_reconciliation.csv", index=False)
     funnel.to_csv(processed_dir / "build3_funnel_audit.csv", index=False)
+    already_proposed = known_ids("state.proposed_patches", "patch_id", state_path) if incremental else set()
+    decided = set()
+    if incremental:
+        approvals = latest_approvals(state_path)
+        if not approvals.empty:
+            decided = set(
+                approvals.loc[approvals["latest_decision"].isin(["approved", "rejected"]), "patch_id"].astype(str)
+            )
+        log = read_sync_log(state_path)
+        if not log.empty and "patch_id" in log.columns:
+            applied = log[log["result"].astype(str).isin(["matched", "mismatch", "skipped_applied"])]
+            decided |= set(applied["patch_id"].astype(str))
+    new_patches = [
+        patch
+        for patch in plan["patches"]
+        if str(patch.get("patch_id")) not in already_proposed and str(patch.get("patch_id")) not in decided
+    ]
+    if incremental and not classified["new"] and not classified["changed"]:
+        new_patches = []
     write_patch_plan(processed_dir / "build3_sync_patch_plan.json", plan)
+    if incremental:
+        remember_ids(
+            "state.proposed_patches",
+            "patch_id",
+            [str(patch.get("patch_id")) for patch in plan["patches"]],
+            as_of.isoformat(),
+            state_path=state_path,
+        )
+        record_processed_keys("build3", source_keys, as_of.isoformat(), state_path)
+        set_watermark("build3", as_of.isoformat(), state_path)
 
     if load_warehouse:
         load_build3_into_duckdb(processed_dir, db_path)
@@ -104,6 +169,10 @@ def run_build3(
         "patch_count": int(plan["patch_count"]),
         "invalid_patches": int(sum(1 for patch in plan["patches"] if not patch_is_valid(patch))),
         "dry_run": bool(plan["dry_run"]),
+        **delta_counts(classified, len(source_keys)),
+        "alerts": 0,
+        "patches": int(len(new_patches) if incremental else plan["patch_count"]),
+        "new_patches": int(len(new_patches) if incremental else plan["patch_count"]),
     }
     return summary
 

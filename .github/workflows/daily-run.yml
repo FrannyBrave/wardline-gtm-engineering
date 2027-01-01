@@ -1,0 +1,48 @@
+name: Daily run
+
+on:
+  schedule:
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+    inputs:
+      as_of:
+        description: "As-of date YYYY-MM-DD. Leave blank to use the UTC date."
+        required: false
+        default: ""
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Choose as-of date
+        id: asof
+        run: |
+          if [ -n "${{ github.event.inputs.as_of }}" ]; then
+            echo "as_of=${{ github.event.inputs.as_of }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "as_of=$(date -u +%F)" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Generate day 0 snapshot
+        run: python scripts/generate_synthetic_data.py --seed 42
+      - name: Run daily pipelines dry-run
+        run: python scripts/run_daily.py --as-of "${{ steps.asof.outputs.as_of }}" --dry-run --summary-path data/processed/daily_run_summary.json
+      - name: Write job summary
+        run: |
+          echo "## Wardline daily run" >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo "Synthetic data only. Dry-run. No CRM writes." >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          python -c "import json; from pathlib import Path; print(Path('data/processed/daily_run_summary.json').read_text())" >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload run summary
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-run-summary
+          path: data/processed/daily_run_summary.json

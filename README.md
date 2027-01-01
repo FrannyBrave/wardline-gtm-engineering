@@ -1,7 +1,7 @@
 # Wardline GTM Engineering Portfolio
 
 ![CI](https://github.com/FrannyBrave/wardline-gtm-engineering/actions/workflows/ci.yml/badge.svg)
-![Tests](https://img.shields.io/badge/tests-115%20passed-brightgreen)
+![Tests](https://img.shields.io/badge/tests-122%20passed-brightgreen)
 ![Python](https://img.shields.io/badge/python-3.12-blue)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
@@ -112,7 +112,7 @@ What broke and how I fixed it:
 
 - **Problem:** Sales, revenue operations (RevOps), marketing, and customer success teams can't agree on their numbers when HubSpot and Salesforce overwrite each other, billing changes never reach the CRM, and usage and support data sit in separate tools.
 - **User:** RevOps, SDRs, BDRs, and the sales managers who assign accounts. Account executives use the reconciled records, and customer success managers use the health scores.
-- **First version:** Four Python pipelines that clean outbound prospect lists, route buying and usage signals to an owner, reconcile CRM and billing records, and score customer health. The repo has 115 automated tests, and there's a [live Streamlit demo](https://wardline-gtm-portfolio.streamlit.app).
+- **First version:** Four Python pipelines that clean outbound prospect lists, route buying and usage signals to an owner, reconcile CRM and billing records, and score customer health. The repo has 122 automated tests, and there's a [live Streamlit demo](https://wardline-gtm-portfolio.streamlit.app).
 - **Key decision:** CRM corrections are written as a dry-run list of field-by-field changes, and each one needs a person's approval before it can be sent to HubSpot or Salesforce. In the scenario this project is based on, the two CRMs kept overwriting each other, so another automatic sync would have made that worse. Reviewing changes takes longer, but RevOps can reject a bad one before it reaches either CRM.
 - **Data:** All source data is synthetic, generated with a fixed seed for a fictional cloud security company with 160 paying customers. Enrichment, email verification, and Slack alerts are simulated.
 - **Architecture:** Four Python pipelines read the raw data and write their results to files and DuckDB. Quality gates check the output files, and the Streamlit demo displays the DuckDB tables for review.
@@ -173,11 +173,12 @@ pipelines/build1/      Enrichment and outbound
 pipelines/build2/      Signal router and alerting
 pipelines/build3/      CRM and revenue reconciliation
 pipelines/build4/      Onboarding tracker and churn early-warning
-scripts/               generate, builds, quality gates, webhook intake, MCP server, CRM approve, HubSpot sync, Salesforce sync, Salesforce rollback, P1 tasks, SLA escalation, sandbox demo
+scripts/               generate, builds, quality gates, daily run, webhook intake, MCP server, CRM approve, HubSpot sync, Salesforce sync, Salesforce rollback, P1 tasks, SLA escalation, sandbox demo
 data/raw/              Shared messy source pack
 data/processed/        Pipeline CSVs and JSON payloads
 data/reference/        Canonical domain alias map
 data/wardline.duckdb   Local warehouse, rebuilt by the scripts
+data/state/            Durable approvals, sync log, follow-up state, and run history
 docs/                  Company brief, data dictionary, milestone notes, sandbox run
 docs/screenshots/      Screenshots and a short GIF of the Streamlit demo
 app.py                 Streamlit demo over the DuckDB warehouse
@@ -197,7 +198,7 @@ python3 scripts/run_quality_gates.py
 python3 -m pytest -q
 ```
 
-`pytest` builds the DuckDB warehouse if it is missing, so a fresh clone can run tests without a separate generate step. After a full run, pytest should report 115 passed. The quality gate script writes `data/processed/quality_report.json` and exits with a nonzero code if any gate fails.
+`pytest` builds the DuckDB warehouse if it is missing, so a fresh clone can run tests without a separate generate step. After a full run, pytest should report 122 passed. The quality gate script writes `data/processed/quality_report.json` and exits with a nonzero code if any gate fails.
 
 Copy `.env.example` to `.env` only if you later add a live key. The pipelines stay on mocks when those names are empty.
 
@@ -212,7 +213,7 @@ python3 -m pip install -r requirements.txt
 python3 -m streamlit run app.py
 ```
 
-The app reads the DuckDB warehouse. On first load it generates the synthetic pack if the warehouse is missing, then caches it. No keys are required. Approve and Reject on the CRM tab write an append-only local log. Demo mode never sends a patch to HubSpot or Salesforce. The Quality tab shows the named gates and whether each one passed.
+The app reads the DuckDB warehouse. On first load it generates the synthetic pack if the warehouse is missing, then caches it. No keys are required. Each tab starts with a plain-English caption. Approve and Reject on the CRM tab write an append-only local log. Demo mode never sends a patch to HubSpot or Salesforce. The Quality tab shows the named gates and whether each one passed. The Daily runs tab shows run history. If the local state store is empty, it uses the bundled dry-run example.
 
 To deploy on Streamlit Community Cloud, point the app at this repo and `app.py`. Leave secrets empty. The live demo URL is at the top of this README.
 
@@ -388,6 +389,33 @@ Example questions:
 - Show the account 360 for Aperture Pay.
 - List the Red customers with the most ARR at risk.
 - Which routed signals belong to Camila Ruiz since Dec 22, 2026?
+
+## Daily run
+
+The daily job keeps the four pipelines running on fresh synthetic data. Day 0 is the Dec 22, 2026 snapshot. Each later day adds a small seeded batch: new inbound leads, usage events, a partner file for that date, a few Stripe and Salesforce drifts, and a few new tickets.
+
+Approvals, the sync log, follow-up task state, watermarks, and run history live in `data/state/wardline_state.duckdb`. Regenerating the warehouse does not delete that file.
+
+Each build records the keys it already processed. The next run handles only new or changed records. Build 2 picks up the partner file for the as-of date. A signal that was already routed is not alerted again. A patch that was already approved or applied is not proposed again. Rerunning the same day is a no-op.
+
+GitHub Actions runs `.github/workflows/daily-run.yml` every day at 12:00 UTC. You can also start it by hand and pass an as-of date. The scheduled job is dry-run only and needs no secrets. It uploads the run summary and writes it to the job summary.
+
+Run three days locally:
+
+```bash
+python3 scripts/run_daily_demo.py
+```
+
+That script uses a temp workspace. Day 0 processes the snapshot. Day 1 and day 2 process only the delta. A rerun of day 2 adds no duplicate alerts, tasks, or patches.
+
+To run one day against the local pack:
+
+```bash
+python3 scripts/run_daily.py --as-of 2026-12-22 --dry-run
+python3 scripts/run_daily.py --as-of 2026-12-23 --dry-run
+```
+
+Run history is stored in the state store. The Streamlit Daily runs tab reads that store, or the bundled dry-run file `data/processed/daily_runs_demo.json` when the store is empty.
 
 ## Quality gates
 

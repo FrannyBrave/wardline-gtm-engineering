@@ -12,6 +12,7 @@ import pandas as pd
 
 from wardline.bootstrap import ensure_local_data
 from wardline.config import DUCKDB_PATH, PROCESSED_DIR
+from wardline.state import ensure_state_store, resolve_state_path
 from wardline.sync_log import ensure_sync_log
 
 APPROVALS_TABLE = "demo.crm_patch_approvals"
@@ -33,6 +34,8 @@ APPROVAL_COLUMNS = (
 
 def prepare_demo_warehouse(db_path: Path = DUCKDB_PATH) -> Path:
     ensure_local_data(db_path=db_path)
+    state_path = resolve_state_path(db_path)
+    ensure_state_store(state_path)
     ensure_approvals_table(db_path)
     ensure_sync_log(db_path)
     return db_path
@@ -275,6 +278,9 @@ def at_risk_customers(db_path: Path = DUCKDB_PATH) -> pd.DataFrame:
 
 
 def ensure_approvals_table(db_path: Path = DUCKDB_PATH) -> None:
+    db_path = resolve_state_path(db_path)
+    ensure_state_store(db_path)
+    Path(db_path).parent.mkdir(parents=True, exist_ok=True)
     con = _connect(db_path, read_only=False)
     try:
         con.execute("CREATE SCHEMA IF NOT EXISTS demo")
@@ -321,6 +327,7 @@ def _patch_row(patch_id: str, db_path: Path) -> pd.Series:
 
 
 def _insert_approval(row: dict, db_path: Path) -> dict:
+    db_path = resolve_state_path(db_path)
     ensure_approvals_table(db_path)
     con = _connect(db_path, read_only=False)
     try:
@@ -421,6 +428,7 @@ def account_names(db_path: Path = DUCKDB_PATH) -> dict[str, str]:
 
 
 def approval_log(db_path: Path = DUCKDB_PATH) -> pd.DataFrame:
+    db_path = resolve_state_path(db_path)
     ensure_approvals_table(db_path)
     return _query(
         db_path,
@@ -433,6 +441,7 @@ def approval_log(db_path: Path = DUCKDB_PATH) -> pd.DataFrame:
 
 
 def latest_approval_row(patch_id: str, db_path: Path = DUCKDB_PATH) -> dict | None:
+    db_path = resolve_state_path(db_path)
     ensure_approvals_table(db_path)
     frame = _query(
         db_path,
@@ -451,6 +460,7 @@ def latest_approval_row(patch_id: str, db_path: Path = DUCKDB_PATH) -> dict | No
 
 
 def latest_approvals(db_path: Path = DUCKDB_PATH) -> pd.DataFrame:
+    db_path = resolve_state_path(db_path)
     ensure_approvals_table(db_path)
     return _query(
         db_path,
@@ -473,6 +483,28 @@ def latest_approvals(db_path: Path = DUCKDB_PATH) -> pd.DataFrame:
         WHERE rn = 1
         """,
     )
+
+
+def daily_run_history(
+    state_path: Path | None = None,
+    demo_path: Path | None = None,
+) -> tuple[pd.DataFrame, pd.DataFrame, str]:
+    """Return run history and per-build stats. Fall back to bundled dry-run data."""
+    from wardline.config import DAILY_RUNS_DEMO_PATH, STATE_DB_PATH
+    from wardline.state import read_build_stats, read_daily_runs
+
+    state_path = Path(state_path or STATE_DB_PATH)
+    demo_path = Path(demo_path or DAILY_RUNS_DEMO_PATH)
+    runs = read_daily_runs(state_path)
+    stats = read_build_stats(state_path)
+    if not runs.empty:
+        return runs, stats, "state"
+    if demo_path.exists():
+        payload = json.loads(demo_path.read_text(encoding="utf-8"))
+        runs = pd.DataFrame(payload.get("runs") or [])
+        stats = pd.DataFrame(payload.get("build_stats") or [])
+        return runs, stats, "bundled"
+    return pd.DataFrame(), pd.DataFrame(), "empty"
 
 
 def stale_patches(db_path: Path = DUCKDB_PATH) -> pd.DataFrame:

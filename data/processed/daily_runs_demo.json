@@ -1,0 +1,173 @@
+{
+  "synthetic": true,
+  "note": "Bundled dry-run daily history for the Streamlit demo when the local state store is empty.",
+  "runs": [
+    {
+      "run_id": "dcd245df-611b-43f1-b200-840e5838b2fc",
+      "as_of": "2026-12-22",
+      "started_at": "2027-01-01T06:49:00.733",
+      "finished_at": "2027-01-01T06:49:08.218",
+      "status": "success",
+      "dry_run": true,
+      "alerts": 239,
+      "patches": 268,
+      "errors": ""
+    },
+    {
+      "run_id": "7a39a40b-ffcf-4e3a-9043-0bec935a8884",
+      "as_of": "2026-12-23",
+      "started_at": "2027-01-01T06:49:08.267",
+      "finished_at": "2027-01-01T06:49:15.745",
+      "status": "success",
+      "dry_run": true,
+      "alerts": 10,
+      "patches": 4,
+      "errors": ""
+    },
+    {
+      "run_id": "82f41ea6-9c5b-42ac-b5ad-bc7482c7a54e",
+      "as_of": "2026-12-24",
+      "started_at": "2027-01-01T06:49:15.790",
+      "finished_at": "2027-01-01T06:49:23.440",
+      "status": "success",
+      "dry_run": true,
+      "alerts": 9,
+      "patches": 4,
+      "errors": ""
+    }
+  ],
+  "build_stats": [
+    {
+      "run_id": "7a39a40b-ffcf-4e3a-9043-0bec935a8884",
+      "build_name": "build1",
+      "rows_in": 524,
+      "rows_new": 4,
+      "rows_changed": 0,
+      "rows_skipped": 520,
+      "alerts": 0,
+      "patches": 0,
+      "as_of": "2026-12-23"
+    },
+    {
+      "run_id": "7a39a40b-ffcf-4e3a-9043-0bec935a8884",
+      "build_name": "build2",
+      "rows_in": 379,
+      "rows_new": 11,
+      "rows_changed": 153,
+      "rows_skipped": 215,
+      "alerts": 8,
+      "patches": 0,
+      "as_of": "2026-12-23"
+    },
+    {
+      "run_id": "7a39a40b-ffcf-4e3a-9043-0bec935a8884",
+      "build_name": "build3",
+      "rows_in": 438,
+      "rows_new": 0,
+      "rows_changed": 2,
+      "rows_skipped": 436,
+      "alerts": 0,
+      "patches": 4,
+      "as_of": "2026-12-23"
+    },
+    {
+      "run_id": "7a39a40b-ffcf-4e3a-9043-0bec935a8884",
+      "build_name": "build4",
+      "rows_in": 890,
+      "rows_new": 3,
+      "rows_changed": 8,
+      "rows_skipped": 879,
+      "alerts": 2,
+      "patches": 0,
+      "as_of": "2026-12-23"
+    },
+    {
+      "run_id": "82f41ea6-9c5b-42ac-b5ad-bc7482c7a54e",
+      "build_name": "build1",
+      "rows_in": 528,
+      "rows_new": 4,
+      "rows_changed": 0,
+      "rows_skipped": 524,
+      "alerts": 0,
+      "patches": 0,
+      "as_of": "2026-12-24"
+    },
+    {
+      "run_id": "82f41ea6-9c5b-42ac-b5ad-bc7482c7a54e",
+      "build_name": "build2",
+      "rows_in": 390,
+      "rows_new": 11,
+      "rows_changed": 159,
+      "rows_skipped": 220,
+      "alerts": 9,
+      "patches": 0,
+      "as_of": "2026-12-24"
+    },
+    {
+      "run_id": "82f41ea6-9c5b-42ac-b5ad-bc7482c7a54e",
+      "build_name": "build3",
+      "rows_in": 438,
+      "rows_new": 0,
+      "rows_changed": 2,
+      "rows_skipped": 436,
+      "alerts": 0,
+      "patches": 4,
+      "as_of": "2026-12-24"
+    },
+    {
+      "run_id": "82f41ea6-9c5b-42ac-b5ad-bc7482c7a54e",
+      "build_name": "build4",
+      "rows_in": 893,
+      "rows_new": 3,
+      "rows_changed": 8,
+      "rows_skipped": 882,
+      "alerts": 0,
+      "patches": 0,
+      "as_of": "2026-12-24"
+    },
+    {
+      "run_id": "dcd245df-611b-43f1-b200-840e5838b2fc",
+      "build_name": "build1",
+      "rows_in": 520,
+      "rows_new": 520,
+      "rows_changed": 0,
+      "rows_skipped": 0,
+      "alerts": 0,
+      "patches": 0,
+      "as_of": "2026-12-22"
+    },
+    {
+      "run_id": "dcd245df-611b-43f1-b200-840e5838b2fc",
+      "build_name": "build2",
+      "rows_in": 368,
+      "rows_new": 368,
+      "rows_changed": 0,
+      "rows_skipped": 0,
+      "alerts": 165,
+      "patches": 0,
+      "as_of": "2026-12-22"
+    },
+    {
+      "run_id": "dcd245df-611b-43f1-b200-840e5838b2fc",
+      "build_name": "build3",
+      "rows_in": 438,
+      "rows_new": 438,
+      "rows_changed": 0,
+      "rows_skipped": 0,
+      "alerts": 0,
+      "patches": 268,
+      "as_of": "2026-12-22"
+    },
+    {
+      "run_id": "dcd245df-611b-43f1-b200-840e5838b2fc",
+      "build_name": "build4",
+      "rows_in": 887,
+      "rows_new": 887,
+      "rows_changed": 0,
+      "rows_skipped": 0,
+      "alerts": 74,
+      "patches": 0,
+      "as_of": "2026-12-22"
+    }
+  ]
+}

@@ -67,6 +67,20 @@ def load_build1_buyers(db_path: Path = DUCKDB_PATH, processed_dir: Path | None =
     return pd.read_csv(processed_dir / "verified_security_buyers.csv")
 
 
+def parse_partner_files(paths: list[Path]) -> tuple[pd.DataFrame, pd.DataFrame]:
+    findings_frames = []
+    skipped_frames = []
+    for path in paths:
+        findings, skipped = parse_partner_csv(path)
+        if not findings.empty:
+            findings_frames.append(findings)
+        if not skipped.empty:
+            skipped_frames.append(skipped)
+    findings = pd.concat(findings_frames, ignore_index=True) if findings_frames else pd.DataFrame()
+    skipped = pd.concat(skipped_frames, ignore_index=True) if skipped_frames else pd.DataFrame()
+    return findings, skipped
+
+
 def parse_partner_csv(path: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Parse the messy weekly partner CSV into findings and non-finding rows."""
     findings: list[dict] = []

@@ -9,9 +9,14 @@ RAW_DIR = DATA_DIR / "raw"
 PROCESSED_DIR = DATA_DIR / "processed"
 REFERENCE_DIR = DATA_DIR / "reference"
 DUCKDB_PATH = DATA_DIR / "wardline.duckdb"
+STATE_DIR = DATA_DIR / "state"
+STATE_DB_PATH = STATE_DIR / "wardline_state.duckdb"
+DAILY_FEED_PATH = RAW_DIR / "daily_feed.json"
+DAILY_RUNS_DEMO_PATH = PROCESSED_DIR / "daily_runs_demo.json"
 
 SEED = 42
 AS_OF_DATE = date(2026, 12, 22)
+DAY0 = AS_OF_DATE
 LAST_MONTH_START = date(2026, 11, 1)
 LAST_MONTH_END = date(2026, 11, 30)
 

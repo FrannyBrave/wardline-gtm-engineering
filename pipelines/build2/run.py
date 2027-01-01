@@ -8,6 +8,8 @@ import pandas as pd
 
 from pipelines.build2.alerts import alert_is_valid, build_slack_alerts, write_slack_alerts
 from pipelines.build2.constants import REASON_PARTNER_HEADER
+from datetime import date
+
 from pipelines.build2.ingest import (
     detect_usage_signals,
     load_billing,
@@ -17,6 +19,7 @@ from pipelines.build2.ingest import (
     load_salesforce_accounts,
     load_usage,
     parse_partner_csv,
+    parse_partner_files,
 )
 from pipelines.build2.resolve import build_account_directory, build_name_index, load_alias_map
 from pipelines.build2.route import (
@@ -28,8 +31,24 @@ from pipelines.build2.route import (
     suppression_row,
 )
 from pipelines.build2.warehouse import load_build2_into_duckdb
-from wardline.config import DUCKDB_PATH, PROCESSED_DIR, RAW_DIR, REFERENCE_DIR
+from wardline.config import AS_OF_DATE, DUCKDB_PATH, PROCESSED_DIR, RAW_DIR, REFERENCE_DIR
 from wardline.followup import FOLLOWUP_TASKS_NAME, plan_p1_tasks, write_followup_tasks
+from wardline.incremental import (
+    delta_counts,
+    fingerprint,
+    merge_frames,
+    partner_files_for_as_of,
+    partner_files_through,
+    read_csv_if_exists,
+)
+from wardline.state import (
+    classify_keys,
+    known_ids,
+    record_processed_keys,
+    remember_ids,
+    resolve_state_path,
+    set_watermark,
+)
 
 ROUTED_COLUMNS = [
     "signal_id",
@@ -67,15 +86,75 @@ def run_build2(
     reference_dir: Path = REFERENCE_DIR,
     db_path: Path = DUCKDB_PATH,
     load_warehouse: bool = True,
+    incremental: bool = False,
+    as_of: date | None = None,
+    state_path: Path | None = None,
 ) -> dict:
+    as_of = as_of or AS_OF_DATE
+    state_path = resolve_state_path(state_path or db_path)
     inbound = load_inbound(db_path, raw_dir)
     usage = load_usage(db_path, raw_dir)
     salesforce = load_salesforce_accounts(db_path, raw_dir)
     opportunities = load_opportunities(db_path, raw_dir)
     billing = load_billing(db_path, raw_dir)
     buyers = load_build1_buyers(db_path, processed_dir)
-    partner_findings, partner_skipped = parse_partner_csv(raw_dir / "partner_risk_weekly_2026-12-21.csv")
+    if incremental:
+        partner_paths = partner_files_through(raw_dir, as_of)
+    else:
+        partner_paths = [raw_dir / "partner_risk_weekly_2026-12-21.csv"]
+    if not partner_paths:
+        partner_paths = [raw_dir / "partner_risk_weekly_2026-12-21.csv"]
+    partner_findings, partner_skipped = parse_partner_files(partner_paths)
+    if partner_findings.empty:
+        partner_findings = pd.DataFrame(
+            columns=[
+                "source_system",
+                "source_file",
+                "source_row_id",
+                "company_name",
+                "raw_domain",
+                "risk",
+                "severity_raw",
+                "found_on",
+                "cloud_raw",
+                "notes",
+                "asset",
+                "raw_line",
+            ]
+        )
+    if partner_skipped.empty:
+        partner_skipped = pd.DataFrame(columns=["source_system", "source_row_id", "reason_detail"])
+    previous_routed = read_csv_if_exists(processed_dir / "build2_routed_signals.csv") if incremental else pd.DataFrame()
+    previous_alerts_path = processed_dir / "build2_slack_alerts.json"
     usage_triggers, usage_idle = detect_usage_signals(usage)
+
+    source_keys: dict[str, str] = {}
+    for row in inbound.to_dict(orient="records"):
+        source_keys[f"inbound:{row.get('signup_id')}"] = fingerprint(
+            [row.get("email"), row.get("source"), row.get("company_domain"), row.get("job_title")]
+        )
+    if not partner_findings.empty:
+        for row in partner_findings.to_dict(orient="records"):
+            source_keys[str(row.get("source_row_id"))] = fingerprint(
+                [row.get("company_name"), row.get("raw_domain"), row.get("risk"), row.get("severity_raw")]
+            )
+    if not partner_skipped.empty:
+        for row in partner_skipped.to_dict(orient="records"):
+            source_keys[str(row.get("source_row_id"))] = fingerprint([row.get("reason_detail")])
+    usage_accounts_preview = (
+        pd.concat([usage_triggers, usage_idle], ignore_index=True) if not usage.empty else pd.DataFrame()
+    )
+    if not usage_accounts_preview.empty:
+        for row in usage_accounts_preview.to_dict(orient="records"):
+            source_keys[str(row.get("source_row_id"))] = fingerprint(
+                [row.get("connected_servers"), row.get("avg_daily_scans_7d"), row.get("has_trigger")]
+            )
+    classified = classify_keys("build2", source_keys, state_path) if incremental else {
+        "new": list(source_keys),
+        "changed": [],
+        "skipped": [],
+    }
+    already_routed = known_ids("state.routed_signals", "signal_id", state_path) if incremental else set()
 
     alias_map = load_alias_map(salesforce, _alias_frame(reference_dir))
     name_index = build_name_index(salesforce, alias_map)
@@ -133,12 +212,31 @@ def run_build2(
 
     processed_dir.mkdir(parents=True, exist_ok=True)
     routed_out = routed[ROUTED_COLUMNS] if not routed.empty else pd.DataFrame(columns=ROUTED_COLUMNS)
+    if incremental and not previous_routed.empty:
+        routed_out = merge_frames(previous_routed, routed_out, ["signal_id"])
+        if not routed_out.empty:
+            routed_out = routed_out.sort_values(["priority", "canonical_domain", "signal_id"]).reset_index(drop=True)
     routed_out.to_csv(processed_dir / "build2_routed_signals.csv", index=False)
     suppressed.to_csv(processed_dir / "build2_suppression_log.csv", index=False)
     followup_tasks = plan_p1_tasks(routed_out, raw_dir=raw_dir, reference_dir=reference_dir)
     write_followup_tasks(processed_dir / FOLLOWUP_TASKS_NAME, followup_tasks)
     alerts = build_slack_alerts(routed_out, followup_tasks)
+    new_alerts = alerts
+    if incremental:
+        new_alerts = [alert for alert in alerts if str(alert.get("signal_id") or "") not in already_routed]
+        if previous_alerts_path.exists() and not classified["new"] and not classified["changed"]:
+            new_alerts = []
     write_slack_alerts(processed_dir / "build2_slack_alerts.json", alerts)
+    if incremental:
+        remember_ids(
+            "state.routed_signals",
+            "signal_id",
+            [str(value) for value in routed_out["signal_id"].astype(str).tolist()] if not routed_out.empty else [],
+            as_of.isoformat(),
+            state_path=state_path,
+        )
+        record_processed_keys("build2", source_keys, as_of.isoformat(), state_path)
+        set_watermark("build2", as_of.isoformat(), state_path)
 
     if load_warehouse:
         load_build2_into_duckdb(processed_dir, db_path)
@@ -162,7 +260,12 @@ def run_build2(
         "unaccounted_source_units": int(len(expected - accounted)),
         "owner_collisions": owner_collision_count(routed_out),
         "slack_alerts": int(len(alerts)),
+        "new_slack_alerts": int(len(new_alerts)),
         "p1_followup_tasks": int(len(followup_tasks)),
+        "partner_files": [path.name for path in partner_paths],
+        **delta_counts(classified, len(source_keys)),
+        "alerts": int(len(new_alerts) if incremental else len(alerts)),
+        "patches": 0,
         "invalid_slack_alerts": int(sum(1 for alert in alerts if not alert_is_valid(alert))),
         "duplicate_signal_ids": int(routed_out["signal_id"].duplicated().sum()) if not routed_out.empty else 0,
         "by_source": routed_out["source_system"].value_counts().to_dict() if not routed_out.empty else {},

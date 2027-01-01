@@ -11,6 +11,7 @@ import duckdb
 import pandas as pd
 
 from wardline.config import DUCKDB_PATH
+from wardline.state import ensure_state_store, resolve_state_path
 
 SYNC_LOG_TABLE = "demo.crm_sync_log"
 SYNC_LOG_COLUMNS = (
@@ -38,6 +39,9 @@ def _json_text(value: dict | list | str | None) -> str:
 
 
 def ensure_sync_log(db_path: Path = DUCKDB_PATH) -> None:
+    db_path = resolve_state_path(db_path)
+    ensure_state_store(db_path)
+    Path(db_path).parent.mkdir(parents=True, exist_ok=True)
     con = duckdb.connect(str(db_path))
     try:
         con.execute("CREATE SCHEMA IF NOT EXISTS demo")
@@ -92,6 +96,7 @@ def append_sync_log(
     before_values: dict | list | str | None = None,
     retryable: bool = False,
 ) -> dict:
+    db_path = resolve_state_path(db_path)
     ensure_sync_log(db_path)
     row = {
         "log_id": str(uuid.uuid4()),
@@ -137,6 +142,7 @@ def append_sync_log(
 
 
 def read_sync_log(db_path: Path = DUCKDB_PATH) -> pd.DataFrame:
+    db_path = resolve_state_path(db_path)
     ensure_sync_log(db_path)
     con = duckdb.connect(str(db_path), read_only=True)
     try:

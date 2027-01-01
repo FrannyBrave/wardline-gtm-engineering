@@ -8,8 +8,11 @@ from typing import Any
 
 import pandas as pd
 
-from pipelines.build2.ingest import detect_usage_signals, parse_partner_csv
-from wardline.config import PROCESSED_DIR, RAW_DIR
+from datetime import date
+
+from pipelines.build2.ingest import detect_usage_signals, parse_partner_csv, parse_partner_files
+from wardline.config import AS_OF_DATE, PROCESSED_DIR, RAW_DIR
+from wardline.incremental import partner_files_through
 
 EXPECTED_RAW_ROWS = 520
 EXPECTED_BUYERS = 216
@@ -235,6 +238,108 @@ def run_quality_gates(
         *_build3_gates(processed_dir),
         *_build4_gates(processed_dir),
     ]
+    failed = [gate for gate in gates if not gate["pass"]]
+    return {
+        "synthetic": True,
+        "passed": not failed,
+        "gate_count": len(gates),
+        "failed_count": len(failed),
+        "gates": gates,
+    }
+
+
+def run_daily_quality_gates(
+    processed_dir: Path = PROCESSED_DIR,
+    raw_dir: Path = RAW_DIR,
+    as_of: date | None = None,
+) -> dict[str, Any]:
+    """Invariant gates for a daily run after the day 0 snapshot."""
+    as_of = as_of or AS_OF_DATE
+    gates: list[dict[str, Any]] = []
+    decisions_path = processed_dir / "build1_row_decisions.csv"
+    buyers_path = processed_dir / "verified_security_buyers.csv"
+    routed_path = processed_dir / "build2_routed_signals.csv"
+    suppressed_path = processed_dir / "build2_suppression_log.csv"
+    plan_path = processed_dir / "build3_sync_patch_plan.json"
+    health_path = processed_dir / "build4_customer_health.csv"
+    revenue_path = processed_dir / "build3_revenue_reconciliation.csv"
+
+    if decisions_path.exists():
+        decisions = _read_csv(decisions_path)
+        blank = int(
+            decisions["reason_code"].isna().sum() + (decisions["reason_code"].astype(str).str.strip() == "").sum()
+        )
+        gates.append(_gate("daily_build1_reason_codes", 0, blank))
+    else:
+        gates.append(_missing_gate("daily_build1_reason_codes", decisions_path))
+
+    if buyers_path.exists():
+        buyers = _read_csv(buyers_path)
+        collisions = 0
+        if not buyers.empty:
+            collisions = int((buyers.groupby("canonical_domain")["bdr_owner"].nunique() > 1).sum())
+        gates.append(_gate("daily_build1_bdr_collisions", 0, collisions))
+    else:
+        gates.append(_missing_gate("daily_build1_bdr_collisions", buyers_path))
+
+    if routed_path.exists() and suppressed_path.exists():
+        routed = _read_csv(routed_path)
+        suppressed = _read_csv(suppressed_path)
+        inbound = pd.read_csv(raw_dir / "inbound_signups.csv")
+        usage = pd.read_csv(raw_dir / "snowflake_usage_daily.csv")
+        usage["usage_date"] = pd.to_datetime(usage["usage_date"])
+        partner_findings, partner_skipped = parse_partner_files(partner_files_through(raw_dir, as_of))
+        usage_triggers, usage_idle = detect_usage_signals(usage)
+        usage_accounts = (
+            pd.concat([usage_triggers, usage_idle], ignore_index=True) if not usage.empty else pd.DataFrame()
+        )
+        expected = set(inbound["signup_id"].astype(str))
+        if not partner_findings.empty:
+            expected |= set(partner_findings["source_row_id"].astype(str))
+        if not partner_skipped.empty:
+            expected |= set(partner_skipped["source_row_id"].astype(str))
+        if not usage_accounts.empty:
+            expected |= set(usage_accounts["source_row_id"].astype(str))
+        accounted = set(routed["source_row_id"].astype(str)) | set(suppressed["source_row_id"].astype(str))
+        missing = len(expected - accounted)
+        gates.append(_gate("daily_build2_unaccounted", 0, missing))
+        leaks = routed[
+            (routed["account_status"].astype(str) == "paying_customer")
+            & (
+                (routed["routing_destination"].astype(str) == "net_new_routing")
+                | (routed["owner_role"].astype(str) == "bdr")
+            )
+        ]
+        gates.append(_gate("daily_build2_customer_leaks", 0, int(len(leaks))))
+        dupes = int(routed["signal_id"].duplicated().sum()) if not routed.empty else 0
+        gates.append(_gate("daily_build2_duplicate_signals", 0, dupes))
+    else:
+        missing_path = routed_path if not routed_path.exists() else suppressed_path
+        gates.append(_missing_gate("daily_build2_unaccounted", missing_path))
+
+    if plan_path.exists():
+        plan = _read_json(plan_path)
+        patches = plan.get("patches") or []
+        dry_run = bool(plan.get("dry_run")) and all(bool(patch.get("dry_run")) for patch in patches)
+        gates.append(_gate("daily_build3_dry_run", True, dry_run))
+    else:
+        gates.append(_missing_gate("daily_build3_dry_run", plan_path))
+
+    if health_path.exists() and revenue_path.exists():
+        health = _read_csv(health_path)
+        revenue = _read_csv(revenue_path)
+        lookup = revenue.set_index("company_key")["recommended_acv"].astype(float).to_dict()
+        mismatches = 0
+        for row in health.itertuples(index=False):
+            expected_arr = float(lookup.get(row.company_key, 0))
+            if abs(float(row.true_arr) - expected_arr) > 0.01:
+                mismatches += 1
+        gates.append(_gate("daily_build4_arr_mismatches", 0, mismatches))
+        gates.append(_gate("daily_build4_customers_scored", True, int(len(health)) >= EXPECTED_SCORED, passed=int(len(health)) >= EXPECTED_SCORED))
+    else:
+        missing_path = health_path if not health_path.exists() else revenue_path
+        gates.append(_missing_gate("daily_build4_arr_mismatches", missing_path))
+
     failed = [gate for gate in gates if not gate["pass"]]
     return {
         "synthetic": True,
