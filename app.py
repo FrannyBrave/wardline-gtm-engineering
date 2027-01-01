@@ -206,6 +206,15 @@ def label(mapping: dict[str, str], value: object) -> str:
     return mapping.get(text, text.replace("_", " ").strip().capitalize())
 
 
+def _followup_status_label(status: object, rep: object) -> str:
+    text = "" if status is None else str(status).strip()
+    label_text = FOLLOWUP_LABELS.get(text or "n/a", text or "Not urgent")
+    rep_name = "" if rep is None else str(rep).strip()
+    if text and rep_name:
+        return f"{label_text} ({rep_name})"
+    return label_text
+
+
 def short_patch_id(patch_id: object) -> str:
     text = str(patch_id)
     return text[-8:] if len(text) > 8 else text
@@ -487,7 +496,7 @@ def render_signals(db_path: str) -> None:
     st.caption(
         "How to read this: each row is one buying signal. "
         "Owner and follow-up date say who acts and by when. "
-        "Follow-up status is the preview Salesforce task for each urgent signal. "
+        "Follow-up status is the preview Salesforce task for each urgent signal, with the Wardline rep name. "
         "Why it routed there is the rule that kept a customer out of cold outbound."
     )
     signals = cached_signals(db_path).copy()
@@ -538,9 +547,10 @@ def render_signals(db_path: str) -> None:
             "Owner": view["owner"],
             "Owner role": view["Owner role"],
             "Follow up by": pd.to_datetime(view["sla_deadline"], errors="coerce"),
-            "Follow-up status": view["followup_status"].replace("", "n/a").map(
-                lambda value: FOLLOWUP_LABELS.get(str(value), str(value))
-            ),
+            "Follow-up status": [
+                _followup_status_label(status, rep)
+                for status, rep in zip(view["followup_status"], view["followup_rep"], strict=True)
+            ],
             "Destination": view["Destination"],
             "Why it routed": view["why_routed"].map(_readable_why),
         }
@@ -561,7 +571,7 @@ def render_signals(db_path: str) -> None:
             ),
             "Follow-up status": st.column_config.TextColumn(
                 "Follow-up status",
-                help="Preview Salesforce task for an urgent signal. No live CRM write happens here.",
+                help="Preview Salesforce task for an urgent signal, including the Wardline rep name. No live CRM write happens here.",
             ),
             "Why it routed": st.column_config.TextColumn("Why it routed", width=1280),
         },
