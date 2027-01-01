@@ -9,23 +9,28 @@ Wardline is a B2B cloud security SaaS sandbox with 160 paying customers and mess
 
 Sales, RevOps, and CS can't trust the numbers. HubSpot and Salesforce overwrite each other, Stripe upgrades never land in Salesforce, BDRs pitch the same company twice, and CS finds churn only after the renewal email. I built a shared dirty dataset, then four pipelines that clean outbound, route buying signals, reconcile ARR, and flag at-risk customers before renewal.
 
+## What it found
+
+Salesforce was under-reporting $1,167,000 in ARR, and nobody could see it until the systems were reconciled.
+
+- Build 3: $1,167,000 in Salesforce under-reporting across 32 drifted accounts, reconciled to $8,264,000 Trustworthy ARR.
+- Build 2: 3 P1 expansion accounts worth $72,000 in expansion ARR, with 0 paying-customer leaks to BDRs.
+- Build 4: $1,139,000 True ARR at Risk, 18 Red accounts, and 8 hard-churn accounts flagged before renewal.
+- Build 1: 520 raw rows cleaned to 216 verified security buyers with 0 BDR collisions.
+
+All data is synthetic.
+
+Start here: [live demo](https://wardline-gtm-portfolio.streamlit.app), [company brief](docs/company-brief.md), and the [full results table](#headline-results).
+
 Live demo: https://wardline-gtm-portfolio.streamlit.app
 
 ![Wardline demo walkthrough](docs/screenshots/demo.gif)
 
 The demo shows the four GTM pipelines running on a synthetic B2B SaaS dataset: enrichment and outbound cleanup, buying-signal routing, CRM reconciliation, and churn risk scoring.
 
-## Real sandbox run
-
-A local sandbox run takes 5 synthetic accounts through enrichment, signal routing, and a dry-run CRM patch preview. Real HubSpot and Salesforce writes happen only with `--apply` and keys in `.env`. Setup steps are in [docs/sandbox-run.md](docs/sandbox-run.md).
-
-```bash
-python3 scripts/run_sandbox_demo.py
-```
-
 ## Live sandbox run
 
-This is a real run against a HubSpot test account, a Salesforce Developer Edition org, and a Slack test channel. All records are synthetic.
+A sandbox run takes 5 synthetic accounts through enrichment, signal routing, and a CRM patch preview. The live run then writes to a HubSpot test account, a Salesforce Developer Edition org, and a Slack test channel. All records are synthetic. Real writes happen only with `--apply` and keys in `.env`. Setup steps are in [docs/sandbox-run.md](docs/sandbox-run.md).
 
 Dry run:
 
@@ -39,15 +44,7 @@ Live run:
 python3 scripts/run_sandbox_demo.py --apply --max-writes 20
 ```
 
-Files in `docs/sandbox-run/`:
-
-- [dry-run-log.txt](docs/sandbox-run/dry-run-log.txt)
-- [dry-run-log.png](docs/sandbox-run/dry-run-log.png)
-- [apply-terminal.png](docs/sandbox-run/apply-terminal.png)
-- [hubspot-company.png](docs/sandbox-run/hubspot-company.png)
-- [hubspot-contact.png](docs/sandbox-run/hubspot-contact.png)
-- [salesforce-account.png](docs/sandbox-run/salesforce-account.png)
-- [slack-test.png](docs/sandbox-run/slack-test.png)
+Full dry-run log: [docs/sandbox-run/dry-run-log.txt](docs/sandbox-run/dry-run-log.txt)
 
 ![Dry-run terminal](docs/sandbox-run/dry-run-log.png)
 
