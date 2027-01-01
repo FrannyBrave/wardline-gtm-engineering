@@ -1238,6 +1238,9 @@ def write_partner_risk_csv(companies: list[Company], raw_dir: Path, rng: random.
 def generate_pack(raw_dir: Path, seed: int = SEED) -> dict[str, int]:
     rng = random.Random(seed)
     raw_dir.mkdir(parents=True, exist_ok=True)
+    from wardline.generate_daily import reset_daily_artifacts
+
+    reset_daily_artifacts(raw_dir)
     companies = build_companies(rng)
 
     sf_accounts = build_salesforce_accounts(companies, rng)

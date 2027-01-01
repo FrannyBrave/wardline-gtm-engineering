@@ -36,7 +36,11 @@ from pipelines.build1.filters import (
 )
 from pipelines.build1.ingest import ingest_sources
 from pipelines.build1.warehouse import load_build1_into_duckdb
-from wardline.config import DUCKDB_PATH, PROCESSED_DIR, RAW_DIR, REFERENCE_DIR
+from datetime import date
+
+from wardline.config import AS_OF_DATE, DUCKDB_PATH, PROCESSED_DIR, RAW_DIR, REFERENCE_DIR
+from wardline.incremental import delta_counts, fingerprint
+from wardline.state import classify_keys, record_processed_keys, resolve_state_path, set_watermark
 
 
 def _decision(row: dict, disposition: str, reason_code: str, detail: str = "") -> dict:
@@ -61,8 +65,24 @@ def run_build1(
     reference_dir: Path = REFERENCE_DIR,
     db_path: Path = DUCKDB_PATH,
     load_warehouse: bool = True,
+    incremental: bool = False,
+    as_of: date | None = None,
+    state_path: Path | None = None,
 ) -> dict:
+    as_of = as_of or AS_OF_DATE
+    state_path = resolve_state_path(state_path or db_path)
     ingested = ingest_sources(raw_dir)
+    source_keys = {
+        str(row.get("source_row_id")): fingerprint(
+            [row.get("email"), row.get("title"), row.get("raw_domain"), row.get("company_name")]
+        )
+        for row in ingested.to_dict(orient="records")
+    }
+    classified = classify_keys("build1", source_keys, state_path) if incremental else {
+        "new": list(source_keys),
+        "changed": [],
+        "skipped": [],
+    }
     salesforce = pd.read_csv(raw_dir / "salesforce_accounts.csv")
     alias_map = build_alias_map(salesforce)
     customer_domains = customer_canonical_domains(salesforce, alias_map)
@@ -211,6 +231,9 @@ def run_build1(
         "reason_counts": {str(k): int(v) for k, v in reason_counts.items()},
         "bdr_owner_counts": buyers["bdr_owner"].value_counts().to_dict() if not buyers.empty else {},
     }
+    if incremental:
+        record_processed_keys("build1", source_keys, as_of.isoformat(), state_path)
+        set_watermark("build1", as_of.isoformat(), state_path)
 
     write_outputs(processed_dir, buyers if not buyers.empty else pd.DataFrame(columns=list(enriched.columns) + ["icp_score", "bdr_owner", "email_verification"]), decisions_df, summary)
     if load_warehouse:
@@ -218,6 +241,9 @@ def run_build1(
 
     summary_path = processed_dir / "build1_funnel_summary.json"
     summary_path.write_text(json.dumps(summary, indent=2) + "\n")
+    summary.update(delta_counts(classified, len(source_keys)))
+    summary["alerts"] = 0
+    summary["patches"] = 0
     return summary
 
 

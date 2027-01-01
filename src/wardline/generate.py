@@ -6,9 +6,12 @@ import argparse
 import json
 from pathlib import Path
 
-from wardline.config import DUCKDB_PATH, RAW_DIR, SEED
+from datetime import date
+
+from wardline.config import AS_OF_DATE, DUCKDB_PATH, RAW_DIR, SEED
+from wardline.generate_daily import generate_day
 from wardline.generator import generate_pack
-from wardline.load_duckdb import load_raw_into_duckdb
+from wardline.load_duckdb import load_raw_into_duckdb, reload_raw_into_duckdb
 from wardline.validate import write_summary
 
 
@@ -18,7 +21,22 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--raw-dir", type=Path, default=RAW_DIR)
     parser.add_argument("--db-path", type=Path, default=DUCKDB_PATH)
     parser.add_argument("--skip-duckdb", action="store_true")
+    parser.add_argument("--as-of", dest="as_of", default=None, help="Generate the daily feed for YYYY-MM-DD")
     args = parser.parse_args(argv)
+
+    if args.as_of:
+        as_of = date.fromisoformat(args.as_of)
+        summary = generate_day(args.raw_dir, as_of=as_of, seed=args.seed)
+        if not args.skip_duckdb:
+            if as_of == AS_OF_DATE and not args.db_path.exists():
+                load_raw_into_duckdb(args.raw_dir, args.db_path)
+            else:
+                reload_raw_into_duckdb(args.raw_dir, args.db_path)
+        print("Wardline daily synthetic feed")
+        print(f"as_of={as_of.isoformat()} raw_dir={args.raw_dir}")
+        for key, value in summary.items():
+            print(f"  {key}: {value}")
+        return 0
 
     generate_pack(args.raw_dir, seed=args.seed)
     if not args.skip_duckdb:

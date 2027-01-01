@@ -15,7 +15,19 @@ from pipelines.build4.marcus import build_name_index, parse_marcus_workbook
 from pipelines.build4.score import score_customers
 from pipelines.build4.signals import aggregate_zendesk, analyze_usage
 from pipelines.build4.warehouse import load_build4_into_duckdb
+from datetime import date
+
+from wardline.config import AS_OF_DATE as CONFIG_AS_OF
 from wardline.config import DUCKDB_PATH, PROCESSED_DIR, RAW_DIR, REFERENCE_DIR
+from wardline.incremental import delta_counts, fingerprint
+from wardline.state import (
+    classify_keys,
+    known_ids,
+    record_processed_keys,
+    remember_ids,
+    resolve_state_path,
+    set_watermark,
+)
 
 
 def run_build4(
@@ -24,8 +36,32 @@ def run_build4(
     reference_dir: Path = REFERENCE_DIR,
     db_path: Path = DUCKDB_PATH,
     load_warehouse: bool = True,
+    incremental: bool = False,
+    as_of: date | None = None,
+    state_path: Path | None = None,
 ) -> dict:
+    as_of = as_of or CONFIG_AS_OF
+    state_path = resolve_state_path(state_path or db_path)
     sources = load_sources(db_path, raw_dir, processed_dir, reference_dir)
+    source_keys: dict[str, str] = {}
+    tickets = sources["zendesk_tickets"]
+    for row in tickets.to_dict(orient="records"):
+        source_keys[f"ticket:{row.get('ticket_id')}"] = fingerprint(
+            [row.get("status"), row.get("ticket_type"), row.get("company_key")]
+        )
+    usage = sources["snowflake_usage_daily"]
+    if not usage.empty:
+        latest = usage.sort_values("usage_date").groupby("company_key", as_index=False).tail(1)
+        for row in latest.to_dict(orient="records"):
+            source_keys[f"usage:{row.get('company_key')}"] = fingerprint(
+                [row.get("usage_date"), row.get("daily_scans"), row.get("connected_servers")]
+            )
+    classified = classify_keys("build4", source_keys, state_path) if incremental else {
+        "new": list(source_keys),
+        "changed": [],
+        "skipped": [],
+    }
+    already_alerted = known_ids("state.churn_alerts", "alert_key", state_path) if incremental else set()
     salesforce = sources["salesforce_accounts"]
     alias_map = load_alias_map(salesforce, sources["domain_aliases"])
     name_index = build_name_index(salesforce, alias_map)
@@ -57,6 +93,24 @@ def run_build4(
     processed_dir.mkdir(parents=True, exist_ok=True)
     onboarding.to_csv(processed_dir / "build4_onboarding_normalized.csv", index=False)
     health.to_csv(processed_dir / "build4_customer_health.csv", index=False)
+    new_alerts = alerts
+    if incremental:
+        new_alerts = []
+        for alert in alerts:
+            key = f"{alert.get('canonical_domain')}|{alert.get('health_score')}"
+            if key not in already_alerted:
+                new_alerts.append(alert)
+        if not classified["new"] and not classified["changed"]:
+            new_alerts = []
+        remember_ids(
+            "state.churn_alerts",
+            "alert_key",
+            [f"{alert.get('canonical_domain')}|{alert.get('health_score')}" for alert in alerts],
+            as_of.isoformat(),
+            state_path=state_path,
+        )
+        record_processed_keys("build4", source_keys, as_of.isoformat(), state_path)
+        set_watermark("build4", as_of.isoformat(), state_path)
     write_alerts(processed_dir / "build4_churn_alerts.json", alerts)
 
     if load_warehouse:
@@ -99,8 +153,11 @@ def run_build4(
         "true_arr_at_risk": float(health["true_arr_at_risk"].sum()) if not health.empty else 0.0,
         "true_arr_total": float(health["true_arr"].sum()) if not health.empty else 0.0,
         "arr_mismatches": arr_mismatch,
-        "alerts": int(len(alerts)),
+        "alerts": int(len(new_alerts) if incremental else len(alerts)),
+        "new_alerts": int(len(new_alerts) if incremental else len(alerts)),
         "invalid_alerts": int(sum(1 for alert in alerts if not alert_is_valid(alert))),
+        **delta_counts(classified, len(source_keys)),
+        "patches": 0,
         "top_at_risk_accounts": top_red,
         "expected_tab_count": len(EXPECTED_TABS),
     }

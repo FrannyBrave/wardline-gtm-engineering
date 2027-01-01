@@ -24,6 +24,10 @@ data/processed/quality_report.json
 data/processed/build1_enrichment_log.csv
 data/processed/sandbox_run_log.jsonl
 data/processed/build2_sla_escalations.json
+data/processed/daily_run_summary.json
+data/state/
+data/raw/daily_feed.json
+data/raw/partner_risk_20*.csv
 
 # OS / editor
 .DS_Store
