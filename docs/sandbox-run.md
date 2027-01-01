@@ -112,7 +112,7 @@ python3 scripts/run_sandbox_demo.py --apply
 
 The dry run prints 5 account domains, a count of enriched rows, routed signals, and patch previews. CRM writes stay 0. The run log is `data/processed/sandbox_run_log.jsonl`. Emails in that log look like `***@example.com`. Tokens and passwords are not written.
 
-A live `--apply` run writes only the selected accounts, up to 10 records. HubSpot companies and contacts use the synthetic buyer emails. Salesforce writes only the selected approved patches. After each write, the connector reads the record back.
+A live `--apply` run writes only the selected accounts, up to 10 records. HubSpot companies and contacts use the synthetic buyer emails. Salesforce writes only the selected approved patches, and only the approved field. The Account must already exist. After each write, the connector reads the record back. If the live value no longer matches the approved before value, the patch is marked stale and is not written.
 
 The n8n workflow accepts one signed test signup, posts it to the local Wardline intake, and posts owner, priority, and SLA to the Slack test channel.
 

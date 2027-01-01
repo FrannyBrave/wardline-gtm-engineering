@@ -1,7 +1,7 @@
 # Wardline GTM Engineering Portfolio
 
 ![CI](https://github.com/FrannyBrave/wardline-gtm-engineering/actions/workflows/ci.yml/badge.svg)
-![Tests](https://img.shields.io/badge/tests-106%20passed-brightgreen)
+![Tests](https://img.shields.io/badge/tests-115%20passed-brightgreen)
 ![Python](https://img.shields.io/badge/python-3.12-blue)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
@@ -112,7 +112,7 @@ What broke and how I fixed it:
 
 - **Problem:** Sales, revenue operations (RevOps), marketing, and customer success teams can't agree on their numbers when HubSpot and Salesforce overwrite each other, billing changes never reach the CRM, and usage and support data sit in separate tools.
 - **User:** RevOps, SDRs, BDRs, and the sales managers who assign accounts. Account executives use the reconciled records, and customer success managers use the health scores.
-- **First version:** Four Python pipelines that clean outbound prospect lists, route buying and usage signals to an owner, reconcile CRM and billing records, and score customer health. The repo has 106 automated tests, and there's a [live Streamlit demo](https://wardline-gtm-portfolio.streamlit.app).
+- **First version:** Four Python pipelines that clean outbound prospect lists, route buying and usage signals to an owner, reconcile CRM and billing records, and score customer health. The repo has 115 automated tests, and there's a [live Streamlit demo](https://wardline-gtm-portfolio.streamlit.app).
 - **Key decision:** CRM corrections are written as a dry-run list of field-by-field changes, and each one needs a person's approval before it can be sent to HubSpot or Salesforce. In the scenario this project is based on, the two CRMs kept overwriting each other, so another automatic sync would have made that worse. Reviewing changes takes longer, but RevOps can reject a bad one before it reaches either CRM.
 - **Data:** All source data is synthetic, generated with a fixed seed for a fictional cloud security company with 160 paying customers. Enrichment, email verification, and Slack alerts are simulated.
 - **Architecture:** Four Python pipelines read the raw data and write their results to files and DuckDB. Quality gates check the output files, and the Streamlit demo displays the DuckDB tables for review.
@@ -173,7 +173,7 @@ pipelines/build1/      Enrichment and outbound
 pipelines/build2/      Signal router and alerting
 pipelines/build3/      CRM and revenue reconciliation
 pipelines/build4/      Onboarding tracker and churn early-warning
-scripts/               generate, builds, quality gates, webhook intake, MCP server, CRM approve, HubSpot sync, Salesforce sync, P1 tasks, SLA escalation, sandbox demo
+scripts/               generate, builds, quality gates, webhook intake, MCP server, CRM approve, HubSpot sync, Salesforce sync, Salesforce rollback, P1 tasks, SLA escalation, sandbox demo
 data/raw/              Shared messy source pack
 data/processed/        Pipeline CSVs and JSON payloads
 data/reference/        Canonical domain alias map
@@ -197,7 +197,7 @@ python3 scripts/run_quality_gates.py
 python3 -m pytest -q
 ```
 
-`pytest` builds the DuckDB warehouse if it is missing, so a fresh clone can run tests without a separate generate step. After a full run, pytest should report 106 passed. The quality gate script writes `data/processed/quality_report.json` and exits with a nonzero code if any gate fails.
+`pytest` builds the DuckDB warehouse if it is missing, so a fresh clone can run tests without a separate generate step. After a full run, pytest should report 115 passed. The quality gate script writes `data/processed/quality_report.json` and exits with a nonzero code if any gate fails.
 
 Copy `.env.example` to `.env` only if you later add a live key. The pipelines stay on mocks when those names are empty.
 
@@ -235,7 +235,70 @@ python3 scripts/sync_hubspot.py --patches --apply
 python3 scripts/sync_salesforce.py --apply
 ```
 
-HubSpot upserts on company domain and contact email, so a rerun updates the same records. Salesforce writes only patches whose latest approval is `approved`. After each write the connector reads the record back and logs whether the fields match. The sync log is append-only.
+HubSpot upserts on company domain and contact email, so a rerun updates the same records. Salesforce writes only patches whose latest approval is `approved`. After each write the connector reads the record back and logs whether the fields match. The sync log is append-only. Standalone HubSpot and Salesforce sync commands default to a write cap of 10. Pass `--max-writes` to change it.
+
+### Safe writes and rollback
+
+Approval stores the before value the reviewer saw. Before a Salesforce write, the connector reads the live Account. If that field no longer matches the approved before value, the patch is marked stale with reason `STALE_LIVE_VALUE`. The write is skipped, the miss is logged, and a new approval is required. The CRM patch plan tab lists stale patches. The connector writes only the approved field. It does not set Name or Website unless that field is the approved field. If the live value already equals the approved after value, the patch is skipped, so a rerun does not write it again. A failed Salesforce call is logged for that record with a retryable flag, and the run continues.
+
+Rollback reads the sync log and restores the logged before values for one run ID or one patch ID. Dry-run is the default. A restore happens only when the live value still equals what Wardline wrote. If the live value changed after the write, the row is logged as `ROLLBACK_CONFLICT` and left unchanged. Rollback uses the same write cap, reads the record back, and logs each result.
+
+The Salesforce Account must already exist, with `Company_Key__c` set. The connector updates that Account. It does not create one.
+
+Dry-run sync:
+
+```bash
+python3 scripts/approve_patch.py --patch-id patch:2faf2e04430f98ae --approve
+python3 scripts/sync_salesforce.py
+```
+
+```
+Salesforce approved patch sync
+  mode: dry_run
+  run_id: 479e2caa-da7f-4ac0-a0dd-7752b2568483
+  approved_patches: 1
+  written: 0
+  matched: 0
+  mismatched: 0
+  skipped_applied: 0
+  stale: 0
+  failed: 0
+  missing: 0
+  max_writes: 10
+  skipped_reason: dry-run default. Pass --apply to write.
+  preview:
+    patch:2faf2e04430f98ae: amberly contract_value 42000.0 -> 85000.0
+```
+
+The preview shows the stored before value that the live read will check. Dry-run makes no Salesforce calls.
+
+Dry-run rollback, after a logged write for that run:
+
+```bash
+python3 scripts/rollback_salesforce.py --run-id <run-id-from-the-sync>
+python3 scripts/rollback_salesforce.py --patch-id patch:2faf2e04430f98ae
+```
+
+```
+Salesforce rollback
+  mode: dry_run
+  run_id: c111dfbb-7f8d-4aa8-bc23-dd256a225b5c
+  source_run_id: 
+  patch_id: patch:2faf2e04430f98ae
+  candidates: 1
+  planned:
+    patch:2faf2e04430f98ae: restore {'Contract_Value__c': '42000.0'} if live still equals {'Contract_Value__c': '85000.0'}
+  written: 0
+  matched: 0
+  mismatched: 0
+  conflicts: 0
+  skipped_restored: 0
+  failed: 0
+  max_writes: 10
+  skipped_reason: dry-run default. Pass --apply to restore.
+```
+
+To restore for real, set `SALESFORCE_ALLOW_WRITES=true` and pass `--apply`.
 
 ### HubSpot developer test account
 
@@ -254,7 +317,8 @@ HubSpot upserts on company domain and contact email, so a rerun updates the same
 3. Reset your security token from Settings if the org asks for one.
 4. Copy `.env.example` to `.env`. Set `SALESFORCE_USERNAME`, `SALESFORCE_PASSWORD`, and `SALESFORCE_SECURITY_TOKEN`. Leave `SALESFORCE_ALLOW_WRITES=false` until you are ready to write.
 5. Approve one Salesforce patch in the Streamlit demo or with `python3 scripts/approve_patch.py --patch-id patch:xxxx --approve`.
-6. Run `python3 scripts/sync_salesforce.py`. Then set `SALESFORCE_ALLOW_WRITES=true` and run `python3 scripts/sync_salesforce.py --apply`.
+6. Load the synthetic Accounts into the org first. Each Account needs `Company_Key__c`, `Plan_Tier__c`, and `Contract_Value__c` set to the current synthetic values. The patch sync updates an existing Account. It does not create one.
+7. Run `python3 scripts/sync_salesforce.py`. Then set `SALESFORCE_ALLOW_WRITES=true` and run `python3 scripts/sync_salesforce.py --apply`.
 
 ## Rep follow-up and SLA escalation
 
@@ -367,7 +431,7 @@ These steps are proposed and haven't started. The order may change depending on 
 - Re-runs are idempotent. The same seed and the same inputs produce the same files, signal IDs, and patch IDs.
 - Raw data stays immutable. Pipelines read `data/raw/` and write only to `data/processed/` and DuckDB `processed` tables.
 - Every source row is accounted for. Drops, suppressions, and non-triggers get a reason code. Nothing disappears silently.
-- CRM writes stay dry-run by default. Build 3 emits the exact field patches. A sandbox patch write needs keys, an allow-writes flag, and an approval. The HubSpot Build 1 load needs keys and the allow-writes flag.
+- CRM writes stay dry-run by default. Build 3 emits the exact field patches. A sandbox patch write needs keys, an allow-writes flag, and an approval. The HubSpot Build 1 load needs keys and the allow-writes flag. A Salesforce write also checks that the live value still matches the approved before value.
 - Canonical domain matching is deterministic. Alias domains like `acme-labs.io` and `oaklinepay.com` resolve to one account before routing, suppression, or scoring.
 
 Built by Francesca Winnie (`FrannyBrave`).

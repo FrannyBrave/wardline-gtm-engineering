@@ -27,6 +27,7 @@ from wardline.demo import (
     prepare_demo_warehouse,
     record_approval,
     routed_signals,
+    stale_patches,
     trustworthy_arr,
 )
 from wardline.followup import attach_followup_status
@@ -207,8 +208,15 @@ def cached_health(db_path: str):
 
 
 @st.cache_data
-def cached_patches(db_path: str):
+def cached_patches(db_path: str, decision_count: int):
+    del decision_count
     return patch_plan(Path(db_path))
+
+
+@st.cache_data
+def cached_stale_patches(db_path: str, decision_count: int):
+    del decision_count
+    return stale_patches(Path(db_path))
 
 
 @st.cache_data
@@ -308,7 +316,7 @@ def render_overview(db_path: str) -> None:
     with builds[0]:
         st.markdown("**Build 3. CRM patch plan**")
         st.caption("What this proves: HubSpot and Salesforce drift is listed as dry-run patches, with ARR that both systems can defend.")
-        patches = cached_patches(db_path)
+        patches = cached_patches(db_path, _approval_count(db_path))
         summary = (
             patches.groupby(["target_system", "field"], as_index=False)
             .size()
@@ -535,9 +543,10 @@ def render_patches(db_path: str) -> None:
     st.caption(
         "How to read this: each patch is a proposed CRM field change. "
         "Before is the current value. After is the system-of-record value. "
-        "Approve or Reject writes a local log only. Demo mode never sends a CRM write."
+        "Approve or Reject writes a local log only. Demo mode never sends a CRM write. "
+        "A stale patch means the live Salesforce value no longer matched the before value that was approved."
     )
-    patches = cached_patches(db_path).copy()
+    patches = cached_patches(db_path, _approval_count(db_path)).copy()
     names = cached_account_names(db_path)
     patches["Account"] = patches["canonical_domain"].map(lambda domain: names.get(str(domain), str(domain)))
     summary = (
@@ -589,6 +598,44 @@ def render_patches(db_path: str) -> None:
     )
     st.dataframe(table, width="stretch", hide_index=True)
 
+    stale = cached_stale_patches(db_path, _approval_count(db_path))
+    st.subheader("Stale patches")
+    st.caption(
+        "These Salesforce patches were not written. The live field value no longer matched "
+        "the before value stored with the approval. Review the live value, then approve again."
+    )
+    if stale.empty:
+        st.info("No stale patches.")
+    else:
+        stale_view = stale.copy()
+        stale_view["Account"] = stale_view["canonical_domain"].map(
+            lambda domain: names.get(str(domain), str(domain))
+        )
+        st.dataframe(
+            pd.DataFrame(
+                {
+                    "Account": stale_view["Account"],
+                    "Patch": stale_view["patch_id"].map(short_patch_id),
+                    "Field": stale_view["field"].map(lambda value: label(FIELD_LABELS, value)),
+                    "Approved before": [
+                        _display_patch_value(field, value)
+                        for field, value in zip(stale_view["field"], stale_view["before_value"])
+                    ],
+                    "Live value": [
+                        _display_patch_value(field, value)
+                        for field, value in zip(stale_view["field"], stale_view["live_value"])
+                    ],
+                    "After": [
+                        _display_patch_value(field, value)
+                        for field, value in zip(stale_view["field"], stale_view["after_value"])
+                    ],
+                    "Reason": stale_view["stale_reason"].replace("", "STALE_LIVE_VALUE"),
+                }
+            ),
+            width="stretch",
+            hide_index=True,
+        )
+
     choices = {
         f"{row.Account} · {label(FIELD_LABELS, row.field)} · {short_patch_id(row.patch_id)}": row
         for row in page_rows.itertuples(index=False)
@@ -625,8 +672,13 @@ def render_patches(db_path: str) -> None:
         shown["Patch"] = shown["patch_id"].map(short_patch_id)
         shown["Decided"] = pd.to_datetime(shown["decided_at"], errors="coerce")
         st.dataframe(
-            shown[["Decided", "Account", "Patch", "decision", "actor", "note"]].rename(
-                columns={"decision": "Decision", "actor": "Actor", "note": "Note"}
+            shown[["Decided", "Account", "Patch", "decision", "actor", "expected_before_value", "note"]].rename(
+                columns={
+                    "decision": "Decision",
+                    "actor": "Actor",
+                    "expected_before_value": "Approved before",
+                    "note": "Note",
+                }
             ),
             width="stretch",
             hide_index=True,
